@@ -138,6 +138,10 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 ![large](http://fondinfo.github.io/images/sys/cpu-fetch.svg)
 
+- Al termine di *fetch* : PC incrementato di due byte
+    - Punta alla prossima istruzione
+- Istruzioni di salto sovrascrivono PC
+
 ---
 
 # 🔬 Interpretazione istruzioni
@@ -145,40 +149,47 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 - Al termine della fase di *fetch*, IR contiene l'istruzione da eseguire
     - **Codice operativo** + **operandi**
     - *Linguaggio macchina*: il significato dipende dalla CPU
-    - Definito da interfaccia *ISA* : *Instraction Set Architecture* <br> <br>
+    - Definito da interfaccia *ISA* : *Instruction Set Architecture* <br> <br>
 - Mini-ISA didattica: 4 bit *op-code* + 12 bit operando
     - Nell'esempio: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
     - Codice operativo: `STORE` = **`0101$_{bin}$`**
     - Memorizza `ACC` in un indirizzo di memoria (operando)
 - Se operando numerico ⇒ estensione da 12 a 16 bit
-    - *Sign estension*: ricopiato a sx il valore del MBS
+    - *Sign extension*: ricopiato a sx il valore del MSB
     - -765: `1101 0000 0011` → `1111 1101 0000 0011`
+- Codici `0..7` per registri generali `R0..R7`
+- Codice `F` per accumulatore `ACC`
 
 ---
 
 # ⭐ Mini-ISA didattica (16 bit)
 
-- Codici registri generali `R0..R3`: `0..3`
-- Codice accumulatore `ACC`: `F`
-
 | Hex | Mnemonico | Operazione | Note |
 | :--- | :--- | :--- | :--- |
+| **`0000`** | `HALT` | `EXIT` | Termina esecuzione |
 | **`1xxx`** | `JMP xxx` | `PC ← xxx` | Salto incondizionato |
 | **`2xxx`** | `JZ xxx` | se `ACC == 0`, `PC ← xxx` | Salto se zero |
-| **`3vvv`** | `LDI vvv` | `ACC ← sext(vvv)` | Load immediato (costante 12 bit) |
+| **`3vvv`** | `LDI vvv` | `ACC ← sext(vvv)` | Load immediato (cost. 12 bit) |
 | **`4xxx`** | `LOAD xxx` | `ACC ← MEM[xxx]` | Carica da RAM in `ACC` |
 | **`5xxx`** | `STORE xxx` | `MEM[xxx] ← ACC` | Salva `ACC` in RAM |
-| **`60sd`** | `MOV src, dst` | `dst ← src` | Copia registro |
-| **`700r`** | `ADD Rr` | `ACC ← ACC + Rr` | Somma `Rr` ad `ACC` |
-| **`800r`** | `SUB Rr` | `ACC ← ACC - Rr` | Sottrae `Rr` da `ACC` |
-| **`900r`** | `MUL Rr` | `ACC ← ACC * Rr` | Moltiplicazione intera |
-| **`A00r`** | `DIV Rr` | `ACC ← ACC / Rr` | Divisione intera |
+| **`6vvv`** | `ADDI vvv` | `ACC ← ACC + sext(vvv)` | Somma costante 12 bit a `ACC` |
+| **`70sd`** | `MOV src dst` | `dst ← src` | Copia registro |
+| **`710r`** | `LOAD [Rr]` | `ACC ← MEM[Rr]` | Lettura indiretta da RAM |
+| **`720r`** | `STORE [Rr]` | `MEM[Rr] ← ACC` | Scrittura indiretta in RAM |
+| **`800r…830r`** | `ADD Rr` (o `SUB`/`MUL`/`DIV`) | `ACC ← ACC + Rr` (…) | Aritmetica tra interi |
+| **`840r…850r`** | `AND Rr` (o `OR`) | `ACC ← ACC & Rr` (…) | Operazione bit a bit |
+| **`860r…870r`** | `SHL Rr` (o `SHR`) | `ACC ← ACC << Rr` (…) | Shift aritmetico |
+| **`8F00`** | `NOT` | `ACC ← ~ ACC` | Complemento bit a bit |
 
 ---
 
 # 🔬 Esecuzione istruzioni
 
 ![large](http://fondinfo.github.io/images/sys/cpu-exec.svg)
+
+- Architetture con accumulatore, registro di *default*
+    - Lettura e scrittura in memoria
+    - `ADD R1` significa `ACC ← ACC + R1` ecc.
 
 ---
 
@@ -211,7 +222,7 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 - **Linguaggio macchina**: definisce il set di istruzioni comprensibile dalla CPU
     - *CISC*: Complex Instruction Set Computing
-    - *RISC*: Reduced instruction set Computing
+    - *RISC*: Reduced Instruction Set Computing
 - Assembler: traduce da **linguaggio assembly** (mnemonico) a linguaggio macchina (mapping 1~1)
 - Es. *Assembly x86* → macchina (istruzioni di varia lunghezza)
 
