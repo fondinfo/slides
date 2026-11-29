@@ -134,7 +134,7 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 ---
 
-# 🔬 Fetch istruzioni
+# ⭐ Fetch istruzioni
 
 ![large](http://fondinfo.github.io/images/sys/cpu-fetch.svg)
 
@@ -144,7 +144,7 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 ---
 
-# 🔬 Interpretazione istruzioni
+# ⭐ Interpretazione istruzioni
 
 - Al termine della fase di *fetch*, IR contiene l'istruzione da eseguire
     - **Codice operativo** + **operandi**
@@ -180,20 +180,20 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 ---
 
-# ⭐ Esempio: 2 cicli di CPU
+# 🧪 Esempio: 2 cicli di CPU
 
-- Stato iniziale (hex): `PC = 0020`, `ACC = 0000`, `R1 = 0004`
-    - RAM: `0020: 4060`, `0022: 8001`, `0024: 5062`, `0060: 000B`
-- **Ciclo 1** — `4060` (`LD 060`, leggi da `MEM[0060]`)
-    - *Fetch* : `AR ← 0020`, `DR ← 4060`, `IR ← 4060`, `PC ← 0022`
-    - *Exec* : `AR ← 0060`, `DR ← 000B`, `ACC ← 000B`
+- Stato iniziale (hex): `PC = 020`, `ACC = 0000`, `R1 = 0004`
+    - RAM: `020: 4060`, `022: 8001`, `024: 5062`, `060: 000B`
+- **Ciclo 1** — `4060` (`LD 060`, leggi da `MEM[060]`)
+    - *Fetch* : `AR ← 020`, `DR ← 4060`, `IR ← 4060`, `PC ← 022`
+    - *Exec* : `AR ← 060`, `DR ← 000B`, `ACC ← 000B`
 - **Ciclo 2** — `8001` (`ADD R1`)
-    - *Fetch* : `AR ← 0022`, `DR ← 8001`, `IR ← 8001`, `PC ← 0024`
+    - *Fetch* : `AR ← 022`, `DR ← 8001`, `IR ← 8001`, `PC ← 024`
     - *Exec* : `ACC ← 000B + 0004 = 000F` *(no RAM: `AR`, `DR` invariati)*
 
 >
 
-Stato finale: `PC = 0024`, `IR = 8001`, `AR = 0022`, `DR = 8001`, `ACC = 000F`, `R1 = 0004`
+Stato finale: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R1 = 0004`
 
 ---
 
@@ -235,9 +235,10 @@ Stato finale: `PC = 0024`, `IR = 8001`, `AR = 0022`, `DR = 8001`, `ACC = 000F`, 
 
 ![large](http://fondinfo.github.io/images/sys/cpu-exec.svg)
 
+- `ST 012`: `MEM[012] ← ACC`
 - Architetture con accumulatore, registro di *default*
     - Lettura e scrittura in memoria
-    - `ADD R1` significa `ACC ← ACC + R1` ecc.
+    - P.es. `ADD R1` significa `ACC ← ACC + R1` ecc.
 
 ---
 
