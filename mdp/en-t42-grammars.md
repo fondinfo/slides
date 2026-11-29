@@ -138,8 +138,8 @@ We will see that `$P_3$` makes the grammar type 0, RE
 - **Type 2**: **CF** grammars, *context-free*
     - `$A \to \gamma$`
 - **Type 3**: **REG** grammars, *regular*
-    - Right REG: `$A \to aB$`, `$A \to b$`, `$A \to \varepsilon$`
-    - Left REG: `$A \to Ba$`, `$A \to b$`, `$A \to \varepsilon$`
+    - Right REG: `$A \to aB$`, or `$A \to b$`, or `$A \to \varepsilon$`
+    - Left REG: `$A \to Ba$`, or `$A \to b$`, or `$A \to \varepsilon$`
     - Coincides with the class of languages defined by *regex*
 
 >
