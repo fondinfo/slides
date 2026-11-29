@@ -196,7 +196,7 @@ La funzione `reversed` restituisce una sequenza rovesciata
 
 ---
 
-![](https://fondinfo.github.io/images/misc/color-grid.png) ![](https://fondinfo.github.io/images/oop/raster-tile.png)
+![](https://fondinfo.github.io/images/draw/color-grid.svg) ![](https://fondinfo.github.io/images/oop/raster-tile.png)
 # 2.6 Griglia di colori
 
 - Chidere all'utente dei valori per `rows` e `cols`

@@ -345,9 +345,9 @@ Usare un ciclo `for` sulla stringa
 
 Usare questi file:
 <br>
-<https://tomamic.github.io/images/sprites/moon-patrol.png>
+<https://fondinfo.github.io/sprites/moon-patrol.png>
 <br>
-<https://tomamic.github.io/images/sprites/moon-patrol-bg.png>
+<https://fondinfo.github.io/sprites/moon-patrol-bg.png>
 
 ---
 

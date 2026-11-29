@@ -1,4 +1,4 @@
-![](images/metaprogramming.png)
+![](images/dev/metaprogramming.png)
 # Metaprogramming in Python
 
 ---
@@ -451,7 +451,7 @@ def debugmethods(cls):
 
 ---
 
-![](images/dev/bleah.jpg)
+![](images/misc/bleah.jpg)
 # Decorating many classes
 
 - What if I have more classes ?
@@ -726,7 +726,6 @@ class Host(Structure):
 
 ---
 
-![](images/misc/idea.jpg)
 # Setter and getter
 
 ``` py
@@ -767,7 +766,6 @@ p1.x = p1.x + p2.x
 
 ---
 
-![](images/rel_users_groups.png)
 # Metaclasses in Django
 
 - Django is a MVC framework in Python

@@ -345,9 +345,9 @@ Il progetto Pac-Man *[P1]* può essere sviluppato in coppia
 
 >
 
-<https://tomamic.github.io/images/sprites/pac-man.png>
+<https://fondinfo.github.io/sprites/pac-man.png>
 <br>
-<https://tomamic.github.io/images/sprites/pac-man-bg.png>
+<https://fondinfo.github.io/sprites/pac-man-bg.png>
 
 
 ---

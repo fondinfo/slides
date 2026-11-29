@@ -459,7 +459,7 @@ func main() {
 
 ---
 
-![](/images/misc/color-grid.png) ![](/images/oop/raster-tile.png)
+![](/images/draw/color-grid.svg) ![](/images/oop/raster-tile.png)
 # 2.2 Griglia di colori
 
 - Chiedere all'utente dei valori per `rows` e `cols`
@@ -553,7 +553,7 @@ Incrementare (o decrementare) un contatore a ogni chiamata a `tick`
 
 ---
 
-![](/images/misc/spiral-circles.svg)
+![](/images/draw/spiral-circles.svg)
 # 🥷 2.9 Spirale a oggetti
 
 - Mostrare l'*animazione* di un cerchio lungo una spirale

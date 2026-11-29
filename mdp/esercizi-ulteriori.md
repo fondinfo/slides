@@ -17,7 +17,7 @@ Naturalmente, senza usare `math.sqrt`
 
 ---
 
-![](http://fondinfo.github.io/images/misc/green-col.svg)
+![](http://fondinfo.github.io/images/draw/green-col.svg)
 # Quadrati in colonna
 
 - Chiedere all'utente un numero `n`
@@ -32,7 +32,7 @@ Naturalmente, senza usare `math.sqrt`
 ---
 
 
-![](http://fondinfo.github.io/images/misc/spiral-circles.svg)
+![](http://fondinfo.github.io/images/draw/spiral-circles.svg)
 # 🥷 Percorso a spirale
 
 - Mostrare un cerchio in movimento

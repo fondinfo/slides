@@ -199,7 +199,7 @@ Infine, determinare automaticamente le variazioni migliori per lato e colore, pr
 
 ---
 
-![](https://fondinfo.github.io/images/misc/color-grid.png) ![](https://fondinfo.github.io/images/oop/raster-tile.png)
+![](https://fondinfo.github.io/images/draw/color-grid.svg) ![](https://fondinfo.github.io/images/oop/raster-tile.png)
 # 2.5 Griglia di colori
 
 - Chidere all'utente dei valori per `rows` e `cols`
@@ -488,7 +488,7 @@ class FallingBall(Actor):
 
 ---
 
-![](https://fondinfo.github.io/images/oop/viewport.png)
+![](https://fondinfo.github.io/images/games/viewport.png)
 # 4.5 Scroll
 
 - Associare a ciascun tipo di personaggio dell'es. 4.4 una immagine

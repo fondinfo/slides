@@ -141,7 +141,7 @@ FillCircle(Point{200, 200}, 25)
 
 ---
 
-![](/images/misc/red-squares.svg)
+![](/images/draw/red-squares.svg)
 # ⏩ Iterazione: for
 
 - Versione più semplice: sostituisce `while`, assente
@@ -160,7 +160,7 @@ for i < 5 {
 
 ---
 
-![](/images/misc/red-squares.svg)
+![](/images/draw/red-squares.svg)
 # ⏩ Sequenza di quadrati
 
 ``` go
@@ -177,7 +177,7 @@ for i := 0; i < 5; i++ {
 
 ---
 
-![](/images/misc/color-grid.png) ![](/images/oop/raster-tile.png)
+![](/images/draw/color-grid.svg) ![](/images/oop/raster-tile.png)
 # ⏩ Griglia di colori
 
 ``` go

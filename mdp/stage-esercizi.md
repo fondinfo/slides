@@ -52,7 +52,7 @@ Espressione booleana composta con `and`, `or`, `not`...
 
 ---
 
-![](/images/misc/random-squares.svg)
+![](/images/draw/random-squares.svg)
 # 1.4 Quadrati casuali
 
 - Chiedere all'utente un numero `n`
@@ -67,7 +67,7 @@ Cominciare a disegnare un solo quadrato grigio, in posizione casuale
 
 ---
 
-![](/images/misc/red-circles.svng)
+![](/images/draw/red-circles.svg)
 # 1.5 Cerchi concentrici
 
 - Chiedere all'utente il numero di cerchi da disegnare
@@ -195,7 +195,7 @@ from math import sqrt
 
 ---
 
-![](/images/misc/red-circles.svg)
+![](/images/draw/red-circles.svg)
 # 2.4 Cerchi concentrici
 
 - Chiedere all'utente il numero di cerchi da disegnare
@@ -214,7 +214,7 @@ Infine, determinare automaticamente, prima del ciclo, le variazioni migliori per
 
 ---
 
-![](/images/misc/color-grid.png) ![](/images/oop/raster-tile.png)
+![](/images/draw/color-grid.svg) ![](/images/oop/raster-tile.png)
 # 2.5 Griglia di colori (*)
 
 - Chidere all'utente dei valori per `rows` e `cols`
@@ -231,7 +231,7 @@ Lasciare tra i riquadri un piccolo margine
 
 ---
 
-![](/images/misc/winding-path.png)
+![](/images/draw/winding-path.png)
 # 2.6 Serpentina (*)
 
 - Chidere all'utente dei valori per `rows` e `cols`
@@ -247,7 +247,7 @@ Poi invertire il verso delle righe con indice dispari
 
 ---
 
-![](/images/misc/spiral-circles.svg)
+![](/images/draw/spiral-circles.svg)
 # 2.7 Spirale (*)
 
 - Disegnare una sequenza di cerchi (`n` scelto dall'utente) lungo una spirale

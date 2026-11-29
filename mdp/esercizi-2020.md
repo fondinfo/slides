@@ -369,11 +369,11 @@ Il progetto Bubble Bobble *[P1]* può essere sviluppato in coppia
 
 >
 
-<https://tomamic.github.io/images/sprites/bubble-bobble.png>
+<https://fondinfo.github.io/sprites/bubble-bobble.png>
 <br>
-<https://tomamic.github.io/images/sprites/bubble-bobble-maps.png>
+<https://fondinfo.github.io/sprites/bubble-bobble-maps.png>
 <br>
-<https://tomamic.github.io/images/sprites/bubble-bobble-tiles.png>
+<https://fondinfo.github.io/sprites/bubble-bobble-tiles.png>
 
 ---
 

@@ -59,7 +59,7 @@ Fare in modo che i rettangoli e le ombre siano tutti all'interno nel canvas
 
 ---
 
-![](https://fondinfo.github.io/images/misc/green-squares.png)
+![](https://fondinfo.github.io/images/draw/green-squares.svg)
 # 1.5 Sequenza di quadrati
 
 - Chiedere all'utente un numero `n`
@@ -407,7 +407,7 @@ Se ho studiato 180h, in proporzione mi aspetto circa 24
 
 >
 
-[Sprites](https://fondinfo.github.io/images/sprites/pengo.png)
+[Sprites](https://fondinfo.github.io/sprites/pengo.png)
 
 ---
 

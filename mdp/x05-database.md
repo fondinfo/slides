@@ -1150,7 +1150,6 @@ https://httpbin.org/get?key1=value1&key2=value2&key2=value3
 
 ---
 
-![](/images/db/mongo-graph.png)
 # Esempio di tweet
 
 ``` json

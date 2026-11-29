@@ -207,7 +207,7 @@ Infine, determinare automaticamente le variazioni migliori per lato e colore, pr
 
 ---
 
-![](https://fondinfo.github.io/images/misc/color-grid.png) ![](https://fondinfo.github.io/images/oop/raster-tile.png)
+![](https://fondinfo.github.io/images/draw/color-grid.svg) ![](https://fondinfo.github.io/images/oop/raster-tile.png)
 # 2.5 Griglia di colori
 
 - Chidere all'utente dei valori per `rows` e `cols`
@@ -224,7 +224,7 @@ Lasciare tra i riquadri un piccolo margine
 
 ---
 
-![](https://fondinfo.github.io/images/misc/winding-path.png)
+![](https://fondinfo.github.io/images/draw/winding-path.png)
 # 2.6 Serpentina
 
 - Chidere all'utente dei valori per `rows` e `cols`

@@ -309,7 +309,7 @@ class Turtle(Actor):
 
 ---
 
-![](http://fondinfo.github.io/images/misc/triangle-notations.png)
+![](http://fondinfo.github.io/images/misc/triangle-notations.svg)
 # Classificazione dei triangoli
 
 - Usare e arricchire classi `Point` e `LineSegment` di es. precedente

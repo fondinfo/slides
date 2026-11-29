@@ -475,7 +475,7 @@ for i := 1; i < 11; i++ {
 
 ---
 
-![](/images/misc/red-squares.svg)
+![](/images/draw/red-squares.svg)
 # Sequenza di quadrati
 
 ``` go
@@ -590,7 +590,7 @@ Espressione booleana composta con **AND**, **OR**, **NOT**
 
 ---
 
-![](/images/misc/random-squares.svg)
+![](/images/draw/random-squares.svg)
 # 1.4 Quadrati casuali
 
 - Chiedere all'utente un numero `n`
@@ -605,7 +605,7 @@ Cominciare a disegnare un solo quadrato grigio, in posizione casuale
 
 ---
 
-![](/images/misc/red-circles.svg)
+![](/images/draw/red-circles.svg)
 # 1.5 Cerchi concentrici
 
 - Chiedere all'utente il numero di cerchi da disegnare
