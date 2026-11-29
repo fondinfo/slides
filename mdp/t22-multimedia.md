@@ -99,7 +99,7 @@ Palette (RGBQUAD)
 
 ![small](http://fondinfo.github.io/images/repr/redbrick-grid.png)
 ![small](http://fondinfo.github.io/images/repr/redbrick-palette.svg)
-# 🧪 Es. Redbrick.BMP
+# ⭐ Dimensione dei BMP
 
 ```
 row 0, scanline 31  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
@@ -256,10 +256,14 @@ for y, row in enumerate(reversed(image)):
 - Quanti byte per ogni secondo?
     - `$ByteRate = SampleRate \cdot BlockAlign$`
 - *Resource Interchange File Format*
-    - Container per dati multimediali diversi
-    - WAV, AVI, ANI, RMI (midi), CDR, WebP...
+    - Container × dati diversi: WAV, AVI, ANI, RMI (midi), CDR, WebP...
 - Campi `size`: sempre ridotti di 8 byte
     - Non conteggiati campi `id` e `size` stesso
+    - Intestazione normale di 44 byte
+- Dimensione file, in byte
+
+$$44 + duration \cdot ByteRate$$
+
 
 >
 
