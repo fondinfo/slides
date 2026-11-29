@@ -72,7 +72,7 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
     - Comanda le altre parti del calcolatore
 - Composta da due parti:
     - **Control Unit (CU)**: interpreta le istruzioni, comanda le altre parti della CPU, controlla il flusso tra CPU e memoria
-    - **Arithmetic Logical Unit (ALU)**: esegue le operazioni aritmetiche e logiche, esegue i confronti tra dati
+    - **Arithmetic Logic Unit (ALU)**: esegue le operazioni aritmetiche e logiche, esegue i confronti tra dati
 
 ---
 
@@ -152,7 +152,7 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
     - Definito da interfaccia *ISA* : *Instruction Set Architecture* <br> <br>
 - Mini-ISA didattica: 4 bit *op-code* + 12 bit operando
     - Nell'esempio: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
-    - Codice operativo: `STORE` = **`0101$_{bin}$`**
+    - Codice operativo: `ST` = **`0101$_{bin}$`**
     - Memorizza `ACC` in un indirizzo di memoria (operando)
 - Se operando numerico ⇒ estensione da 12 a 16 bit
     - *Sign extension*: ricopiato a sx il valore del MSB
@@ -164,22 +164,53 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 # ⭐ Mini-ISA didattica (16 bit)
 
-| Hex | Mnemonico | Operazione | Note |
-| :--- | :--- | :--- | :--- |
-| **`0000`** | `HALT` | `EXIT` | Termina esecuzione |
-| **`1xxx`** | `JMP xxx` | `PC ← xxx` | Salto incondizionato |
-| **`2xxx`** | `JZ xxx` | se `ACC == 0`, `PC ← xxx` | Salto se zero |
-| **`3vvv`** | `LDI vvv` | `ACC ← sext(vvv)` | Load immediato (cost. 12 bit) |
-| **`4xxx`** | `LOAD xxx` | `ACC ← MEM[xxx]` | Carica da RAM in `ACC` |
-| **`5xxx`** | `STORE xxx` | `MEM[xxx] ← ACC` | Salva `ACC` in RAM |
-| **`6vvv`** | `ADDI vvv` | `ACC ← ACC + sext(vvv)` | Somma costante 12 bit a `ACC` |
-| **`70sd`** | `MOV src dst` | `dst ← src` | Copia registro |
-| **`710r`** | `LOAD [Rr]` | `ACC ← MEM[Rr]` | Lettura indiretta da RAM |
-| **`720r`** | `STORE [Rr]` | `MEM[Rr] ← ACC` | Scrittura indiretta in RAM |
-| **`800r…830r`** | `ADD Rr` (o `SUB`/`MUL`/`DIV`) | `ACC ← ACC + Rr` (…) | Aritmetica tra interi |
-| **`840r…850r`** | `AND Rr` (o `OR`) | `ACC ← ACC & Rr` (…) | Operazione bit a bit |
-| **`860r…870r`** | `SHL Rr` (o `SHR`) | `ACC ← ACC << Rr` (…) | Shift aritmetico |
-| **`8F00`** | `NOT` | `ACC ← ~ ACC` | Complemento bit a bit |
+| Hex | Mnemonico | Operazione |
+| :--- | :--- | :--- |
+| **`0000`** | `HALT` | Termina esecuzione |
+| **`0100`** | `SKZ` | Se `ACC == 0`, `PC ← PC + 2` — Salto condizionato 1 istr. |
+| **`1xxx`** | `JMP xxx` | `PC ← xxx` — Salto incondizionato |
+| **`2vvv`** | `LDI vvv` | `ACC ← sext(vvv)` — Scrittura immediata di costante |
+| **`4xxx`** | `LD xxx` | `ACC ← MEM[xxx]` — Lettura parola da RAM |
+| **`5xxx`** | `ST xxx` | `MEM[xxx] ← ACC` — Scrittura parola in RAM |
+| **`60sd`** | `MOV Rs Rd` | `Rd ← Rs` — Copia registro |
+| **`700r`** | `LD [Rr]` | `ACC ← MEM[Rr]` — Lettura indiretta da RAM |
+| **`710r`** | `ST [Rr]` | `MEM[Rr] ← ACC` — Scrittura indiretta in RAM |
+| **`800r`** | `ADD Rr` | `ACC ← ACC + Rr` — Aritmetica tra interi |
+| **`810r`** | `SUB Rr` | `ACC ← ACC - Rr` — Aritmetica tra interi |
+
+---
+
+# 🔬 Altre op Mini-ISA
+
+| Hex | Mnemonico | Operazione |
+| :--- | :--- | :--- |
+| **`0200`** | `SKN` | Se `ACC < 0`, `PC ← PC + 2` — Salto condizionato 1 istr. |
+| **`0300`** | `SKP` | Se `ACC > 0`, `PC ← PC + 2` — Salto condizionato 1 istr. |
+| **`3vvv`** | `ADDI vvv` | `ACC ← ACC + sext(vvv)` — Somma di costante 12 bit |
+| **`720r`** | `LDB [Rr]` | `ACC ← zext(MEM_B[Rr])` — Lettura byte da RAM |
+| **`730r`** | `STB [Rr]` | `MEM_B[Rr] ← ACC[7:0]` — Scrittura byte in RAM |
+| **`820r`** | `MUL Rr` | `ACC ← ACC * Rr` — Aritmetica tra interi |
+| **`830r`** | `DIV Rr` | `ACC ← ACC / Rr` — Aritmetica tra interi |
+| **`840r`** | `AND Rr` | `ACC ← ACC & Rr` — Operazione bit a bit |
+| **`850r`** | `OR Rr` | `ACC ← ACC \| Rr` — Operazione bit a bit |
+| **`860r`** | `SHL Rr` | `ACC ← ACC << Rr` — Shift a sinistra |
+| **`870r`** | `SHR Rr` | `ACC ← ACC >> Rr` — Shift aritmetico a destra (con segno) |
+| **`8F00`** | `NOT` | `ACC ← ~ ACC` — Complemento bit a bit |
+
+---
+
+# 🔬 Stack e chiamate a funzione
+
+| Hex | Mnemonico | Operazione |
+| :--- | :--- | :--- |
+| **`0400`** | `RET` | `PC ← MEM[SP]; SP ← SP + 2` — Ritorno da subroutine |
+| **`740d`** | `POP Rd` | `Rd ← MEM[SP]; SP ← SP + 2` — Estrae parola dallo stack |
+| **`750s`** | `PUSH Rs` | `SP ← SP - 2; MEM[SP] ← Rs` — Salva parola sullo stack |
+| **`9xxx`** | `CALL xxx` | `SP ← SP - 2; MEM[SP] ← PC; PC ← xxx` — Chiamata a subroutine |
+
+>
+
+**`SP`** (*Stack Pointer*, codice registro `E`) cresce verso gli indirizzi bassi.
 
 ---
 
@@ -231,6 +262,6 @@ MOV AH, 11 → 1011 0 100 00001011
 ```
 
 - 4 bit di op-code (`1011`), tipo di istruzione
-- Bit `w` (`0`): operazione a 8 o 16 bit, (0 o 1 risp.)
+- Bit `w` (`0`): operazione a 8 o 16 bit (0 o 1 risp.)
 - 3 bit per registro destinazione (`100`)
 - 8 bit di dato per operando: `11$_{dec}$` = `00001011$_{bin}$`

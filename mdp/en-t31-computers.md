@@ -72,13 +72,13 @@ Grace Hopper, Margaret Hamilton — Women in CS courses: 37%, 1983 → 18%, 2013
     - Controls other parts of the computer
 - Composed of two parts:
     - **Control Unit (CU)**: interprets instructions, commands other parts of the CPU, controls flow between CPU and memory
-    - **Arithmetic Logical Unit (ALU)**: performs arithmetic and logical operations, performs data comparisons
+    - **Arithmetic Logic Unit (ALU)**: performs arithmetic and logical operations, performs data comparisons
 
 ---
 
 # ⭐ CPU Architecture
 
-![large](http://fondinfo.github.io/images/sys/cpu-architecture.png)
+![large](http://fondinfo.github.io/images/sys/cpu-architecture.svg)
 
 ---
 
@@ -138,23 +138,89 @@ Grace Hopper, Margaret Hamilton — Women in CS courses: 37%, 1983 → 18%, 2013
 
 ![large](http://fondinfo.github.io/images/sys/cpu-fetch.svg)
 
+- At the end of *fetch* : PC incremented by two bytes
+    - Points to the next instruction
+- Jump instructions overwrite PC
+
 ---
 
 # 🔬 Instruction Interpretation
 
 - At the end of the *fetch* phase, IR contains the instruction to be executed
-    - **Opcode + operands**
+    - **Opcode** + **operands**
     - *Machine language*: meaning depends on the CPU
-- In the example: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
-    - Opcode = **`0101$_{bin}$`**
-    - E.g. Read a word from the accumulator register...
-    - And store it in a memory address (operand)
+    - Defined by *ISA* interface: *Instruction Set Architecture* <br> <br>
+- Didactic Mini-ISA: 4 bit *op-code* + 12 bit operand
+    - In the example: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
+    - Opcode: `ST` = **`0101$_{bin}$`**
+    - Stores `ACC` into a memory address (operand)
+- If numeric operand ⇒ extension from 12 to 16 bits
+    - *Sign extension*: MSB value copied to the left
+    - -765: `1101 0000 0011` → `1111 1101 0000 0011`
+- Codes `0..7` for general registers `R0..R7`
+- Code `F` for accumulator `ACC`
+
+---
+
+# ⭐ Didactic Mini-ISA (16 bit)
+
+| Hex | Mnemonic | Operation |
+| :--- | :--- | :--- |
+| **`0000`** | `HALT` | Terminate execution |
+| **`0100`** | `SKZ` | If `ACC == 0`, `PC ← PC + 2` — Skip 1 instr. if zero |
+| **`1xxx`** | `JMP xxx` | `PC ← xxx` — Unconditional jump |
+| **`2vvv`** | `LDI vvv` | `ACC ← sext(vvv)` — Load immediate constant |
+| **`4xxx`** | `LD xxx` | `ACC ← MEM[xxx]` — Load word from RAM |
+| **`5xxx`** | `ST xxx` | `MEM[xxx] ← ACC` — Store word to RAM |
+| **`60sd`** | `MOV Rs Rd` | `Rd ← Rs` — Copy register |
+| **`700r`** | `LD [Rr]` | `ACC ← MEM[Rr]` — Indirect load from RAM |
+| **`710r`** | `ST [Rr]` | `MEM[Rr] ← ACC` — Indirect store to RAM |
+| **`800r`** | `ADD Rr` | `ACC ← ACC + Rr` — Integer arithmetic |
+| **`810r`** | `SUB Rr` | `ACC ← ACC - Rr` — Integer arithmetic |
+
+---
+
+# 🔬 Other Mini-ISA ops
+
+| Hex | Mnemonic | Operation |
+| :--- | :--- | :--- |
+| **`0200`** | `SKN` | If `ACC < 0`, `PC ← PC + 2` — Skip 1 instr. if negative |
+| **`0300`** | `SKP` | If `ACC > 0`, `PC ← PC + 2` — Skip 1 instr. if positive |
+| **`3vvv`** | `ADDI vvv` | `ACC ← ACC + sext(vvv)` — Add 12-bit constant |
+| **`720r`** | `LDB [Rr]` | `ACC ← zext(MEM_B[Rr])` — Load byte from RAM |
+| **`730r`** | `STB [Rr]` | `MEM_B[Rr] ← ACC[7:0]` — Store byte to RAM |
+| **`820r`** | `MUL Rr` | `ACC ← ACC * Rr` — Integer arithmetic |
+| **`830r`** | `DIV Rr` | `ACC ← ACC / Rr` — Integer arithmetic |
+| **`840r`** | `AND Rr` | `ACC ← ACC & Rr` — Bitwise operation |
+| **`850r`** | `OR Rr` | `ACC ← ACC \| Rr` — Bitwise operation |
+| **`860r`** | `SHL Rr` | `ACC ← ACC << Rr` — Left shift |
+| **`870r`** | `SHR Rr` | `ACC ← ACC >> Rr` — Arithmetic right shift (signed) |
+| **`8F00`** | `NOT` | `ACC ← ~ ACC` — Bitwise complement |
+
+---
+
+# 🔬 Stack and function calls
+
+| Hex | Mnemonic | Operation |
+| :--- | :--- | :--- |
+| **`0400`** | `RET` | `PC ← MEM[SP]; SP ← SP + 2` — Return from subroutine |
+| **`740d`** | `POP Rd` | `Rd ← MEM[SP]; SP ← SP + 2` — Pop word from stack |
+| **`750s`** | `PUSH Rs` | `SP ← SP - 2; MEM[SP] ← Rs` — Push word onto stack |
+| **`9xxx`** | `CALL xxx` | `SP ← SP - 2; MEM[SP] ← PC; PC ← xxx` — Call subroutine |
+
+>
+
+**`SP`** (*Stack Pointer*, register code `E`) grows toward lower addresses.
 
 ---
 
 # 🔬 Instruction Execution
 
 ![large](http://fondinfo.github.io/images/sys/cpu-exec.svg)
+
+- Accumulator-based architectures, *default* register
+    - Reading and writing in memory
+    - `ADD R1` means `ACC ← ACC + R1` etc.
 
 ---
 
@@ -196,6 +262,6 @@ MOV AH, 11 → 1011 0 100 00001011
 ```
 
 - 4 bits for op-code (`1011`), instruction type
-- `w` bit (`0`): 8-bit or 16-bit operation, (0 or 1 resp.)
+- `w` bit (`0`): 8-bit or 16-bit operation (0 or 1 resp.)
 - 3 bits for destination register (`100`)
 - 8 bits of data for operand: `11$_{dec}$` = `00001011$_{bin}$`
