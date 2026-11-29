@@ -135,7 +135,7 @@ Vedremo che `$P_3$` rende la grammatica di tipo 0, RE
 - **Tipo 0**: grammatiche **RE**, *ricorsivam. enumerabili*
     - `$\alpha A\beta  \to \gamma $` (*non limitate*)
 - **Tipo 1**: grammatiche **CS**, *contestuali*
-    - `$\alpha A\beta  \to \alpha \gamma \beta$`
+    - `$\alpha A\beta  \to \alpha \gamma \beta$` (`$\gamma \neq \varepsilon$`)
 - **Tipo 2**: grammatiche **CF**, *non contestuali*
     - `$A \to \gamma$`
 - **Tipo 3**: grammatiche **REG**, *regolari*
@@ -154,7 +154,7 @@ Vedremo che `$P_3$` rende la grammatica di tipo 0, RE
     - Es.: `$\{a^nb^n : n \geq 1\}$` gen. da `$S \to aSb | ab$` (CF)
     - Ma non: `$\{a^n b^n c^n : n \geq 1\}$` (CS) *✶*
 - **Linguaggi di programmazione** comuni: grammatiche CF
-    - Parentesi bilanciate: `$S \to SS | (S) | ε$`
+    - Parentesi bilanciate: `$S \to SS | (S) | \varepsilon$`
 
 >
 
@@ -166,7 +166,7 @@ Vedremo che `$P_3$` rende la grammatica di tipo 0, RE
 # 🥷 Extended Backus-Naur Form (EBNF)
 
 - Terminali tra virgolette
-- `{...}`: parte ripetibile (0+), `[...]`: parte opzionale,
+- `{...}`: parte ripetibile (0+), `[...]`: parte opzionale
 - `(...)`: raggruppamento, `|`: scelta
 
 ``` text
@@ -234,7 +234,7 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 
 >
 
-Esempio con `$G_1$`: `$S \to b | aA; A \to aS$`
+Esempio con `$G_{21}$`: `$S \to b | aA; A \to aS$`
 
 ---
 
@@ -324,7 +324,7 @@ Esempio con `$G_1$`: `$S \to b | aA; A \to aS$`
     - *Grammaticale*
     - *Contestuale*
 - → **Rappresentazione intermedia**
-    - *AST (Annotated Syntax Tree)*
+    - *AST (Abstract Syntax Tree)*
 - **Generazione codice oggetto**
     - Linguaggio macchina
 

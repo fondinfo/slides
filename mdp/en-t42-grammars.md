@@ -134,7 +134,7 @@ We will see that `$P_3$` makes the grammar type 0, RE
 - **Type 0**: **RE** grammars, *recursively enumerable*
     - `$\alpha A\beta \to \gamma $` (*unrestricted*)
 - **Type 1**: **CS** grammars, *context-sensitive*
-    - `$\alpha A\beta \to \alpha \gamma \beta$`
+    - `$\alpha A\beta \to \alpha \gamma \beta$` (`$\gamma \neq \varepsilon$`)
 - **Type 2**: **CF** grammars, *context-free*
     - `$A \to \gamma$`
 - **Type 3**: **REG** grammars, *regular*
@@ -153,7 +153,7 @@ We will see that `$P_3$` makes the grammar type 0, RE
     - E.g.: `$\{a^nb^n : n \geq 1\}$` gen. by `$S \to aSb | ab$` (CF)
     - But not: `$\{a^n b^n c^n : n \geq 1\}$` (CS) *✶*
 - Common **programming languages**: CF grammars
-    - Balanced parentheses: `$S \to SS | (S) | ε$`
+    - Balanced parentheses: `$S \to SS | (S) | \varepsilon$`
 
 >
 
@@ -233,7 +233,7 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 
 >
 
-Example with `$G_1$`: `$S \to b | aA; A \to aS$`
+Example with `$G_{21}$`: `$S \to b | aA; A \to aS$`
 
 ---
 
@@ -323,7 +323,7 @@ Example with `$G_1$`: `$S \to b | aA; A \to aS$`
     - *Grammatical*
     - *Contextual*
 - → **Intermediate representation**
-    - *AST (Annotated Syntax Tree)*
+    - *AST (Abstract Syntax Tree)*
 - **Object code generation**
     - Machine language
 
