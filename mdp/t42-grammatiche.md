@@ -139,7 +139,8 @@ Vedremo che `$P_3$` rende la grammatica di tipo 0, RE
 - **Tipo 2**: grammatiche **CF**, *non contestuali*
     - `$A \to \gamma$`
 - **Tipo 3**: grammatiche **REG**, *regolari*
-    - `$A \to aB$`, oppure `$A \to b$`, oppure `$A \to \varepsilon$` (REG destre)
+    - REG destre: `$A \to aB$`, `$A \to b$`, `$A \to \varepsilon$`
+    - REG sinistre: `$A \to Ba$`, `$A \to b$`, `$A \to \varepsilon$`
     - Coincide con classe dei linguaggi definiti da *regex*
 
 >
