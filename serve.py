@@ -10,6 +10,7 @@ class SimpleHTTPRequestHandler(hs.SimpleHTTPRequestHandler):
             
 # open tmp.html in the default browser
 path = sys.argv[1] if len(sys.argv) > 1 else ""
+path = path[4:] if path.startswith("mdp/") else path
 webbrowser.open("http://127.0.0.1:8000/" + path)
 
 # minimal web server, for files in current dir
