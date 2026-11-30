@@ -150,15 +150,15 @@ Grace Hopper, Margaret Hamilton — Women in CS courses: 37%, 1983 → 18%, 2013
     - **Opcode** + **operands**
     - *Machine language*: meaning depends on the CPU
     - Defined by *ISA* interface: *Instruction Set Architecture* <br> <br>
-- **Pulce-16** (Parma Ultra Light Computer Engine): 4 bit *op-code* + 12 bit operand
+- **Pulce-16** : *Parma Ultra Light Computer for Education*
+    - 4 bit *op-code* + 12 bit operand
     - In the example: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
     - Opcode: `ST` = **`0101$_{bin}$`**
     - Stores `ACC` into a memory address (operand)
 - If numeric operand ⇒ extension from 12 to 16 bits
     - *Sign extension*: MSB value copied to the left
     - -765: `1101 0000 0011` → `1111 1101 0000 0011`
-- Codes `0..7` for general registers `R0..R7`
-- Code `F` for accumulator `ACC`
+- Register codes: `0..7` for `R0..R7`, `F` for `ACC`
 
 ---
 

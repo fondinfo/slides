@@ -150,15 +150,15 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
     - **Codice operativo** + **operandi**
     - *Linguaggio macchina*: il significato dipende dalla CPU
     - Definito da interfaccia *ISA* : *Instruction Set Architecture* <br> <br>
-- **Pulce-16** (Parma Ultra Light Computer Engine): 4 bit *op-code* + 12 bit operando
+- **Pulce-16** : *Parma Ultra Light Computer for Education*
+    - 4 bit *op-code* + 12 bit operando
     - Nell'esempio: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
     - Codice operativo: `ST` = **`0101$_{bin}$`**
     - Memorizza `ACC` in un indirizzo di memoria (operando)
 - Se operando numerico ⇒ estensione da 12 a 16 bit
     - *Sign extension*: ricopiato a sx il valore del MSB
     - -765: `1101 0000 0011` → `1111 1101 0000 0011`
-- Codici `0..7` per registri generali `R0..R7`
-- Codice `F` per accumulatore `ACC`
+- Codici registri: `0..7` per `R0..R7`, `F` per `ACC`
 
 ---
 
