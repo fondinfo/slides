@@ -150,7 +150,7 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
     - **Codice operativo** + **operandi**
     - *Linguaggio macchina*: il significato dipende dalla CPU
     - Definito da interfaccia *ISA* : *Instruction Set Architecture* <br> <br>
-- Mini-ISA didattica: 4 bit *op-code* + 12 bit operando
+- **Pulce-16** (Parma Ultra Light Computer Engine): 4 bit *op-code* + 12 bit operando
     - Nell'esempio: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
     - Codice operativo: `ST` = **`0101$_{bin}$`**
     - Memorizza `ACC` in un indirizzo di memoria (operando)
@@ -162,7 +162,7 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 ---
 
-# ⭐ Mini-ISA didattica (16 bit)
+# ⭐ Pulce-16: ISA (16 bit)
 
 | Hex | Mnemonico | Operazione |
 | :--- | :--- | :--- |
@@ -197,7 +197,7 @@ Stato finale: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R
 
 ---
 
-# 🔬 Altre op Mini-ISA
+# 🔬 Altre op Pulce-16
 
 | Hex | Mnemonico | Operazione |
 | :--- | :--- | :--- |

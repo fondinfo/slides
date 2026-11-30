@@ -150,7 +150,7 @@ Grace Hopper, Margaret Hamilton — Women in CS courses: 37%, 1983 → 18%, 2013
     - **Opcode** + **operands**
     - *Machine language*: meaning depends on the CPU
     - Defined by *ISA* interface: *Instruction Set Architecture* <br> <br>
-- Didactic Mini-ISA: 4 bit *op-code* + 12 bit operand
+- **Pulce-16** (Parma Ultra Light Computer Engine): 4 bit *op-code* + 12 bit operand
     - In the example: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
     - Opcode: `ST` = **`0101$_{bin}$`**
     - Stores `ACC` into a memory address (operand)
@@ -162,7 +162,7 @@ Grace Hopper, Margaret Hamilton — Women in CS courses: 37%, 1983 → 18%, 2013
 
 ---
 
-# ⭐ Didactic Mini-ISA (16 bit)
+# ⭐ Pulce-16: ISA (16 bit)
 
 | Hex | Mnemonic | Operation |
 | :--- | :--- | :--- |
@@ -197,7 +197,7 @@ Final state: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R1
 
 ---
 
-# 🔬 Other Mini-ISA ops
+# 🔬 Other Pulce-16 ops
 
 | Hex | Mnemonic | Operation |
 | :--- | :--- | :--- |
