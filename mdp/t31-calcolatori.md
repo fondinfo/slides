@@ -173,7 +173,18 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 ---
 
-![](https://fondinfo.github.io/pulce/logo.svg) [🌐 Web Simulator & Docs](https://fondinfo.github.io/pulce/#docs)
+# 🔬 Esecuzione istruzioni
+
+![large](http://fondinfo.github.io/images/sys/cpu-exec.svg)
+
+- `ST 012`: `MEM[012] ← ACC`
+- Architetture con accumulatore, registro di *default*
+    - Lettura e scrittura in memoria
+    - P.es. `ADD R1` significa `ACC ← ACC + R1` ecc.
+
+---
+
+![](http://fondinfo.github.io/images/sys/pulce.svg) [🌐 Web Simulator & Docs](http://fondinfo.github.io/pulce/#docs)
 # ⭐ Pulce-16: ISA (16 bit)
 
 | Hex | Mnemonico | Operazione |
@@ -234,8 +245,10 @@ Stato finale: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R
 
 - **`SP`** (*Stack Pointer*): gestione stack delle chiamate
     - Memorizza indirizzo di ritorno
-    - Può memorizzare variabili locali
+    - Può memorizzare registri e variabili locali
     - Cresce verso gli indirizzi minori (in figura ↑)
+
+<br>
 
 | Hex | Mnemonico | Operazione |
 | :--- | :--- | :--- |
@@ -246,26 +259,15 @@ Stato finale: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R
 
 ---
 
-# 🔬 Esecuzione istruzioni
-
-![large](http://fondinfo.github.io/images/sys/cpu-exec.svg)
-
-- `ST 012`: `MEM[012] ← ACC`
-- Architetture con accumulatore, registro di *default*
-    - Lettura e scrittura in memoria
-    - P.es. `ADD R1` significa `ACC ← ACC + R1` ecc.
-
----
-
 ![large](http://fondinfo.github.io/images/sys/motherboard.svg)
 # ⭐ Architettura PC
 
 ![small](http://fondinfo.github.io/images/sys/motherboard-example.jpg)
 
 - *Northbridge*, ora integrato nella CPU
-    - Graphics & Memory Controller Hub (GMCH) : ~ 50 GB/s
+    - Graphics & Memory Controller Hub (GMCH) : ~ 50-100 GB/s
 - *Southbridge*, o “chipset”
-    - Dischi e periferiche di I/O : ~ 500 MB/s
+    - Dischi e periferiche di I/O : ~ 5 GB/s
 
 ---
 
