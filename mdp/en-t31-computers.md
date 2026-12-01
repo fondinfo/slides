@@ -172,11 +172,11 @@ Grace Hopper, Margaret Hamilton — Women in CS courses: 37%, 1983 → 18%, 2013
 | **`2vvv`** | `LDI vvv` | `ACC ← sext(vvv)` — Load immediate constant |
 | **`4xxx`** | `LD xxx` | `ACC ← MEM[xxx]` — Load word from RAM |
 | **`5xxx`** | `ST xxx` | `MEM[xxx] ← ACC` — Store word to RAM |
-| **`60sd`** | `MOV Rs Rd` | `Rd ← Rs` — Copy register |
 | **`700r`** | `LD [Rr]` | `ACC ← MEM[Rr]` — Indirect load from RAM |
 | **`710r`** | `ST [Rr]` | `MEM[Rr] ← ACC` — Indirect store to RAM |
 | **`800r`** | `ADD Rr` | `ACC ← ACC + Rr` — Integer arithmetic |
 | **`810r`** | `SUB Rr` | `ACC ← ACC - Rr` — Integer arithmetic |
+| **`90sd`** | `MOV Rs Rd` | `Rd ← Rs` — Copy register |
 
 ---
 
@@ -221,9 +221,9 @@ Final state: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R1
 | Hex | Mnemonic | Operation |
 | :--- | :--- | :--- |
 | **`0400`** | `RET` | `PC ← MEM[SP]; SP ← SP + 2` — Return from subroutine |
+| **`6xxx`** | `CALL xxx` | `SP ← SP - 2; MEM[SP] ← PC; PC ← xxx` — Call subroutine |
 | **`740d`** | `POP Rd` | `Rd ← MEM[SP]; SP ← SP + 2` — Pop word from stack |
 | **`750s`** | `PUSH Rs` | `SP ← SP - 2; MEM[SP] ← Rs` — Push word onto stack |
-| **`9xxx`** | `CALL xxx` | `SP ← SP - 2; MEM[SP] ← PC; PC ← xxx` — Call subroutine |
 
 >
 

@@ -172,11 +172,11 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 | **`2vvv`** | `LDI vvv` | `ACC ← sext(vvv)` — Scrittura immediata di costante |
 | **`4xxx`** | `LD xxx` | `ACC ← MEM[xxx]` — Lettura parola da RAM |
 | **`5xxx`** | `ST xxx` | `MEM[xxx] ← ACC` — Scrittura parola in RAM |
-| **`60sd`** | `MOV Rs Rd` | `Rd ← Rs` — Copia registro |
 | **`700r`** | `LD [Rr]` | `ACC ← MEM[Rr]` — Lettura indiretta da RAM |
 | **`710r`** | `ST [Rr]` | `MEM[Rr] ← ACC` — Scrittura indiretta in RAM |
 | **`800r`** | `ADD Rr` | `ACC ← ACC + Rr` — Aritmetica tra interi |
 | **`810r`** | `SUB Rr` | `ACC ← ACC - Rr` — Aritmetica tra interi |
+| **`90sd`** | `MOV Rs Rd` | `Rd ← Rs` — Copia registro |
 
 ---
 
@@ -221,9 +221,9 @@ Stato finale: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R
 | Hex | Mnemonico | Operazione |
 | :--- | :--- | :--- |
 | **`0400`** | `RET` | `PC ← MEM[SP]; SP ← SP + 2` — Ritorno da subroutine |
+| **`6xxx`** | `CALL xxx` | `SP ← SP - 2; MEM[SP] ← PC; PC ← xxx` — Chiamata a subroutine |
 | **`740d`** | `POP Rd` | `Rd ← MEM[SP]; SP ← SP + 2` — Estrae parola dallo stack |
 | **`750s`** | `PUSH Rs` | `SP ← SP - 2; MEM[SP] ← Rs` — Salva parola sullo stack |
-| **`9xxx`** | `CALL xxx` | `SP ← SP - 2; MEM[SP] ← PC; PC ← xxx` — Chiamata a subroutine |
 
 >
 
