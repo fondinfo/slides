@@ -138,30 +138,42 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 ![large](http://fondinfo.github.io/images/sys/cpu-fetch.svg)
 
-- Al termine di *fetch* : PC incrementato di due byte
-    - Punta alla prossima istruzione
-- Istruzioni di salto sovrascrivono PC
+- Al termine di *fetch*
+    - IR contiene istruzione da eseguire
+    - PC incrementato di due byte, punta alla prossima istruzione <br> (Istruzioni di salto sovrascrivono PC)
 
 ---
+
+| Codice | Registro |
+| :--- | :--- |
+| 0 | R0 |
+| 1 | R1 |
+| 2 | R2 |
+| 3 | R3 |
+| 4 | R4 |
+| 5 | R5 |
+| 6 | R6 |
+| 7 | R7 |
+| E | SP |
+| F | ACC |
 
 # ⭐ Interpretazione istruzioni
 
-- Al termine della fase di *fetch*, IR contiene l'istruzione da eseguire
-    - **Codice operativo** + **operandi**
-    - *Linguaggio macchina*: il significato dipende dalla CPU
-    - Definito da interfaccia *ISA* : *Instruction Set Architecture* <br> <br>
+- Istruzione in IR: **codice operativo** + **operandi**
+    - Secondo il *linguaggio macchina* della CPU
+    - Definito da sua *ISA* : *Instruction Set Architecture* <br><br>
 - **Pulce-16** : *Parma Ultra Light Computer for Education*
     - 4 bit *op-code* + 12 bit operando
-    - Nell'esempio: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
-    - Codice operativo: `ST` = **`0101$_{bin}$`**
-    - Memorizza `ACC` in un indirizzo di memoria (operando)
 - Se operando numerico ⇒ estensione da 12 a 16 bit
     - *Sign extension*: ricopiato a sx il valore del MSB
-    - -765: `1101 0000 0011` → `1111 1101 0000 0011`
-- Codici registri: `0..7` per `R0..R7`, `F` per `ACC`
+    - -765: `1101 0000 0011` → `1111 1101 0000 0011` <br><br>
+- Nell'esempio: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
+    - Codice operativo `5` = `ST` *(store)*: `MEM[012] ← ACC`
+    - Memorizza `ACC` in un indirizzo di memoria (operando)
 
 ---
 
+![](https://fondinfo.github.io/pulce/logo.svg) [🌐 Web Simulator & Docs](https://fondinfo.github.io/pulce/#docs)
 # ⭐ Pulce-16: ISA (16 bit)
 
 | Hex | Mnemonico | Operazione |
@@ -216,7 +228,14 @@ Stato finale: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R
 
 ---
 
+![small](http://fondinfo.github.io/images/comp/stack.svg)
+
 # 🔬 Stack e chiamate a funzione
+
+- **`SP`** (*Stack Pointer*): gestione stack delle chiamate
+    - Memorizza indirizzo di ritorno
+    - Può memorizzare variabili locali
+    - Cresce verso gli indirizzi minori (in figura ↑)
 
 | Hex | Mnemonico | Operazione |
 | :--- | :--- | :--- |
@@ -224,10 +243,6 @@ Stato finale: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R
 | **`6xxx`** | `CALL xxx` | `SP ← SP - 2; MEM[SP] ← PC; PC ← xxx` — Chiamata a subroutine |
 | **`740d`** | `POP Rd` | `Rd ← MEM[SP]; SP ← SP + 2` — Estrae parola dallo stack |
 | **`750s`** | `PUSH Rs` | `SP ← SP - 2; MEM[SP] ← Rs` — Salva parola sullo stack |
-
->
-
-**`SP`** (*Stack Pointer*, codice registro `E`) cresce verso gli indirizzi bassi.
 
 ---
 

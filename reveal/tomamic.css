@@ -563,11 +563,20 @@ table td, table th { padding: 2px; }
 .reveal .hljs-string { color: green; }
 .reveal .hljs-comment { color: dimgrey; }
 
-.reveal section table:first-child {
+.reveal section table:has(~ h1) {
   position: relative;
   float: right;
+  clear: right;
   font-size: 65%;
   margin: 15px;
+}
+
+.reveal pre:has(~ h1) {
+  position: relative;
+  float: right;
+  clear: right;
+  margin: 15px;
+  max-width: 400px;
 }
 
 .reveal .MathJax { color: black; }

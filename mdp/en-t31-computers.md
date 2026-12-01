@@ -138,30 +138,42 @@ Grace Hopper, Margaret Hamilton — Women in CS courses: 37%, 1983 → 18%, 2013
 
 ![large](http://fondinfo.github.io/images/sys/cpu-fetch.svg)
 
-- At the end of *fetch* : PC incremented by two bytes
-    - Points to the next instruction
-- Jump instructions overwrite PC
+- At the end of *fetch*
+    - IR contains the instruction to execute
+    - PC incremented by two bytes, points to the next instruction <br> (Jump instructions overwrite PC)
 
 ---
+
+| Code | Register |
+| :--- | :--- |
+| 0 | R0 |
+| 1 | R1 |
+| 2 | R2 |
+| 3 | R3 |
+| 4 | R4 |
+| 5 | R5 |
+| 6 | R6 |
+| 7 | R7 |
+| E | SP |
+| F | ACC |
 
 # ⭐ Instruction Interpretation
 
-- At the end of the *fetch* phase, IR contains the instruction to be executed
-    - **Opcode** + **operands**
-    - *Machine language*: meaning depends on the CPU
-    - Defined by *ISA* interface: *Instruction Set Architecture* <br> <br>
+- Instruction in IR: **opcode** + **operands**
+    - According to the CPU *machine language*
+    - Defined by its *ISA* : *Instruction Set Architecture* <br><br>
 - **Pulce-16** : *Parma Ultra Light Computer for Education*
     - 4 bit *op-code* + 12 bit operand
-    - In the example: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
-    - Opcode: `ST` = **`0101$_{bin}$`**
-    - Stores `ACC` into a memory address (operand)
 - If numeric operand ⇒ extension from 12 to 16 bits
     - *Sign extension*: MSB value copied to the left
-    - -765: `1101 0000 0011` → `1111 1101 0000 0011`
-- Register codes: `0..7` for `R0..R7`, `F` for `ACC`
+    - -765: `1101 0000 0011` → `1111 1101 0000 0011` <br><br>
+- In the example: **`5`** `012$_{hex}$` = **`0101`** `0000 0001 0010$_{bin}$`
+    - Opcode `5` = `ST` *(store)*: `MEM[012] ← ACC`
+    - Stores `ACC` into a memory address (operand)
 
 ---
 
+![](https://fondinfo.github.io/pulce/logo.svg) [🌐 Web Simulator & Docs](https://fondinfo.github.io/pulce/?lang=en#docs)
 # ⭐ Pulce-16: ISA (16 bit)
 
 | Hex | Mnemonic | Operation |
@@ -216,7 +228,14 @@ Final state: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R1
 
 ---
 
+![small](http://fondinfo.github.io/images/comp/stack.svg)
+
 # 🔬 Stack and function calls
+
+- **`SP`** (*Stack Pointer*): call stack management
+    - Stores return address
+    - Can store local variables
+    - Grows toward lower addresses (in figure ↑)
 
 | Hex | Mnemonic | Operation |
 | :--- | :--- | :--- |
@@ -224,10 +243,6 @@ Final state: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R1
 | **`6xxx`** | `CALL xxx` | `SP ← SP - 2; MEM[SP] ← PC; PC ← xxx` — Call subroutine |
 | **`740d`** | `POP Rd` | `Rd ← MEM[SP]; SP ← SP + 2` — Pop word from stack |
 | **`750s`** | `PUSH Rs` | `SP ← SP - 2; MEM[SP] ← Rs` — Push word onto stack |
-
->
-
-**`SP`** (*Stack Pointer*, register code `E`) grows toward lower addresses.
 
 ---
 
