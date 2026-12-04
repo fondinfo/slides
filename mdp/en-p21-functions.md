@@ -317,7 +317,7 @@ For example, with `x = 3` and `y = 4` the two results are `-2` and `4`
 
 ---
 
-![](http://fondinfo.github.io/images/fun/move-around.svg) Angles in *radians* <br> `$rad = deg \cdot \frac{\pi}{180}$`
+![](http://fondinfo.github.io/images/fun/move-around.svg) Angles in *radians* <br> $\theta_{rad} = \theta_{deg} \cdot \frac{\pi}{180}$
 # 🧪 Rays on Canvas
 
 - Displacement `$(r, \theta)$` relative to `$(x_0, y_0)$`
