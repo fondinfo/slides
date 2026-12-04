@@ -345,9 +345,9 @@ $$`
 
 `$f$` | `$f \cdot B$` |  `$\lfloor f \cdot B \rfloor$`  | weight
 ----------|-------------------|-------|---------
-`$0.375$` |       `$0.750$`   | `$0$` | `$2^{-1}$`
-`$0.750$` |       `$1.500$`   | `$1$` | `$2^{-2}$`
-`$0.500$` |       `$1.000$`   | `$1$` | `$2^{-3}$`
+`$0.375$` |       `$0.750$`   | `$0$` | `$2^{-1} = \frac{1}{2} = 0.5$`
+`$0.750$` |       `$1.500$`   | `$1$` | `$2^{-2} = \frac{1}{4} = 0.25$`
+`$0.500$` |       `$1.000$`   | `$1$` | `$2^{-3} = \frac{1}{8} = 0.125$`
 
 ---
 
@@ -438,29 +438,26 @@ y >> shift  # y = y / (2 ** shift)
 
 ---
 
-# Equality and Proximity
+# ⚠️ Equality and Proximity
 
 - Discrete approximation of real numbers
-- ⚠️ Pay attention to equality comparisons
+- Pay attention to equality comparisons
 
 ``` py
->>> 0.2 + 0.1 == 0.3
-False
+0.2 + 0.1 == 0.3 → False
 ```
 
 ``` py
-for i in range(360):
-    a = math.radians(i)
-    print(math.sin(a) ** 2 + math.cos(a) ** 2 == 1)  # fails ~¼ of times
+from math import sqrt
+for n in range(100):
+    print(sqrt(n) ** 2 == n)  # fails ~½ of times
 ```
 
 - *Solutions*: *proximity* comparisons — 👉 [`isclose`](https://docs.python.org/3/library/math.html#math.isclose)
 
-```
->>> abs(x - y) <= 10 ** -9
-True
->>> math.isclose(x, y)
-True
+``` py
+abs(x - y) <= 10 ** -9 → True
+math.isclose(x, y) → True
 ```
 
 ---

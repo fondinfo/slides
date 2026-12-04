@@ -318,7 +318,7 @@ Ad esempio, con `x = 3` e `y = 4` i due risultati sono `-2` e `4`
 
 ---
 
-![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](http://fondinfo.github.io/images/fun/move-around.svg) Angoli in *radianti* <br> `$rad = deg \cdot \frac{\pi}{180}$`
 # 🧪 Raggi sul canvas
 
 - Spostamento `$(r, \theta)$` rispetto a `$(x_0, y_0)$`

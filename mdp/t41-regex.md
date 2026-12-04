@@ -92,12 +92,12 @@
 - Operazione di concatenazione: `$\cdot$`
     - Propr. associativa: `$(x \cdot y) \cdot z = x \cdot (y \cdot z)$`
     - Non commutativa: `$x \cdot y \neq y \cdot x$`
-    - `$\Sigma^\star$` chiuso rispetto a `$\cdot$`: `$\Sigma^\star \times \Sigma^\star \to \Sigma^\star$`
+    - `$\Sigma^\star$` chiuso rispetto a `$\cdot$`: `$\Sigma^\star \times \Sigma^\star \to \Sigma^\star$` *(coppia → stringa)*
 - Potenza
     - `$x^n := x \cdot x \cdot x \cdot x \cdots$` (`$n$` volte)
 - Elemento neutro `$ε$`
     - Stringa vuota, `$\forall x \in \Sigma^\star, ε \cdot x = x \cdot ε = x$`
-- `$<\Sigma^\star, \cdot, ε>$`: monoide
+- `$<\Sigma^\star, \cdot, ε>$`: **monoide** *(insieme, op. associativa, elem. neutro)*
 
 ---
 
@@ -112,7 +112,7 @@
     - Concatenazione di‌ `$n$` stringhe qualsiasi di `$L$`
     - Es. `$L := \{ab, bb\}; L^2 = \{abab, abbb, bbab, bbbb\}$`
 - *Stella di Kleene*
-    - `$L^\star := \bigcup_{n=0}^∞ L^n, $`
+    - `$L^\star := \bigcup_{n=0}^\infty L^n = L^0 \cup L^1 \cup L^2 \cup \dots$`
     - Concatenazione arbitraria di‌ stringhe di `$L$`
     - `$L^\star$`: chiusura di `$L$` rispetto a `$\cdot$`
 

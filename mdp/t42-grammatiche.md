@@ -12,7 +12,7 @@
     - `$V_t$`: alfabeto finito di simboli **terminali**
     - `$V_n$`: … **non terminali** (variabili, categorie sintattiche)
     - `$V := V_t \cup V_n$`
-    - `$P$`: insieme di **produzioni**, <br> relaz. binarie `$V^\star \cdot V_n \cdot V^\star \times V^\star$` <br> `$<\alpha, \beta> \in P$` si indica con `$\alpha \to \beta$`
+    - `$P$`: insieme di **produzioni**, <br> relaz. binarie `$V^\star \cdot V_n \cdot V^\star \times V^\star$` *(almeno un non terminale a sx)* <br> `$<\alpha, \beta> \in P$` si indica con `$\alpha \to \beta$`
     - `$S \in V_n$`: **assioma**
 - `$L(G)$`: insieme delle stringhe di terminali ottenibili con finite operazioni di riscrittura
     - Applicazione delle regole di produzione, in vario modo
@@ -22,7 +22,7 @@
 # 💡️ Linguaggio generato da G
 
 - *Derivazione diretta* `$\to$`: riscrittura di una stringa tramite applicazione di una regola di produzione
-- *Derivazione* `$\to^\star$`: chiusura riflessiva e transitiva della derivazione diretta
+- *Derivazione* `$\to^\star$`: chiusura riflessiva e transitiva della derivazione diretta *(0, 1 o più passi)*
 - *Forma di frase* : stringa `$x : x \in V^\star, S \to^\star x$`
 - *Linguaggio generato* da `$G$`: forme di frase con soli simboli terminali
     - `$L(G) := \{x : x \in V_t^\star, S \to^\star x\}$`

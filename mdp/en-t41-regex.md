@@ -91,12 +91,12 @@
 - Concatenation operation: `$\cdot$`
     - Associative property: `$(x \cdot y) \cdot z = x \cdot (y \cdot z)$`
     - Not commutative: `$x \cdot y \neq y \cdot x$`
-    - `$\Sigma^\star$` closed with respect to `$\cdot$`: `$\Sigma^\star \times \Sigma^\star \to \Sigma^\star$`
+    - `$\Sigma^\star$` closed with respect to `$\cdot$`: `$\Sigma^\star \times \Sigma^\star \to \Sigma^\star$` *(pair → string)*
 - Power
     - `$x^n := x \cdot x \cdot x \cdot x \cdots$` (`$n$` times)
 - Identity element `$ε$`
     - Empty string, `$\forall x \in \Sigma^\star, ε \cdot x = x \cdot ε = x$`
-- `$<\Sigma^\star, \cdot, ε>$`: monoid
+- `$<\Sigma^\star, \cdot, ε>$`: **monoid** *(set, associative op., identity elem.)*
 
 ---
 
@@ -111,7 +111,7 @@
     - Concatenation of `$n$` arbitrary strings from `$L$`
     - E.g., `$L := \{ab, bb\}; L^2 = \{abab, abbb, bbab, bbbb\}$`
 - *Kleene Star*
-    - `$L^\star := \bigcup_{n=0}^∞ L^n, $`
+    - `$L^\star := \bigcup_{n=0}^\infty L^n = L^0 \cup L^1 \cup L^2 \cup \dots$`
     - Arbitrary concatenation of strings from `$L$`
     - `$L^\star$`: closure of `$L$` with respect to `$\cdot$`
 
