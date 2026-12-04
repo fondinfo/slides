@@ -1766,7 +1766,7 @@ array([1., 1.])
 array([0, 0])
 ```
 
-`$$ \forall_i, det(λ_i I − A) = 0, A·vᵢ = λᵢvᵢ $$`
+$$ \forall_i, det(λ_i I − A) = 0, A·vᵢ = λᵢvᵢ $$
 
 ---
 
@@ -2419,7 +2419,7 @@ plt.show()
     - Evaluate and plot the distribution of degrees
 - Compare the distributions with a power-law function
 
-`$$ y = a \cdot x^{-k}, 2 \leq k \leq 3 $$`
+$$ y = a \cdot x^{-k}, 2 \leq k \leq 3 $$
 
 >
 

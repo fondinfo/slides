@@ -68,7 +68,7 @@
 
 - The *Minimax* algorithm calculates the optimal choice for a given game state
 - Uses a simple recursive calculation of the utility value of each subsequent state
-- Directly implements the mathematical operation `$min$`, or `$max$`
+- Directly implements the mathematical operation $min$, or $max$
 - The recursion proceeds to the bottom of the game state tree
 - After reaching the leaf nodes…
     - Values propagated backward, upwards
@@ -84,9 +84,9 @@
     - Basis for developing more practical algorithms
 - *Minimax* assumption: possible to generate all terminal states
 - Complete depth-first exploration of the game tree
-- *Minimax* time complexity: `$O(b^n)$`
-    - `$n$`: maximum tree depth
-    - `$b$`: legal moves in each state
+- *Minimax* time complexity: $O(b^n)$
+    - $n$: maximum tree depth
+    - $b$: legal moves in each state
 
 ---
 
@@ -94,10 +94,10 @@
 
 - There are games much more complex than Tic-Tac-Toe
 - For example, the game of *chess*
-- Branching factor of approximately `$35$`
-- Often, games with over `$50$` moves per player
-- Search space of `$35^{100}$`
-- In reality, only `$10^{40}$` legal positions
+- Branching factor of approximately $35$
+- Often, games with over $50$ moves per player
+- Search space of $35^{100}$
+- In reality, only $10^{40}$ legal positions
 
 ---
 
@@ -181,7 +181,7 @@ $$
 - ② Reflects real chances of winning
     - Degree of *confidence* in the winning estimate
     - A has a greater value than B
-    - `$\iff$` In A there are more chances of winning than in B
+    - $\iff$ In A there are more chances of winning than in B
 - ③ *Efficient* to calculate
 
 ---
@@ -269,35 +269,35 @@ function negamax(node, depth, color) is
 - Trick to calculate the correct *Minimax* decision…
     - Without fully exploring every branch of the tree
 - *Alpha-Beta Pruning* technique
-    - If a player can make a move towards a node `$n$`
+    - If a player can make a move towards a node $n$
     - But at a higher level in the tree can make a better choice
-    - Then node `$n$` will never be reached
+    - Then node $n$ will never be reached
 
 ---
 
 # Idea for Pruning
 
-- Game position `$n$`
-- If a player has a better choice at the level of node `$m$`
-    - With `$m$` being a parent node of `$n$`
-    - Or any ancestor node of `$n$`
-- `$\implies$` `$n$` will never be reached in a real game
-- So, if we eventually discover enough about `$n$`
+- Game position $n$
+- If a player has a better choice at the level of node $m$
+    - With $m$ being a parent node of $n$
+    - Or any ancestor node of $n$
+- $\implies$ $n$ will never be reached in a real game
+- So, if we eventually discover enough about $n$
     - By examining only some of its descendants
-    - Then we can immediately prune the entire branch of `$n$`
-    - We remove node `$n$` from those to evaluate
+    - Then we can immediately prune the entire branch of $n$
+    - We remove node $n$ from those to evaluate
 
 ---
 
 ![large](http://fondinfo.github.io/images/comp/alphabeta-prune.png)
 # Nodes Not Actually Useful
 
-- Consider a node `$n$` in the tree
+- Consider a node $n$ in the tree
 - Will the player move towards that node?
 - If there is a better choice
     - At the parent node level
     - At every higher level...
-- Then `$n$` will never be reached during the game
+- Then $n$ will never be reached during the game
 
 ---
 
@@ -305,20 +305,20 @@ function negamax(node, depth, color) is
 
 - Alpha-Beta pruning is named after the following two parameters
     - They describe the limits recorded for values appearing along the path
-- **`$\alpha$`** = highest value found so far by *Max*
+- **$\alpha$** = highest value found so far by *Max*
     - At any point on the path where *Max* plays
-- **`$\beta$`** = lowest value found so far by *Min*
+- **$\beta$** = lowest value found so far by *Min*
     - At any point on the path where *Min* plays
 
 ---
 
 # Updating α and β
 
-- The Alpha-Beta algorithm continuously updates the values of `$\alpha$` and `$\beta$`
+- The Alpha-Beta algorithm continuously updates the values of $\alpha$ and $\beta$
 - Prunes the branches of a node (i.e., stops recursive calls)
 - As soon as the current node's value proves worse
-    - Than the `$\alpha$` threshold, for *Max*
-    - Than the `$\beta$` threshold, for *Min*
+    - Than the $\alpha$ threshold, for *Max*
+    - Than the $\beta$ threshold, for *Min*
 - *Minimax* search is depth-first
     - Only one path is considered at a time
     - Only nodes on that path are in memory
@@ -328,25 +328,25 @@ function negamax(node, depth, color) is
 # How Alpha-Beta Works
 
 - Let *Max* be the player and *Min* be the opponent
-- **`$\alpha$`** is the minimum score obtainable by *Max*
+- **$\alpha$** is the minimum score obtainable by *Max*
     - Starting from the given position
-    - At the beginning of the algorithm, it is `$−\infty$`
-    - During the search, `$α :=$` best value obtained by Max
-- **`$\beta$`** is the maximum score obtainable by *Min*
+    - At the beginning of the algorithm, it is $−\infty$
+    - During the search, $α :=$ best value obtained by Max
+- **$\beta$** is the maximum score obtainable by *Min*
     - Starting from the same position
-    - At the beginning of the algorithm, it is `$+\infty$`
-    - During calculations, `$β :=$` best value obtained by Min
+    - At the beginning of the algorithm, it is $+\infty$
+    - During calculations, $β :=$ best value obtained by Min
 
 ---
 
 # Depth-First Search
 
 - The search is similar to normal *Minimax*
-- However, the values of `$\alpha$` and `$\beta$` are updated for each node
+- However, the values of $\alpha$ and $\beta$ are updated for each node
     - As the search deepens
 - *Minimax* search: depth-first
     - Consider only nodes along a single path in the tree
-    - Parameters `$\alpha$` and `$\beta$` calculated for each point on the path
+    - Parameters $\alpha$ and $\beta$ calculated for each point on the path
 - ⇒ `$α < β$` must always hold
     - When they contradict, prune
 
@@ -354,28 +354,28 @@ function negamax(node, depth, color) is
 
 # Pruning Conditions
 
-- A leaf node has `$\alpha = \beta = f$`
-    - Value of the utility function `$f$`
+- A leaf node has $\alpha = \beta = f$
+    - Value of the utility function $f$
 - For a *Max* node
-    - `$\alpha$` = greater utility value among child nodes
-    - `$\beta$` = `$\beta$` of the parent node
+    - $\alpha$ = greater utility value among child nodes
+    - $\beta$ = $\beta$ of the parent node
 - For a *Min* node
-    - `$\alpha$` = `$\alpha$` of the parent node
-    - `$\beta$` = smaller utility value among child nodes
+    - $\alpha$ = $\alpha$ of the parent node
+    - $\beta$ = smaller utility value among child nodes
 - For each node, it should hold that
-    - `$\alpha \leq f \leq \beta$`
+    - $\alpha \leq f \leq \beta$
     - Otherwise, it can be pruned
 
 ---
 
 # Utility and Thresholds
 
-- Alpha-beta search updates the values of `$\alpha$` and `$\beta$` at each node
+- Alpha-beta search updates the values of $\alpha$ and $\beta$ at each node
 - Prunes branches
 - That is, it terminates recursive calls
 - When it determines that the value of the current node
-- Is worse than `$\alpha$`, for *Max*, or...
-- Is worse than `$\beta$`, for *Min*
+- Is worse than $\alpha$, for *Max*, or...
+- Is worse than $\beta$, for *Min*
 
 ---
 
@@ -468,12 +468,12 @@ function negamax(node, depth, α, β, color) is
 - Effectiveness highly dependent on the order of node analysis
 - Advantageous to try examining the most promising nodes first
 - *If* nodes can be ordered, then…
-    - Alpha-beta needs to examine only `$O(b^{d/2})$` nodes
-    - Instead of `$O(b^d)$`, for *Minimax*
-    - That is, the effective branching factor becomes `$b^{1/2}=\sqrt{b}$`
+    - Alpha-beta needs to examine only $O(b^{d/2})$ nodes
+    - Instead of $O(b^d)$, for *Minimax*
+    - That is, the effective branching factor becomes $b^{1/2}=\sqrt{b}$
 - Node reduction
     - From a certain complexity, to its square root
-    - The search depth `$d$` can be doubled
+    - The search depth $d$ can be doubled
 - In chess, for example
-    - It goes from ~ `$b=35$` to `$b=6$`
+    - It goes from ~ $b=35$ to $b=6$
     - Sequences of moves of double length are explored

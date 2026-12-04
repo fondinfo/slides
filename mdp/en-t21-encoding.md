@@ -29,10 +29,10 @@
 
 - A system based on symbols, which allows the representation of information
 - *Symbol*: atomic element
-- *Alphabet*: set of possible symbols (`$A$`)
+- *Alphabet*: set of possible symbols ($A$)
 - *Cardinality* of the code: number of symbols in the alphabet
-- *String*: sequence of symbols (`$s \in A^\star$`)
-- *Language*: set of well-formed strings (`$L \subseteq A^\star$`)
+- *String*: sequence of symbols ($s \in A^\star$)
+- *Language*: set of well-formed strings ($L \subseteq A^\star$)
 
 ---
 
@@ -46,11 +46,11 @@
 N = c_0 \cdot base^0 + c_1 \cdot base^1 + \cdots + c_n \cdot base^n
 $$`
 
-- Ex. `$587_{dec} = 7 \cdot 10^0 + 8 \cdot 10^1 + 5 \cdot 10^2$`
+- Ex. $587_{dec} = 7 \cdot 10^0 + 8 \cdot 10^1 + 5 \cdot 10^2$
 - Commonly used positional numbering systems
-    - Decimal (base 10; c: `$0-9$`)
-    - Binary (base 2; c: `$0-1$`)
-    - Hexadecimal (base 16; c: `$0-9, A-F$`)
+    - Decimal (base 10; c: $0-9$)
+    - Binary (base 2; c: $0-1$)
+    - Hexadecimal (base 16; c: $0-9, A-F$)
 
 ---
 
@@ -73,7 +73,7 @@ $$`
 ![](http://fondinfo.github.io/images/repr/sum-binary.jpg)
 # 💡️ Binary Code
 
-- Base 2; c: `$0-1$`
+- Base 2; c: $0-1$
 - Digital information in computers represented by a sequence of 0s and 1s
     - System invented by Leibniz, ~1700
     - Zuse's programmable computer, ~1940
@@ -97,24 +97,24 @@ $$`
 - *(2)* The remainder is the value of the new bit, to the left
 - *(3)* The quotient is the number to continue with *(loop)*
 - That is, continue dividing the quotient by 2 until it becomes zero
-- Ex.: `$35_{dec} = 00100011_{bin} = 1·2^0 + 1·2^1 + 1·2^5$`
+- Ex.: $35_{dec} = 00100011_{bin} = 1·2^0 + 1·2^1 + 1·2^5$
 
-`$n$`  | `$n \div B$` | `$n \bmod B$` | weight
+$n$  | $n \div B$ | $n \bmod B$ | weight
 -------|--------------|---------------|-------
-`$35$` |       `$17$` |         `$1$` | `$1 = 2^0$`
-`$17$` |        `$8$` |         `$1$` | `$2 = 2^1$`
- `$8$` |        `$4$` |         `$0$` | `$4 = 2^2$`
- `$4$` |        `$2$` |         `$0$` | `$8 = 2^3$`
- `$2$` |        `$1$` |         `$0$` | `$16 = 2^4$`
- `$1$` |        `$0$` |         `$1$` | `$32 = 2^5$`
+$35$ |       $17$ |         $1$ | $1 = 2^0$
+$17$ |        $8$ |         $1$ | $2 = 2^1$
+ $8$ |        $4$ |         $0$ | $4 = 2^2$
+ $4$ |        $2$ |         $0$ | $8 = 2^3$
+ $2$ |        $1$ |         $0$ | $16 = 2^4$
+ $1$ |        $0$ |         $1$ | $32 = 2^5$
 
 ---
 
 ![](http://fondinfo.github.io/images/repr/binary-fingers.svg) … 819
 # 🧪 Natural Numbers
 
-- Represent a natural number `$N$` in binary form
-- `$k$` bits are needed, such that `$2^k > N$`
+- Represent a natural number $N$ in binary form
+- $k$ bits are needed, such that `$2^k > N$`
 - E.g. 4 bits for natural numbers from 0 to 15
 - A computer assigns a fixed number of bits for different types of information
     - Cases of non-representable values
@@ -126,14 +126,14 @@ $$`
 
 | | |
 |---|---|
-| `$2^1 = 2$`   | `$2^9 = 512$` |
-| `$2^2 = 4$`   | `$2^{10} = 1024$` |
-| `$2^3 = 8$`   | `$2^{11} = 2048$` |
-| `$2^4 = 16$`  | `$2^{12} = 4096$` |
-| `$2^5 = 32$`  | `$2^{16} = 65'536$` |
-| `$2^6 = 64$`  | `$2^{24} = 16'777'216$` |
-| `$2^7 = 128$` | `$2^{32} = 4'294'967'296$` |
-| `$2^8 = 256$` | `$2^{64} ≃ 16 × 10^{18}$` |
+| $2^1 = 2$   | $2^9 = 512$ |
+| $2^2 = 4$   | $2^{10} = 1024$ |
+| $2^3 = 8$   | $2^{11} = 2048$ |
+| $2^4 = 16$  | $2^{12} = 4096$ |
+| $2^5 = 32$  | $2^{16} = 65'536$ |
+| $2^6 = 64$  | $2^{24} = 16'777'216$ |
+| $2^7 = 128$ | $2^{32} = 4'294'967'296$ |
+| $2^8 = 256$ | $2^{64} ≃ 16 × 10^{18}$ |
 
 $1K = 2^{10} ≃ 10^3$, $1M = 2^{20} ≃ 10^6$, $1G = 2^{30} ≃ 10^9$
 
@@ -153,7 +153,7 @@ $1K = 2^{10} ≃ 10^3$, $1M = 2^{20} ≃ 10^6$, $1G = 2^{30} ≃ 10^9$
 ![small](http://fondinfo.github.io/images/repr/bin-hex.png)
 
 - Group of 4 bits: 16 different configurations
-    - *Arrangements with repetition*: `$2^4 = 16$`
+    - *Arrangements with repetition*: $2^4 = 16$
 - Each configuration corresponds to one of the 16 hexadecimal symbols
 
 ---
@@ -330,34 +330,34 @@ $$`
     - **Fixed-point**: sign, integer part, decimal part
     - **Floating-point**: sign, mantissa, exponent
 - In base 10, [scientific notation](https://it.wikipedia.org/wiki/Notazione_scientifica)
-    - Number expressed as: `$m \times 10^n$`
-    - `$m$` *mantissa*, `$n$` *exponent*
+    - Number expressed as: $m \times 10^n$
+    - $m$ *mantissa*, $n$ *exponent*
     - Normalized form: `$1 \leq m < 10$`
-    - E.g. Avogadro's number: `$N_A=6.02214076 \times 10^{23}$`
+    - E.g. Avogadro's number: $N_A=6.02214076 \times 10^{23}$
 
 ---
 
 # ⭐ Fractional Part in Binary
 
-- **➊** Multiply the fractional part (`$f$`) by 2
-- **➋** Assign the integer part of the result (`$\lfloor f \cdot B \rfloor$`) as the bit value *(loop)*
+- **➊** Multiply the fractional part ($f$) by 2
+- **➋** Assign the integer part of the result ($\lfloor f \cdot B \rfloor$) as the bit value *(loop)*
 - That is: continue multiplying the fractional part of the result by 2... <br> until it becomes zero
 
-`$f$` | `$f \cdot B$` |  `$\lfloor f \cdot B \rfloor$`  | weight
+$f$ | $f \cdot B$ |  $\lfloor f \cdot B \rfloor$  | weight
 ----------|-------------------|-------|---------
-`$0.375$` |       `$0.750$`   | `$0$` | `$2^{-1} = \frac{1}{2} = 0.5$`
-`$0.750$` |       `$1.500$`   | `$1$` | `$2^{-2} = \frac{1}{4} = 0.25$`
-`$0.500$` |       `$1.000$`   | `$1$` | `$2^{-3} = \frac{1}{8} = 0.125$`
+$0.375$ |       $0.750$   | $0$ | $2^{-1} = \frac{1}{2} = 0.5$
+$0.750$ |       $1.500$   | $1$ | $2^{-2} = \frac{1}{4} = 0.25$
+$0.500$ |       $1.000$   | $1$ | $2^{-3} = \frac{1}{8} = 0.125$
 
 ---
 
 # 🧪 Fixed-point
 
-- Number expressed as: `$r = (i, f)$`
-    - **`$i$`** is the integer part, `$n_1$` bits
-    - **`$f$`** is the fractional part, `$n_2$` bits
+- Number expressed as: $r = (i, f)$
+    - **$i$** is the integer part, $n_1$ bits
+    - **$f$** is the fractional part, $n_2$ bits
 - Constant precision along the real axis
-    - E.g. `$f$` of 3 bits, consecutive values always spaced by 1/8
+    - E.g. $f$ of 3 bits, consecutive values always spaced by 1/8
     - Between each integer and the next, we can represent 8 values
 
 ![](http://fondinfo.github.io/images/repr/fixed-point.png)
@@ -366,10 +366,10 @@ $$`
 
 # ⭐ Floating-point
 
-- Number expressed as: `$r = ±(1+f) \times 2^n$`
-    - **`$n$`** is the integer exponent (or characteristic), `$n_1$` bits
-    - **`$f$`** is the fractional part (`$0 \leq f < 1$`), `$n_2$` bits
-    - `$2$` is the base, `$m = 1+f$` is also called *mantissa*
+- Number expressed as: $r = ±(1+f) \times 2^n$
+    - **$n$** is the integer exponent (or characteristic), $n_1$ bits
+    - **$f$** is the fractional part (`$0 \leq f < 1$`), $n_2$ bits
+    - $2$ is the base, $m = 1+f$ is also called *mantissa*
 - Variable precision along the real axis; e.g.:
     - `$f \in \{0, \frac{1}{4}, \frac{2}{4}, \frac{3}{4}\}$`, 2 bits <br> `$n \in \{-2, -1, 0, 1\}$`, 2 bits
 
@@ -383,11 +383,11 @@ $$`
 
 # ⭐ IEEE 754 double & single
 
-- **Double precision**: *64 bits* (~ `$10^{±308}$`, with 16 decimal digits)
+- **Double precision**: *64 bits* (~ $10^{±308}$, with 16 decimal digits)
     - 1 sign bit, 11 exponent bits, 52 fraction bits
-    - `$1023$` (`$=2^{11-1} - 1$`) is added to the exponent
-- **Single precision**: *32 bits* (~ `$10^{±38}$`, with 7 decimal digits)
-    - `$127$` (`$=2^{8-1} - 1$`) is added to the exponent
+    - $1023$ ($=2^{11-1} - 1$) is added to the exponent
+- **Single precision**: *32 bits* (~ $10^{±38}$, with 7 decimal digits)
+    - $127$ ($=2^{8-1} - 1$) is added to the exponent
 
 ![large](http://fondinfo.github.io/images/repr/ieee754-32-ex.svg)
 
@@ -399,10 +399,10 @@ $$`
 
 # ⭐ IEEE 754 half-precision
 
-- **Half precision**: *16 bits* (~ `$10^{±4.8}$` with 3 decimal digits)
+- **Half precision**: *16 bits* (~ $10^{±4.8}$ with 3 decimal digits)
     - Used in GPUs (↓precision ↑speed)
-- `$15$` (`$=2^{5 − 1} − 1$`) is added to the exponent
-- `$-118.625 = -1110110.101_{bin} = -1.110110101_{bin} × 2^6$`
+- $15$ ($=2^{5 − 1} − 1$) is added to the exponent
+- $-118.625 = -1110110.101_{bin} = -1.110110101_{bin} × 2^6$
 
 ![small](http://fondinfo.github.io/images/repr/ieee754-16-ex.svg)
 

@@ -9,24 +9,24 @@
 # 💡️ Grammatiche di Chomsky
 
 - Grammatica `$G := <V_t, V_n, P, S>$`
-    - `$V_t$`: alfabeto finito di simboli **terminali**
-    - `$V_n$`: … **non terminali** (variabili, categorie sintattiche)
-    - `$V := V_t \cup V_n$`
-    - `$P$`: insieme di **produzioni**, <br> relaz. binarie `$V^\star \cdot V_n \cdot V^\star \times V^\star$` *(almeno un non terminale a sx)* <br> `$<\alpha, \beta> \in P$` si indica con `$\alpha \to \beta$`
-    - `$S \in V_n$`: **assioma**
-- `$L(G)$`: insieme delle stringhe di terminali ottenibili con finite operazioni di riscrittura
+    - $V_t$: alfabeto finito di simboli **terminali**
+    - $V_n$: … **non terminali** (variabili, categorie sintattiche)
+    - $V := V_t \cup V_n$
+    - $P$: insieme di **produzioni**, <br> relaz. binarie $V^\star \cdot V_n \cdot V^\star \times V^\star$ *(almeno un non terminale a sx)* <br> `$<\alpha, \beta> \in P$` si indica con $\alpha \to \beta$
+    - $S \in V_n$: **assioma**
+- $L(G)$: insieme delle stringhe di terminali ottenibili con finite operazioni di riscrittura
     - Applicazione delle regole di produzione, in vario modo
 
 ---
 
 # 💡️ Linguaggio generato da G
 
-- *Derivazione diretta* `$\to$`: riscrittura di una stringa tramite applicazione di una regola di produzione
-- *Derivazione* `$\to^\star$`: chiusura riflessiva e transitiva della derivazione diretta *(0, 1 o più passi)*
-- *Forma di frase* : stringa `$x : x \in V^\star, S \to^\star x$`
-- *Linguaggio generato* da `$G$`: forme di frase con soli simboli terminali
+- *Derivazione diretta* $\to$: riscrittura di una stringa tramite applicazione di una regola di produzione
+- *Derivazione* $\to^\star$: chiusura riflessiva e transitiva della derivazione diretta *(0, 1 o più passi)*
+- *Forma di frase* : stringa $x : x \in V^\star, S \to^\star x$
+- *Linguaggio generato* da $G$: forme di frase con soli simboli terminali
     - `$L(G) := \{x : x \in V_t^\star, S \to^\star x\}$`
-- *Equivalenza* tra `$G_1$` e `$G_2$`: `$L(G_1) = L(G_2)$`
+- *Equivalenza* tra $G_1$ e $G_2$: $L(G_1) = L(G_2)$
 
 ---
 
@@ -49,21 +49,21 @@
 
 - `$G_{12} := <\{a,b\}, \{F,G\}, P_{12}, F>$`
 - `$P_{12} := \\ \{F \to ab, F \to aG, G \to Fb\} = \\ \{F \to ab | aG, G \to Fb\}$`
-- `$G_{11}$` e `$G_{12}$` sono equivalenti
+- $G_{11}$ e $G_{12}$ sono equivalenti
     - Generano lo stesso linguaggio
 
 ---
 
 # 🧪 Confronto tra grammatiche
 
-- Produzioni di `$G_{21}$`
+- Produzioni di $G_{21}$
     - `$S \to b | aA \\ A \to aS$`
-- Produzioni di `$G_{22}$`
+- Produzioni di $G_{22}$
     - `$S \to Ab | b \\ A \to aAa | aa$`
-- Produzioni di `$G_{23}$`
+- Produzioni di $G_{23}$
     - `$S \to Ab \\ A \to Aaa | \varepsilon$`
-- Tre grammatiche, tutte con alfabeti `$\{a, b\}$`, `$\{S, A\}$` e assioma `$S$`
-- ❓ `$G_{21}, G_{22}, G_{23}$` sono equivalenti? Generare i 3 *alberi delle frasi*
+- Tre grammatiche, tutte con alfabeti `$\{a, b\}$`, `$\{S, A\}$` e assioma $S$
+- ❓ $G_{21}, G_{22}, G_{23}$ sono equivalenti? Generare i 3 *alberi delle frasi*
     - Generano tutte il linguaggio `$\{a^{2n}b\}$`
 
 ---
@@ -80,11 +80,11 @@ P_5 := bB \to bb \\
 P_6 := bC \to bc \\
 P_7 := cC \to cc$`
 - ❓ Trovare le produzioni che generano $aaabbbccc$
-    - Soluzione: `$P_1,P_1,P_2,P_3,P_3,P_3,P_4,P_5,P_5,P_6,P_7,P_7$`
+    - Soluzione: $P_1,P_1,P_2,P_3,P_3,P_3,P_4,P_5,P_5,P_6,P_7,P_7$
 
 >
 
-Vedremo che `$P_3$` rende la grammatica di tipo 0, RE
+Vedremo che $P_3$ rende la grammatica di tipo 0, RE
 
 ---
 
@@ -133,19 +133,19 @@ Vedremo che `$P_3$` rende la grammatica di tipo 0, RE
 # ⭐ Classificazione di Chomsky
 
 - **Tipo 0**: grammatiche **RE**, *ricorsivam. enumerabili*
-    - `$\alpha A\beta  \to \gamma $` (*non limitate*)
+    - $\alpha A\beta  \to \gamma $ (*non limitate*)
 - **Tipo 1**: grammatiche **CS**, *contestuali*
-    - `$\alpha A\beta  \to \alpha \gamma \beta$` (`$\gamma \neq \varepsilon$`)
+    - $\alpha A\beta  \to \alpha \gamma \beta$ ($\gamma \neq \varepsilon$)
 - **Tipo 2**: grammatiche **CF**, *non contestuali*
-    - `$A \to \gamma$`
+    - $A \to \gamma$
 - **Tipo 3**: grammatiche **REG**, *regolari*
-    - REG destre: `$A \to aB$`, oppure `$A \to b$`, oppure `$A \to \varepsilon$`
-    - REG sinistre: `$A \to Ba$`, oppure `$A \to b$`, oppure `$A \to \varepsilon$`
+    - REG destre: $A \to aB$, oppure $A \to b$, oppure $A \to \varepsilon$
+    - REG sinistre: $A \to Ba$, oppure $A \to b$, oppure $A \to \varepsilon$
     - Coincide con classe dei linguaggi definiti da *regex*
 
 >
 
-`$A, B \in V_n; a, b \in V_t; \alpha , \beta , \gamma  \in V^\star$`
+$A, B \in V_n; a, b \in V_t; \alpha , \beta , \gamma  \in V^\star$
 
 ---
 
@@ -159,7 +159,7 @@ Vedremo che `$P_3$` rende la grammatica di tipo 0, RE
 
 >
 
-✶ Nell'es. `$G_0$` già visto, sostituire `$P_3$` con: <br>
+✶ Nell'es. $G_0$ già visto, sostituire $P_3$ con: <br>
 `$P_{3a} := CB \to HB \\ P_{3b} := HB \to HC \\ P_{3c} := HC \to BC$`
 
 ---
@@ -225,28 +225,28 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 ![](http://fondinfo.github.io/images/comp/pumping-lemma-3.svg)
 # 🥷 Pumping lemma REG
 
-- Formalmente, `$\forall L$` regolare...
+- Formalmente, $\forall L$ regolare...
     - `$\exists k : \forall z \in L, |z| \geq k \\ \exists u,v,w : z=u v w, |uv| \leq k, |v| \geq 1 \\ u v^i w \in L, \forall i \geq 0$`
 - In ogni stringa abbastanza lunga,
     - c'è una parte che si può ripetere,
-    - generando un'altra stringa di `$L$`
+    - generando un'altra stringa di $L$
 - Per input abbastanza lungo, albero sintattico con ripetizioni di uno stesso non-terminale
 - Oppure: un Automa a Stati Finiti (…), per input abbastanza lungo, torna in stato già visitato
 
 >
 
-Esempio con `$G_{21}$`: `$S \to b | aA; A \to aS$`
+Esempio con $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
 ![](http://fondinfo.github.io/images/comp/pumping-lemma-2.svg)
 # 🥷 Pumping lemma CF
 
-- Formalmente, `$\forall L$` non contestuale...
+- Formalmente, $\forall L$ non contestuale...
     - `$\exists k : \forall z \in L, |z| \geq k \\ \exists u,v,w,x,y : \\ z=uvwxy, |vwx| \leq k,|vx| \geq 1 \\ u v^i w x^i y \in L, \forall i \geq 0$`
 - In ogni stringa abbastanza lunga,
     - ci sono due parti che si possono
-    - ripetere assieme, restando in `$L$`
+    - ripetere assieme, restando in $L$
 - Per input abbastanza lungo, albero sintattico con ripetizioni di uno stesso non-terminale
 
 ---
@@ -254,12 +254,12 @@ Esempio con `$G_{21}$`: `$S \to b | aA; A \to aS$`
 # 🥷 Corollari dei due lemmi
 
 - ⇒ `$L := \{a^n b^n : n \geq 0\}$` non è REG
-    * Si prende `$a^m b^m, m>k \to |uv|<m$`, sono tutte `$a$`…
+    * Si prende `$a^m b^m, m>k \to |uv|<m$`, sono tutte $a$…
 - ⇒ `$L := \{a^n b^n c^n : n \geq 0\}$` non è CF
     * Si prende `$a^m b^m c^m, m>k \to |vwx|<m$`
-    * Se `$v$` e `$x$` con più simboli diversi, `$u v^2 w x^2 y$` con simboli mescolati
-    * Se `$v$` e `$x$` con un solo simbolo, `$u v^2 w x^2 y$` con numero diverso di `$a, b, c$`
-    * In entrambi i casi la nuova stringa `$z' \notin L$`
+    * Se $v$ e $x$ con più simboli diversi, $u v^2 w x^2 y$ con simboli mescolati
+    * Se $v$ e $x$ con un solo simbolo, $u v^2 w x^2 y$ con numero diverso di $a, b, c$
+    * In entrambi i casi la nuova stringa $z' \notin L$
 
 ---
 

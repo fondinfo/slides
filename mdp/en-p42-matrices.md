@@ -609,7 +609,7 @@ Bishops move any number of steps diagonally
 
 ---
 
-![](http://fondinfo.github.io/images/misc/resistors.png) `$$R_{ser} = \sum_i R_i$$` `$$\frac{1}{R_{par}} = \sum_i \frac{1}{R_i}$$`
+![](http://fondinfo.github.io/images/misc/resistors.png) $$R_{ser} = \sum_i R_i$$ $$\frac{1}{R_{par}} = \sum_i \frac{1}{R_i}$$
 # Resistors from file
 
 - Read a sequence of electrical resistance values from a file

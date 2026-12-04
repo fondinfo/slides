@@ -26,14 +26,14 @@
 
 # 💡️ Alphabets and Strings
 
-- Alphabet `$\Sigma$`: set of symbols
-- String `$s$`: sequence of symbols from `$\Sigma$`
-    - `$s \in \Sigma^\star$`, set of all strings
-    - `$\varepsilon$`: empty string
-    - `$|s|$`: length of string `$s$`
-- Language `$L \subseteq \Sigma^\star$`
+- Alphabet $\Sigma$: set of symbols
+- String $s$: sequence of symbols from $\Sigma$
+    - $s \in \Sigma^\star$, set of all strings
+    - $\varepsilon$: empty string
+    - `$|s|$`: length of string $s$
+- Language $L \subseteq \Sigma^\star$
     - Subset of all possible strings
-    - Grammar: formal rules to define "well-formed strings" of `$L$`
+    - Grammar: formal rules to define "well-formed strings" of $L$
 
 ---
 
@@ -76,26 +76,26 @@
 
 # 💡️ Operations on Languages
 
-- `$L_1$` and `$L_2$` languages on `$\Sigma^\star$` (two sets of strings)
+- $L_1$ and $L_2$ languages on $\Sigma^\star$ (two sets of strings)
 - *Union*
     - `$L_1 \cup L_2 := \{x \in \Sigma^\star : x \in L_1 \lor x \in L_2\}$`
 - *Intersection*
     - `$L_1 \cap L_2 := \{x \in \Sigma^\star : x \in L_1 \land x \in L_2\}$`
-- *Complementation* : ``
+- *Complementation*
     - `$L^c := \{x \in \Sigma^\star : x \notin L\}$`
 
 ---
 
 # 💡️ String Concatenation
 
-- Concatenation operation: `$\cdot$`
-    - Associative property: `$(x \cdot y) \cdot z = x \cdot (y \cdot z)$`
-    - Not commutative: `$x \cdot y \neq y \cdot x$`
-    - `$\Sigma^\star$` closed with respect to `$\cdot$`: `$\Sigma^\star \times \Sigma^\star \to \Sigma^\star$` *(pair → string)*
+- Concatenation operation: $\cdot$
+    - Associative property: $(x \cdot y) \cdot z = x \cdot (y \cdot z)$
+    - Not commutative: $x \cdot y \neq y \cdot x$
+    - $\Sigma^\star$ closed with respect to $\cdot$: $\Sigma^\star \times \Sigma^\star \to \Sigma^\star$ *(pair → string)*
 - Power
-    - `$x^n := x \cdot x \cdot x \cdot x \cdots$` (`$n$` times)
-- Identity element `$ε$`
-    - Empty string, `$\forall x \in \Sigma^\star, ε \cdot x = x \cdot ε = x$`
+    - $x^n := x \cdot x \cdot x \cdot x \cdots$ ($n$ times)
+- Identity element $ε$
+    - Empty string, $\forall x \in \Sigma^\star, ε \cdot x = x \cdot ε = x$
 - `$<\Sigma^\star, \cdot, ε>$`: **monoid** *(set, associative op., identity elem.)*
 
 ---
@@ -108,24 +108,24 @@
     - E.g., `$L_1 := \{ab, bb\}; L_2 := \{aa, ab\};$` <br> `$L_1 \cdot L_2 = \{abaa, abab, bbaa, bbab\}$`
 - *Power*
     - `$L^n := L \cdot L^{n-1}, n\geq1; L^0 := \{ε\}$` by convention
-    - Concatenation of `$n$` arbitrary strings from `$L$`
+    - Concatenation of $n$ arbitrary strings from $L$
     - E.g., `$L := \{ab, bb\}; L^2 = \{abab, abbb, bbab, bbbb\}$`
 - *Kleene Star*
-    - `$L^\star := \bigcup_{n=0}^\infty L^n = L^0 \cup L^1 \cup L^2 \cup \dots$`
-    - Arbitrary concatenation of strings from `$L$`
-    - `$L^\star$`: closure of `$L$` with respect to `$\cdot$`
+    - $L^\star := \bigcup_{n=0}^\infty L^n = L^0 \cup L^1 \cup L^2 \cup \dots$
+    - Arbitrary concatenation of strings from $L$
+    - $L^\star$: closure of $L$ with respect to $\cdot$
 
 ---
 
 # 💡️ Regular Expressions
 
-- *Regular expression*: string `$r$` over alphabet `$\Sigma ∪ \{+,\star,(,),\cdot,\varnothing\}$` such that:
-    - `$r = \varnothing$`: empty language; or
-    - `$r \in \Sigma$`: language with a single symbol; or
-    - `$r = s + t$`: union of languages `$L(s)$`, `$L(t)$`; or
-    - `$r = s \cdot t$`: concatenation of languages `$L(s)$`, `$L(t)$`; or
-    - `$r = s^\star$`: closure of language `$L(s)$`
-    - (with `$s$` and `$t$` being regular expressions; `$\cdot$` symbol often implicit)
+- *Regular expression*: string $r$ over alphabet `$\Sigma ∪ \{+,\star,(,),\cdot,\varnothing\}$` such that:
+    - $r = \varnothing$: empty language; or
+    - $r \in \Sigma$: language with a single symbol; or
+    - $r = s + t$: union of languages $L(s)$, $L(t)$; or
+    - $r = s \cdot t$: concatenation of languages $L(s)$, $L(t)$; or
+    - $r = s^\star$: closure of language $L(s)$
+    - (with $s$ and $t$ being regular expressions; $\cdot$ symbol often implicit)
 - *Regular languages*: representable with regular expressions ("*regex*")
 
 ---
@@ -133,13 +133,13 @@
 # 💡️ Expressions and Languages
 
 - `$\Sigma := \{a, b\}$`
-- <em>`$(a + b \cdot b)$`</em>
+- <em>$(a + b \cdot b)$</em>
     - `$\{a, bb\}$`
-- <em>`$(a + b \cdot b)^\star$`</em>
+- <em>$(a + b \cdot b)^\star$</em>
     - `$\{\varepsilon, a, bb, aa, abb, bba, bbbb, aaa, \dots\}$`
-- <em>`$(a + b)^\star$`</em>
+- <em>$(a + b)^\star$</em>
     - `$\{\varepsilon, a, b, aa, ab, ba, bb, aaa, \dots\}$`
-- <em>`$a \cdot (a + b)^\star \cdot b$`</em>
+- <em>$a \cdot (a + b)^\star \cdot b$</em>
     - `$\{ab, aab, abb, aaab, aabb, abab, \dots\}$`
 
 ---

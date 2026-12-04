@@ -19,7 +19,7 @@
 - **Depth**: # bits assigned to each pixel
     - To represent its color
     - 1, 2, 8, 12, 16, 24, 32… bits per pixel (*bpp*)
-    - E.g. 8 bits for `$256 (=2^8)$` possible colors
+    - E.g. 8 bits for $256 (=2^8)$ possible colors
     - Direct color or indexed by a **palette**
 - **Resolution**: # points per inch (*dpi*), as in typography
     - Often (but not always), horizontal resolution equals vertical
@@ -239,7 +239,7 @@ for y, row in enumerate(reversed(image)):
 - Analog quantity → discretization
     - **Sampling** in time
     - **Quantizing** of amplitudes
-- *Nyquist-Shannon*: `$f_s \geq 2B$`
+- *Nyquist-Shannon*: $f_s \geq 2B$
     - *CD-DA*: stereo, 44.1 kHz, 16 bits
     - *Voice* (G.711): mono, 8 kHz, 8 bits
     - ❓ What is the *byte rate* (bytes/s)? And the *bit rate* (bits/s)?
@@ -249,9 +249,9 @@ for y, row in enumerate(reversed(image)):
 # ⭐ WAV Size
 
 - How many bytes per sampling instant?
-    - `$BlockAlign = NumChannels \cdot BitsPerSample / 8$`
+    - $BlockAlign = NumChannels \cdot BitsPerSample / 8$
 - How many bytes per second?
-    - `$ByteRate = SampleRate \cdot BlockAlign$`
+    - $ByteRate = SampleRate \cdot BlockAlign$
 - *Resource Interchange File Format*
     - Container for various data: WAV, AVI, ANI, RMI (midi), CDR, WebP...
 - `size` fields: always reduced by 8 bytes

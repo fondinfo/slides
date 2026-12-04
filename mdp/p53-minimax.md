@@ -68,7 +68,7 @@
 
 - L'algoritmo *Minimax* calcola la scelta ottima per un dato stato del gioco
 - Usa un semplice calcolo ricorsivo del valore di utilità di ciascuno stato successivo
-- Implementa direttamente l'operazione matematica `$min$`, o `$max$`
+- Implementa direttamente l'operazione matematica $min$, o $max$
 - La ricorsione procede fino in fondo all'albero degli stati del gioco
 - Dopo aver raggiunto i nodi foglia…
     - Valori propagati all'indietro, verso l'alto
@@ -84,9 +84,9 @@
     - Base per sviluppare algoritmi più pratici
 - Ipotesi del *Minimax* : possibile generare tutti gli stati terminali
 - Esplorazione depth-first completa dell'albero del gioco
-- Complessità temporale del *Minimax* : `$O(b^n)$`
-    - `$n$` : profondità massima dell'albero
-    - `$b$` : mosse lecite in ogni stato
+- Complessità temporale del *Minimax* : $O(b^n)$
+    - $n$ : profondità massima dell'albero
+    - $b$ : mosse lecite in ogni stato
 
 ---
 
@@ -94,10 +94,10 @@
 
 - Ci sono giochi molto più complessi del Tris
 - Per esempio, gioco degli *scacchi*
-- Fattore di ramificazione di circa `$35$`
-- Spesso, partite con oltre `$50$` mosse per giocatore
-- Spazio di ricerca di `$35^{100}$`
-- In realtà, solo `$10^{40}$` posizioni lecite
+- Fattore di ramificazione di circa $35$
+- Spesso, partite con oltre $50$ mosse per giocatore
+- Spazio di ricerca di $35^{100}$
+- In realtà, solo $10^{40}$ posizioni lecite
 
 ---
 
@@ -181,7 +181,7 @@ $$`
 - ② Riflette le reali possibilità di vittoria
     - Grado di *fiducia* nella stima di vittoria
     - A ha un valore più grande di B
-    - `$\iff$` In A ci sono più possibilità di vittoria che in B
+    - $\iff$ In A ci sono più possibilità di vittoria che in B
 - ③ *Efficiente* da calcolare
 
 ---
@@ -269,35 +269,35 @@ function negamax(node, depth, color) is
 - Trucco per calcolare la corretta decisione *Minimax* …
     - Senza esplorare completamente ogni ramo dell'albero
 - Tecnica di potatura *Alpha-Beta Pruning*
-    - Se un giocatore può fare una mossa verso un nodo `$n$`
+    - Se un giocatore può fare una mossa verso un nodo $n$
     - Ma a un livello più alto nell'albero può fare una scelta migliore
-    - Allora il nodo `$n$` non sarà mai raggiunto
+    - Allora il nodo $n$ non sarà mai raggiunto
 
 ---
 
 # Idea per potatura
 
-- Posizione di gioco `$n$`
-- Se un giocatore ha una scelta migliore a livello del nodo `$m$`
-    - Con `$m$` nodo genitore di `$n$`
-    - Oppure qualsiasi nodo antenato di `$n$`
-- `$\implies$` `$n$` non sarà mai raggiunto in una vera partita
-- Quindi, se eventualmente scopriamo abbastanza su `$n$`
+- Posizione di gioco $n$
+- Se un giocatore ha una scelta migliore a livello del nodo $m$
+    - Con $m$ nodo genitore di $n$
+    - Oppure qualsiasi nodo antenato di $n$
+- $\implies$ $n$ non sarà mai raggiunto in una vera partita
+- Quindi, se eventualmente scopriamo abbastanza su $n$
     - Esaminando solo alcuni suoi discendenti
-    - Allora possiamo subito potare tutto il ramo di `$n$`
-    - Rimuoviamo il nodo `$n$` da quelli da valutare
+    - Allora possiamo subito potare tutto il ramo di $n$
+    - Rimuoviamo il nodo $n$ da quelli da valutare
 
 ---
 
 ![large](http://fondinfo.github.io/images/comp/alphabeta-prune.png)
 # Nodi non effettivamente utili
 
-- Consideriamo un nodo `$n$` nell'albero
+- Consideriamo un nodo $n$ nell'albero
 - Il giocatore si muoverà verso quel nodo?
 - Se c'è una scelta migliore
     - A livello del nodo genitore
     - A in ogni livello superiore...
-- Allora `$n$` non sarà mai raggiunto durante il gioco
+- Allora $n$ non sarà mai raggiunto durante il gioco
 
 ---
 
@@ -305,20 +305,20 @@ function negamax(node, depth, color) is
 
 - La potatura Alpha–Beta prende il nome dai seguenti due parametri
     - Descrivono i limiti registrati per i valori che appaiono lungo il cammino
-- **`$\alpha$`** = valore più alto trovato finora da *Max*
+- **$\alpha$** = valore più alto trovato finora da *Max*
     - In ogni punto del cammino in cui gioca *Max*
-- **`$\beta$`** = valore più basso trovato finora da *Min*
+- **$\beta$** = valore più basso trovato finora da *Min*
     - In ogni punto del cammino in cui gioca *Min*
 
 ---
 
 # Aggiornamento di α e β
 
-- L'algoritmo Alpha-Beta aggiorna continuamente i valori di `$\alpha$` e `$\beta$`
+- L'algoritmo Alpha-Beta aggiorna continuamente i valori di $\alpha$ e $\beta$
 - Pota i rami di un nodo (cioè, interrompe le chiamate ricorsive)
 - Appena il valore del nodo attuale si dimostra peggiore
-    - Della soglia `$\alpha$`, per *Max*
-    - Della soglia `$\beta$`, per *Min*
+    - Della soglia $\alpha$, per *Max*
+    - Della soglia $\beta$, per *Min*
 - La ricerca del *Minimax* è in profondità (*depth-first*)
     - Si considera un solo percorso alla volta
     - In memoria solo i nodi di quel percorso
@@ -328,25 +328,25 @@ function negamax(node, depth, color) is
 # Come funziona alpha–beta
 
 - Sia *Max* il giocatore e *Min* l'avversario
-- **`$\alpha$`** è il punteggio minimo ottenibile da *Max*
+- **$\alpha$** è il punteggio minimo ottenibile da *Max*
     - A partire dalla posizione data
-    - All'inizio dell'algoritmo, vale `$-\infty$`
-    - Durante la ricerca, `$α :=$` valore migliore ottenuto da Max
-- **`$\beta$`** è il punteggio massimo ottenibile da *Min*
+    - All'inizio dell'algoritmo, vale $-\infty$
+    - Durante la ricerca, $α :=$ valore migliore ottenuto da Max
+- **$\beta$** è il punteggio massimo ottenibile da *Min*
     - A partire dalla stessa posizione
-    - All'inizio dell'algoritmo, vale `$+\infty$`
-    - Durante i calcoli, `$β :=$` valore migliore ottenuto da Min
+    - All'inizio dell'algoritmo, vale $+\infty$
+    - Durante i calcoli, $β :=$ valore migliore ottenuto da Min
 
 ---
 
 # Ricerca in profondità
 
 - La ricerca come per il *Minimax* normale
-- Tuttavia, i valori di `$\alpha$` e `$\beta$` vengono aggiornati per ogni nodo
+- Tuttavia, i valori di $\alpha$ e $\beta$ vengono aggiornati per ogni nodo
     - Man mano che la ricerca si approfondisce
 - Ricerca *Minimax* : depth-first
     - Considerare solo i nodi lungo un singolo percorso nell'albero
-    - Parametri `$\alpha$` e `$\beta$` calcolati per ogni punto del percorso
+    - Parametri $\alpha$ e $\beta$ calcolati per ogni punto del percorso
 - ⇒ Deve sempre valere `$α < β$`
     - Quando vanno in contraddizione, si taglia
 
@@ -354,28 +354,28 @@ function negamax(node, depth, color) is
 
 # Condizioni di potatura
 
-- Un nodo foglia ha `$\alpha = \beta = f$`
-    - Valore della funzione di utilità `$f$`
+- Un nodo foglia ha $\alpha = \beta = f$
+    - Valore della funzione di utilità $f$
 - Per un nodo di *Max*
-    - `$\alpha$` = valore di utilità maggiore, tra nodi figli
-    - `$\beta$` = `$\beta$` del nodo genitore
+    - $\alpha$ = valore di utilità maggiore, tra nodi figli
+    - $\beta$ = $\beta$ del nodo genitore
 - Per un nodo di *Min*
-    - `$\alpha$` = `$\alpha$` del nodo genitore
-    - `$\beta$` = valore di utilità minore, tra nodi figli
+    - $\alpha$ = $\alpha$ del nodo genitore
+    - $\beta$ = valore di utilità minore, tra nodi figli
 - Per ogni nodo, dovrebbe valere
-    - `$\alpha \leq f \leq \beta$`
+    - $\alpha \leq f \leq \beta$
     - Altrimenti si può tagliare
 
 ---
 
 # Utilità e soglie
 
-- La ricerca alpha-beta aggiorna i valori di `$\alpha$` e `$\beta$` a ogni nodo
+- La ricerca alpha-beta aggiorna i valori di $\alpha$ e $\beta$ a ogni nodo
 - Pota i rami
 - Cioè, termina le chiamate ricorsive
 - Quando determina che il valore dell'attuale nodo
-- Sia peggiore di quello di `$\alpha$`, per *Max*, o...
-- Sia peggiore di quello di `$\beta$`, per *Min*
+- Sia peggiore di quello di $\alpha$, per *Max*, o...
+- Sia peggiore di quello di $\beta$, per *Min*
 
 ---
 
@@ -468,13 +468,13 @@ function negamax(node, depth, α, β, color) is
 - Efficacia altamente dipendente dall'ordine di analisi dei nodi
 - Vantaggioso provare a esaminare prima i nodi più promettenti
 - *Se* si riescono a ordinare i nodi, allora…
-    - Alpha–beta deve esaminare solo `$O(b^{d/2})$` nodi
-    - Invece di `$O(b^d)$`, per il *Minimax*
-    - Cioè, il fattore di *branching* effettivo diventa `$b^{1/2}=\sqrt{b}$`
+    - Alpha–beta deve esaminare solo $O(b^{d/2})$ nodi
+    - Invece di $O(b^d)$, per il *Minimax*
+    - Cioè, il fattore di *branching* effettivo diventa $b^{1/2}=\sqrt{b}$
 - Riduzione di nodi
     - Da una certa complessità, alla sua radice quadrata
-    - Si può raddoppiare la profondità di ricerca `$d$`
+    - Si può raddoppiare la profondità di ricerca $d$
 - Negli scacchi, ad esempio
-    - Si passa ~ da `$b=35$` a `$b=6$`
+    - Si passa ~ da $b=35$ a $b=6$
     - Si esplorano sequenze di mosse di lunghezza doppia
 

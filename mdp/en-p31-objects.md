@@ -477,7 +477,7 @@ def tick():
 - Private fields (constructor parameters)
     - Semiaxes: `a, b`
 - Public methods to get...
-    - Area: `$A = \pi \cdot a \cdot b$`
+    - Area: $A = \pi \cdot a \cdot b$
     - Focus: `$c = \sqrt{|a^2 - b^2|}$`
 - In the main program body...
     - Create an object with user-provided data

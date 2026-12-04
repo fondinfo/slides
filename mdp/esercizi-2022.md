@@ -1134,7 +1134,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 # 10.2 Ricerca in matrice
 
-- Chiedere all'utente le dimensioni `$w×h$` di una matrice
+- Chiedere all'utente le dimensioni $w×h$ di una matrice
     - In ogni cella, un numero casuale compreso tra 0 e 9
 - Mostrare la matrice
 - In un ciclo, chiedere all'utente un numero da cercare
@@ -1171,9 +1171,9 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 # 10.4 Matrice dei quadrati
 
-- Chiedere all'utente le dimensioni `$w×h$` di una *matrice*
-    - `$n=w·h$` deve essere pari
-    - Mescolati, ci sono tutti i numeri da `$1$` a `$n/2$` e i loro quadrati
+- Chiedere all'utente le dimensioni $w×h$ di una *matrice*
+    - $n=w·h$ deve essere pari
+    - Mescolati, ci sono tutti i numeri da $1$ a $n/2$ e i loro quadrati
 - Scrivere la matrice in un file, riga per riga
     - Valori sulla stessa riga, separati da virgola
 

@@ -21,7 +21,7 @@
 
 ---
 
-`$A$` | `$B$` | `$C$` | `$F_1$`
+$A$ | $B$ | $C$ | $F_1$
 --|---|---|--
 0 | 0 | 0 | 1
 0 | 0 | 1 | 0
@@ -49,13 +49,13 @@ A volte, *specifica incompleta*: certe configurazioni di ingressi non possono ve
 
 Operatore | Simbolo   | Simbolo alternativo
 ----------|-----------|---
-**And**   | `$\land$` | `$\cdot$`
-**Or**    | `$\lor$`  | `$+$`
-**Not**   | `$\lnot$` | Sovralinea
+**And**   | $\land$ | $\cdot$
+**Or**    | $\lor$  | $+$
+**Not**   | $\lnot$ | Sovralinea
 
 - Semplici funzioni, specificate con tabelle di verità
 
-`$A$` | `$B$` | `$A \land B$` | `$A \lor B$` | `$\lnot A$`
+$A$ | $B$ | $A \land B$ | $A \lor B$ | $\lnot A$
 ------|-------|---------------|--------------|------------
 0     | 0     | 0             | 0            | 1
 0     | 1     | 0             | 1            | 1
@@ -68,11 +68,11 @@ Operatore | Simbolo   | Simbolo alternativo
 
 Operatore | Simbolo | Simbolo alternativo
 ----------|---------|---
-Xor       | `$⊕$`     |
-Nand      | `$\uparrow$`     | `$\bar\land$`
-Nor       | `$\downarrow$`   | `$\bar\lor$`
+Xor       | $⊕$     |
+Nand      | $\uparrow$     | $\bar\land$
+Nor       | $\downarrow$   | $\bar\lor$
 
-`$A$` | `$B$` | `$A \oplus B$` | `$A \uparrow B$` | `$A \downarrow B$`
+$A$ | $B$ | $A \oplus B$ | $A \uparrow B$ | $A \downarrow B$
 ------|-------|----------------|------------------|-------------------
 0     | 0     | 0              | 1                | 1
 0     | 1     | 1              | 1                | 0
@@ -81,7 +81,7 @@ Nor       | `$\downarrow$`   | `$\bar\lor$`
 
 - Operatori possono essere combinati in *espressioni*
     - Altra forma di definizione di funzioni booleane
-    - Es. `$F_2(A, B, C) = A \cdot B + C$`
+    - Es. $F_2(A, B, C) = A \cdot B + C$
 
 ---
 
@@ -91,25 +91,25 @@ Nor       | `$\downarrow$`   | `$\bar\lor$`
 
 Proprietà    | Not
 -------------|--------
-Complemento  | `$\lnot \lnot A \equiv A$`
+Complemento  | $\lnot \lnot A \equiv A$
 
 Proprietà    | And                                                | Or
 -------------|----------------------------------------------------|--------------------------
-Commutativa  | `$A \cdot B \equiv B \cdot A$`                     | `$A + B \equiv B + A$`
-Associativa  | `$(A \cdot B) \cdot C \equiv A \cdot (B \cdot C)$` | `$(A+B)+C \equiv A+(B+C)$`
-Distributiva | `$A+(B \cdot C) \equiv (A+B) \cdot (A+C)$`         | `$A \cdot (B+C) \equiv (A \cdot B)+(A \cdot C)$`
-Idempotenza  | `$A \cdot A \equiv A$`                             | `$A + A \equiv A$`
-Identità     | `$A \cdot 1 \equiv A$`                             | `$A + 0 \equiv A$`
-Del limite   | `$A \cdot 0 \equiv 0$`                             | `$A + 1 \equiv 1$`
-Assorbimento | `$A \cdot (A+B) \equiv A$`                         | `$A + (A \cdot B) \equiv A$`
-Inverso      | `$A \cdot \lnot A \equiv 0$`                       | `$A + \lnot A \equiv 1$`
-De Morgan    | `$\lnot (A \cdot B \cdot C \dots) \equiv \lnot A + \lnot B + \lnot C \dots$` | `$\lnot (A+B+C \dots) \equiv \lnot A \cdot \lnot B \cdot \lnot C \dots$`
+Commutativa  | $A \cdot B \equiv B \cdot A$                     | $A + B \equiv B + A$
+Associativa  | $(A \cdot B) \cdot C \equiv A \cdot (B \cdot C)$ | $(A+B)+C \equiv A+(B+C)$
+Distributiva | $A+(B \cdot C) \equiv (A+B) \cdot (A+C)$         | $A \cdot (B+C) \equiv (A \cdot B)+(A \cdot C)$
+Idempotenza  | $A \cdot A \equiv A$                             | $A + A \equiv A$
+Identità     | $A \cdot 1 \equiv A$                             | $A + 0 \equiv A$
+Del limite   | $A \cdot 0 \equiv 0$                             | $A + 1 \equiv 1$
+Assorbimento | $A \cdot (A+B) \equiv A$                         | $A + (A \cdot B) \equiv A$
+Inverso      | $A \cdot \lnot A \equiv 0$                       | $A + \lnot A \equiv 1$
+De Morgan    | $\lnot (A \cdot B \cdot C \dots) \equiv \lnot A + \lnot B + \lnot C \dots$ | $\lnot (A+B+C \dots) \equiv \lnot A \cdot \lnot B \cdot \lnot C \dots$
 
 ---
 
 # 🔬 Dimostrazioni
 
-- De Morgan per And: `$\lnot (A \cdot B) \equiv \lnot A+ \lnot B$`
+- De Morgan per And: $\lnot (A \cdot B) \equiv \lnot A+ \lnot B$
 
 $A$ | $B$ | $\lnot A$ | $\lnot B$ | $A \cdot B$ | $\lnot (A \cdot B)$ | $\lnot A + \lnot B$
 ----|-----|-----------|-----------|-------------|---------------------|--------------------
@@ -118,7 +118,7 @@ $A$ | $B$ | $\lnot A$ | $\lnot B$ | $A \cdot B$ | $\lnot (A \cdot B)$ | $\lnot A
 1   | 0   | 0         | 1         | 0           | 1                   | 1
 1   | 1   | 0         | 0         | 1           | 0                   | 0
 
-- De Morgan per Or: `$\lnot (A+B) \equiv \lnot A \cdot \lnot B$`
+- De Morgan per Or: $\lnot (A+B) \equiv \lnot A \cdot \lnot B$
 
 $A$ | $B$ | $\lnot A$ | $\lnot B$ | $A + B$ | $\lnot (A+B)$ | $\lnot A \cdot \lnot B$
 ----|-----|-----------|-----------|---------|---------------|------------------------
@@ -187,7 +187,7 @@ big_enough = radius > 50  # rhs expression holds the value, already
 
 ---
 
-| `$A$` | `$B$` | `$C$` | `$F$` | |
+| $A$ | $B$ | $C$ | $F$ | |
 |---|---|---|---|-------------------|
 | 0 | 0 | 0 | 1 | → *SP* |
 | 0 | 0 | 1 | 0 |        |
@@ -206,7 +206,7 @@ big_enough = radius > 50  # rhs expression holds the value, already
 
 ---
 
-| `$A$` | `$B$` | `$C$` | `$F$` | `$\lnot F$` | |
+| $A$ | $B$ | $C$ | $F$ | $\lnot F$ | |
 |---|---|---|---|----|---|
 | 0 | 0 | 0 | 1 | 0  | |
 | 0 | 0 | 1 | 0 | 1  | → *PS* |
@@ -221,7 +221,7 @@ big_enough = radius > 50  # rhs expression holds the value, already
 
 - **Prodotto di Somme**: prendere le righe a 0, *negate*
     - `$F(A, B, C) := (A+B+ \lnot C) \cdot \\ (A+ \lnot B+C) \cdot ( \lnot A+B+C)$`
-- *Principio*: quali input rendono `$\lnot F$` vera?
+- *Principio*: quali input rendono $\lnot F$ vera?
     - `$\lnot F(A, B, C) := ( \lnot A \cdot  \lnot B \cdot C) + \\ ( \lnot A \cdot B \cdot  \lnot C) + (A \cdot  \lnot B \cdot  \lnot C)$`
     - `$F(A, B, C) := \lnot (( \lnot A \cdot  \lnot B \cdot C) + \\ ( \lnot A \cdot B \cdot  \lnot C) + (A \cdot  \lnot B \cdot  \lnot C))$`
     - ... De Morgan due volte e si ottiene *PS*
@@ -253,19 +253,19 @@ big_enough = radius > 50  # rhs expression holds the value, already
 # 💡️ Connettivi logici
 
 - In logica, operatori booleani per *legare* proposizioni in forma più complessa
-    - “e” (*congiunzione*, `$\land$`)
-    - “o” (*disgiunzione*, `$\lor$`)
-    - “non” (*negazione*, `$\lnot$`)
+    - “e” (*congiunzione*, $\land$)
+    - “o” (*disgiunzione*, $\lor$)
+    - “non” (*negazione*, $\lnot$)
     - Valgono le proprietà già viste
 - Esempio di formalizzazione
-    - `$P_1 :=$` “Gold is in Chest1” <br> `$P_2 :=$` “Gold is in Chest2” <br> `$P_3 :=$` “Gold is in Chest3”
-    - `$\lnot P_2 \land (P_1 \lor P_3) \land \lnot P_3 \equiv$` *(proprietà distributiva)* <br>
-       `$\lnot P_2 \land (P_1 \land \lnot P_3 \lor P_3 \land \lnot P_3) \equiv$` *(proprietà dell'inverso)* <br>
-       `$P_1 \land \lnot P_2 \land \lnot P_3$`
+    - $P_1 :=$ “Gold is in Chest1” <br> $P_2 :=$ “Gold is in Chest2” <br> $P_3 :=$ “Gold is in Chest3”
+    - $\lnot P_2 \land (P_1 \lor P_3) \land \lnot P_3 \equiv$ *(proprietà distributiva)* <br>
+       $\lnot P_2 \land (P_1 \land \lnot P_3 \lor P_3 \land \lnot P_3) \equiv$ *(proprietà dell'inverso)* <br>
+       $P_1 \land \lnot P_2 \land \lnot P_3$
 
 ---
 
-`$P$` | `$Q$` | `$P \implies Q$`
+$P$ | $Q$ | $P \implies Q$
 ------|-------|---------
  F    |  F    |  T
  F    |  T    |  T
@@ -275,13 +275,13 @@ big_enough = radius > 50  # rhs expression holds the value, already
 # 💡️ Implicazione logica
 
 - **Connettivo condizionale**: esprime il legame “se ... allora”
-    - `$P :=$` “io penso” (*premessa*, o *antecedente*)
-    - `$Q :=$` “io esisto” (*conclusione*, o *conseguente*)
-    - `$P \implies Q$`: “se penso allora esisto”
-- `$P \implies Q$` si può leggere anche nei seguenti modi:
-    - Da `$P$` segue `$Q$`
-    - `$P$` è *condizione sufficiente* per `$Q$` (se `$P$` vera, allora `$Q$` vera)
-    - `$Q$` è *condizione necessaria* per `$P$` (se `$Q$` falsa, allora `$P$` falsa)
+    - $P :=$ “io penso” (*premessa*, o *antecedente*)
+    - $Q :=$ “io esisto” (*conclusione*, o *conseguente*)
+    - $P \implies Q$: “se penso allora esisto”
+- $P \implies Q$ si può leggere anche nei seguenti modi:
+    - Da $P$ segue $Q$
+    - $P$ è *condizione sufficiente* per $Q$ (se $P$ vera, allora $Q$ vera)
+    - $Q$ è *condizione necessaria* per $P$ (se $Q$ falsa, allora $P$ falsa)
 - Esempi di implicazioni vere:
     - “Se 5 è un numero allora Roma è una città”
     - “Se Parigi è la capitale d'Italia, allora 5 + 5 = 10”
@@ -290,18 +290,18 @@ big_enough = radius > 50  # rhs expression holds the value, already
 
 # 🧪 Verità dell'implicazione
 
-`$P$` | `$Q$` | `$P \implies Q$` | `$Q \implies P$` | `$\lnot P \lor Q$`
+$P$ | $Q$ | $P \implies Q$ | $Q \implies P$ | $\lnot P \lor Q$
 ------|-------|------------------|------------------|---
  F    |  F    |  T               | T                | T
  F    |  T    |  T               | F                | T
  T    |  F    |  F               | T                | F
  T    |  T    |  T               | T                | T
 
-- `$P \implies Q$` è falsa solo in un caso: `$P$` vera e `$Q$` falsa
-    - `$\lnot (P \implies Q) \equiv (P \land \lnot Q)$`
-    - `$P \implies Q \equiv \lnot (P \land \lnot Q) \equiv$` *[De Morgan]* <br> `$\lnot P \lor \lnot ( \lnot Q) \equiv $` *[Doppia negazione]* <br> `$\lnot P \lor Q$` (implicazione vera quando: `$P$` falsa, o `$Q$` vera)
+- $P \implies Q$ è falsa solo in un caso: $P$ vera e $Q$ falsa
+    - $\lnot (P \implies Q) \equiv (P \land \lnot Q)$
+    - $P \implies Q \equiv \lnot (P \land \lnot Q) \equiv$ *[De Morgan]* <br> $\lnot P \lor \lnot ( \lnot Q) \equiv $ *[Doppia negazione]* <br> $\lnot P \lor Q$ (implicazione vera quando: $P$ falsa, o $Q$ vera)
 - L'implicazione **non** soddisfa la proprietà *commutativa*:
-    - `$(P \implies Q) \neq (Q \implies P)$`
+    - $(P \implies Q) \neq (Q \implies P)$
 
 ---
 
@@ -309,15 +309,15 @@ big_enough = radius > 50  # rhs expression holds the value, already
 
 - **Equivalenza logica**: si legge “P se e solo se Q”, <br> “P condizione necessaria e sufficiente per Q”
 
-`$P$` | `$Q$` | `$P \implies Q$` | `$Q \implies P$` | `$P \iff Q$` | `$(P \land Q) \lor ( \lnot P \land \lnot Q)$`
+$P$ | $Q$ | $P \implies Q$ | $Q \implies P$ | $P \iff Q$ | $(P \land Q) \lor ( \lnot P \land \lnot Q)$
 ----|-----|---------|---------|---------|------------------
  F  |  F  |  T      |  T      |  T      |  T
  F  |  T  |  T      |  F      |  F      |  F
  T  |  F  |  F      |  T      |  F      |  F
  T  |  T  |  T      |  T      |  T      |  T
 
-- `$P \iff Q$`: valgono entrambe le implicazioni, `$(P \implies Q) \land (Q \implies P)$`
-    - `$P \iff Q$` vera: `$P$` e `$Q$` entrambe vere, o entrambe false
+- $P \iff Q$: valgono entrambe le implicazioni, $(P \implies Q) \land (Q \implies P)$
+    - $P \iff Q$ vera: $P$ e $Q$ entrambe vere, o entrambe false
     - Da proprietà distributiva e proprietà dell'inverso
     - `$(P \implies Q) \land (Q \implies P) \equiv ( \lnot P \lor Q) \land ( \lnot Q \lor P) \equiv \\ ( \lnot P \land \lnot Q) \lor ( \lnot P \land P) \lor ( \lnot Q \land Q) \lor (P \land Q) \equiv \\ (P \land Q) \lor ( \lnot P \land \lnot Q)$`
 
@@ -325,9 +325,9 @@ big_enough = radius > 50  # rhs expression holds the value, already
 
 # 💡️ Deduzione logica
 
-- Un *teorema* si riconduce all’implicazione `$P \implies Q$`
-    - `$P$` (*ipotesi*): proposizione che si assume vera
-    - `$Q$` (*tesi*): proposizione di cui si vuole dedurre la verità
+- Un *teorema* si riconduce all’implicazione $P \implies Q$
+    - $P$ (*ipotesi*): proposizione che si assume vera
+    - $Q$ (*tesi*): proposizione di cui si vuole dedurre la verità
 - Processo di *deduzione logica*, o *dimostrazione*, deve seguire ben precisi schemi di ragionamento
     - Dimostrazione diretta (*modus ponens*)
     - Dimostrazione per assurdo (*modus tollens*)
@@ -340,33 +340,33 @@ big_enough = radius > 50  # rhs expression holds the value, already
 
 Premesse | Conclusione
 ---------|------------
-`$(P \implies Q)$` vera <br> `$P$` vera | `$Q$` vera
+$(P \implies Q)$ vera <br> $P$ vera | $Q$ vera
 
-- `$P = T, P \implies Q = \lnot P \lor Q = F \lor Q = Q = T$`
+- $P = T, P \implies Q = \lnot P \lor Q = F \lor Q = Q = T$
 - Esempio
     - Se c'è sole, Ugo arriva in bici (implicazione, *regola d'inferenza*)
     - C'è sole (*fatto*)
     - Ugo arriva in bici (*deduzione*)
-- **Osservazione**: il solo fatto di sapere che `$P \implies Q$` è vera non consente di concludere niente su `$P$` e `$Q$`
+- **Osservazione**: il solo fatto di sapere che $P \implies Q$ è vera non consente di concludere niente su $P$ e $Q$
 
 ---
 
 # 🧪 Passaggi intermedi
 
 - Sono possibili dimostrazioni con più passaggi intermedi
-- Se vere le implicazioni `$P \implies R, R \implies Q$`... <br> e se `$P$` vera… <br> allora vera anche `$Q$`
-- `$((P \implies R) \land (R \implies Q) \land P) \implies Q$`
+- Se vere le implicazioni $P \implies R, R \implies Q$... <br> e se $P$ vera… <br> allora vera anche $Q$
+- $((P \implies R) \land (R \implies Q) \land P) \implies Q$
 - Schema di ragionamento
 
 Premesse | Conclusione
 ---------|------------
-`$(P \implies R)$` vera <br> `$(R \implies Q)$` vera <br> `$P$` vera | `$Q$` vera
+$(P \implies R)$ vera <br> $(R \implies Q)$ vera <br> $P$ vera | $Q$ vera
 
 ---
 
 # 🧪 Implicazione equivalente
 
-`$P$` | `$Q$` | `$P \implies Q$` | `$\lnot Q$` | `$\lnot P$` | `$\lnot Q \implies \lnot P$`
+$P$ | $Q$ | $P \implies Q$ | $\lnot Q$ | $\lnot P$ | $\lnot Q \implies \lnot P$
 ----|-----|---------|------|------|----------
  F  |  F  |  T      |  T   |  T   |  T
  F  |  T  |  T      |  F   |  T   |  T
@@ -374,27 +374,27 @@ Premesse | Conclusione
  T  |  T  |  T      |  F   |  F   |  T
 
 - Queste due implicazioni sono equivalenti
-    - `$P \implies Q$`
-    - `$\lnot Q \implies \lnot P$`
-    - Infatti, `$\lnot P \lor Q \equiv \lnot ( \lnot Q) \lor \lnot P$`
+    - $P \implies Q$
+    - $\lnot Q \implies \lnot P$
+    - Infatti, $\lnot P \lor Q \equiv \lnot ( \lnot Q) \lor \lnot P$
 - Nelle dimostrazioni, possiamo usare la seconda implicazione al posto della prima
 
 ---
 
 # ⭐ Dimostrazione per assurdo
 
-- Se è vera l’implicazione `$( \lnot Q \implies \lnot P)$` ed è vera `$P$`, allora è vera anche `$Q$`
+- Se è vera l’implicazione $( \lnot Q \implies \lnot P)$ ed è vera $P$, allora è vera anche $Q$
 - *Modus tollens*: schema di ragionamento
 
 | Premesse | Conclusione |
 |----------|-------------|
-| `$( \lnot Q \implies \lnot P)$` vera <br> `$P$` vera | `$Q$` vera |
+| $( \lnot Q \implies \lnot P)$ vera <br> $P$ vera | $Q$ vera |
 
 - Esempio di teorema
-    - `$P := m \cdot n ≠ 0$`
-    - `$Q := (m ≠ 0) \land (n ≠ 0)$`
-    - Dimostrazione per assurdo: `$\lnot Q \implies \lnot P$`
-    - Se `$(m = 0) \lor (n = 0)$`, allora `$m \cdot n = 0$`
+    - $P := m \cdot n ≠ 0$
+    - $Q := (m ≠ 0) \land (n ≠ 0)$
+    - Dimostrazione per assurdo: $\lnot Q \implies \lnot P$
+    - Se $(m = 0) \lor (n = 0)$, allora $m \cdot n = 0$
 
 ---
 
@@ -409,7 +409,7 @@ Premesse | Conclusione
     - La verità della frase dipende dal valore delle variabili
     - Se variabili sostituite da valori, diventa proposizione
 - Esempio
-    - `$P(x) :=$` “x è un numero dispari”
+    - $P(x) :=$ “x è un numero dispari”
 - Occorre definire il *dominio* delle variabili
 - *Insieme di verità* del predicato
     - Valori delle variabili che rendono vero l'enunciato
@@ -419,11 +419,11 @@ Premesse | Conclusione
 
 # 💡️ Predicati con connettivi
 
-- `$P(x) \land Q(x)$` – Vero per gli `$x$` che rendono veri sia `$P$` che `$Q$`
-- `$P(x) \lor Q(x)$` – Vero per gli `$x$` che rendono vero almeno uno tra i predicati `$P$` e `$Q$`
-- `$\lnot P(x)$` – Vero per gli `$x$` che rendono falso `$P$`
-- `$P(x) \implies Q(x)$` – Vero per gli `$x$` che rendono falso `$P$` oppure vero `$Q$`
-- `$P(x) \iff Q(x)$` – Vero per gli `$x$` che rendono `$P$` e `$Q$` entrambi falsi o entrambi veri
+- $P(x) \land Q(x)$ – Vero per gli $x$ che rendono veri sia $P$ che $Q$
+- $P(x) \lor Q(x)$ – Vero per gli $x$ che rendono vero almeno uno tra i predicati $P$ e $Q$
+- $\lnot P(x)$ – Vero per gli $x$ che rendono falso $P$
+- $P(x) \implies Q(x)$ – Vero per gli $x$ che rendono falso $P$ oppure vero $Q$
+- $P(x) \iff Q(x)$ – Vero per gli $x$ che rendono $P$ e $Q$ entrambi falsi o entrambi veri
 
 ---
 
@@ -442,23 +442,23 @@ Premesse | Conclusione
 # 🧪 Quantificatore universale
 
 - Afferma che una data proprietà valga per *tutti i valori* nel dominio della variabile vincolata
-- `$\forall x, P(x)$` – “Per ogni x, P(x) è vero”
+- $\forall x, P(x)$ – “Per ogni x, P(x) è vero”
 - Esempi
-    - `$\forall n \in N, n \bmod 4 = 0 \implies even(n)$` – Tutti i multipli di 4 sono pari
-    - `$\forall x \in R, \forall y \in R, (x + y)^2 = x^2 + 2xy + y^2$`
+    - $\forall n \in N, n \bmod 4 = 0 \implies even(n)$ – Tutti i multipli di 4 sono pari
+    - $\forall x \in R, \forall y \in R, (x + y)^2 = x^2 + 2xy + y^2$
 
 ---
 
 # 🧪 Quantificatore esistenziale
 
 - Afferma che una data proprietà valga per *almeno un valore* della variabile vincolata
-- `$\exists x : P(x)$` -- “Esiste almeno un x tale che P(x) è vero”
+- $\exists x : P(x)$ -- “Esiste almeno un x tale che P(x) è vero”
 - Esempi
-    - `$\exists n \in N : even(n)$` -- Esiste almeno un numero pari
-    - `$\exists x \in R : 2x + 1 = 0$` -- L'equazione ammette almeno una soluzione
-- Enunciati con `$\nexists$` riformulati con `$\forall$` e negando il predicato
+    - $\exists n \in N : even(n)$ -- Esiste almeno un numero pari
+    - $\exists x \in R : 2x + 1 = 0$ -- L'equazione ammette almeno una soluzione
+- Enunciati con $\nexists$ riformulati con $\forall$ e negando il predicato
     - `$\nexists x : x^2 < 0$`
-    - `$\forall x, x^2 ≥ 0$`
+    - $\forall x, x^2 ≥ 0$
 
 ---
 
@@ -466,26 +466,26 @@ Premesse | Conclusione
 
 - I quantificatori sono sostanzialmente *congiunzioni* o *disgiunzioni* allargate a tutti gli elementi di un dominio
     - Per semplicità, dominio `$D := \{1, 2, 3\}$`
-    - `$\forall x \in D, P(x) \equiv P(1) \land P(2) \land P(3)$`
-    - `$\exists x \in D : P(x) \equiv P(1) \lor P(2) \lor P(3)$`
+    - $\forall x \in D, P(x) \equiv P(1) \land P(2) \land P(3)$
+    - $\exists x \in D : P(x) \equiv P(1) \lor P(2) \lor P(3)$
 - Due quantificatori dello stesso tipo *possono* essere scambiati di posto senza alterare la verità dell’enunciato
 - Invece, due quantificatori di diverso tipo *non possono* essere scambiati di posto
 - I seguenti enunciati sono ben diversi
-    - `$\forall x \in R, \exists y \in R : y \geq x$`
-    - `$\exists y \in R : \forall x \in R, y \geq x$`
+    - $\forall x \in R, \exists y \in R : y \geq x$
+    - $\exists y \in R : \forall x \in R, y \geq x$
 
 ---
 
 # ⭐ Negazione con quantificatori
 
 - Per negare un enunciato che contiene quantificatori, occorrono due modifiche:
-    - **①** Sostituire tutti i `$\forall$` con `$\exists$`, e viceversa
+    - **①** Sostituire tutti i $\forall$ con $\exists$, e viceversa
     - **②** Negare il predicato
 - Proprietà analoga a *De Morgan*
-    - Infatti i quantificatori sono sostanzialmente `$\land$` o `$\lor$` allargati
+    - Infatti i quantificatori sono sostanzialmente $\land$ o $\lor$ allargati
 - Esempi
-    - `$\lnot (\forall x, P(x)) \iff \exists x : \lnot P(x)$`
-    - `$\lnot (\exists x : P(x)) \iff \forall x, \lnot P(x)$`
+    - $\lnot (\forall x, P(x)) \iff \exists x : \lnot P(x)$
+    - $\lnot (\exists x : P(x)) \iff \forall x, \lnot P(x)$
 
 ---
 
@@ -493,11 +493,11 @@ Premesse | Conclusione
 # 🧪 Sillogismi aristotelici
 
 - Modus ponens con quantificatori
-    - *Premessa maggiore*: “Tutti gli uomini sono mortali” <br> `$\forall x, uomo(x) \implies mortale(x)$`
-    - *Premessa minore*: “Socrate è un uomo” <br> `$uomo(Socrate)$`
-    - *Conclusione*: “Socrate è mortale” <br> `$mortale(Socrate)$`
+    - *Premessa maggiore*: “Tutti gli uomini sono mortali” <br> $\forall x, uomo(x) \implies mortale(x)$
+    - *Premessa minore*: “Socrate è un uomo” <br> $uomo(Socrate)$
+    - *Conclusione*: “Socrate è mortale” <br> $mortale(Socrate)$
 - Il quantificatore si può eliminare sostituendo alla variabile un valore del dominio
-    - `$uomo(Socrate) \implies mortale(Socrate)$`
+    - $uomo(Socrate) \implies mortale(Socrate)$
 - Poi si applica il modus ponens
 
 ---
@@ -521,47 +521,47 @@ Premesse | Conclusione
 
 Proprietà | Op. tra insiemi | Op. tra predicati
 ----------|-----------------|------------------
-Commutativa | `$A \cup B = B \cup A$` | `$P \lor Q \equiv Q \lor P$`
-Commutativa | `$A \cap B = B \cap A$` | `$P \land Q \equiv Q \land P$`
-Associativa | `$(A \cup B) \cup C = A \cup (B \cup C)$` | `$(P \lor Q) \lor R \equiv P \lor (Q \lor R)$`
-Associativa | `$(A \cap B) \cap C = A \cap (B \cap C)$` | `$(P \land Q) \land R \equiv P \land (Q \land R)$`
-Distributiva | `$(A \cup B) \cap C = (A \cap C) \cup (B \cap C)$` | `$(P \lor Q) \land R \equiv (P \land R) \lor (Q \land R)$`
-Distributiva | `$(A \cap B) \cup C = (A \cup C) \cap (B \cup C)$` | `$(P \land Q) \lor R \equiv (P \lor R) \land (Q \lor R)$`
-Doppia neg. | `$(B')' = B$` | `$\lnot ( \lnot P) \equiv P$`
-De Morgan | `$(A \cup B)' = A' \cap B'$` | `$\lnot (P \lor Q) \equiv \lnot P \land \lnot Q$`
-De Morgan | `$(A \cap B)' = A' \cup B'$` | `$\lnot (P \land Q) \equiv \lnot P \lor \lnot Q$`
+Commutativa | $A \cup B = B \cup A$ | $P \lor Q \equiv Q \lor P$
+Commutativa | $A \cap B = B \cap A$ | $P \land Q \equiv Q \land P$
+Associativa | $(A \cup B) \cup C = A \cup (B \cup C)$ | $(P \lor Q) \lor R \equiv P \lor (Q \lor R)$
+Associativa | $(A \cap B) \cap C = A \cap (B \cap C)$ | $(P \land Q) \land R \equiv P \land (Q \land R)$
+Distributiva | $(A \cup B) \cap C = (A \cap C) \cup (B \cap C)$ | $(P \lor Q) \land R \equiv (P \land R) \lor (Q \land R)$
+Distributiva | $(A \cap B) \cup C = (A \cup C) \cap (B \cup C)$ | $(P \land Q) \lor R \equiv (P \lor R) \land (Q \lor R)$
+Doppia neg. | $(B')' = B$ | $\lnot ( \lnot P) \equiv P$
+De Morgan | $(A \cup B)' = A' \cap B'$ | $\lnot (P \lor Q) \equiv \lnot P \land \lnot Q$
+De Morgan | $(A \cap B)' = A' \cup B'$ | $\lnot (P \land Q) \equiv \lnot P \lor \lnot Q$
 
 ---
 
 ![large](http://fondinfo.github.io/images/comp/domino.svg)
 # ⭐ Principio di induzione
 
-- Sia `$P(n)$` un predicato definito su `$ℕ$`, tale che:
-    - **①** `$P(1)$` è vero
-    - **②** `$\forall n$`, supponendo `$P(n)$` vero, <br> segue che anche `$P(n+1)$` è vero
-- Allora `$P(n)$` risulta vero `$\forall n$`
+- Sia $P(n)$ un predicato definito su $ℕ$, tale che:
+    - **①** $P(1)$ è vero
+    - **②** $\forall n$, supponendo $P(n)$ vero, <br> segue che anche $P(n+1)$ è vero
+- Allora $P(n)$ risulta vero $\forall n$
 
 Premesse | Conclusione
 ---------|------------
-`$P(1)$` <br> `$\forall n, P(n) \implies P(n+1)$` | `$\forall n, P(n)$`
+$P(1)$ <br> $\forall n, P(n) \implies P(n+1)$ | $\forall n, P(n)$
 
 >
 
-Alcuni predicati sono definiti a partire da un dato `$k$`, anzichè da 1
+Alcuni predicati sono definiti a partire da un dato $k$, anzichè da 1
 
 ---
 
 # 🧪 Esempio, formula di Gauss
 
-- Definiamo per comodità `$G(n) = \frac{n \cdot (n+1)}{2}$`
-- Definiamo il predicato `$P(n)$` come: `$1 + 2 +  \cdot  \cdot  \cdot  + n = G(n)$`
-- Dimostriamo *per induzione* che il predicato è vero `$\forall n$`
-- **①** Il predicato per `$n=1$` è vero, infatti:
-    - `$G(1) = \frac{1 \cdot (1+1)}{2} = 1$`
-- **②** Supponiamo `$P(n)$` vero, ne segue `$P(n+1)$` vero, infatti:
-    - Per la somma fino a `$n+1$`, bisogna aggiungere un termine:
+- Definiamo per comodità $G(n) = \frac{n \cdot (n+1)}{2}$
+- Definiamo il predicato $P(n)$ come: $1 + 2 +  \cdot  \cdot  \cdot  + n = G(n)$
+- Dimostriamo *per induzione* che il predicato è vero $\forall n$
+- **①** Il predicato per $n=1$ è vero, infatti:
+    - $G(1) = \frac{1 \cdot (1+1)}{2} = 1$
+- **②** Supponiamo $P(n)$ vero, ne segue $P(n+1)$ vero, infatti:
+    - Per la somma fino a $n+1$, bisogna aggiungere un termine:
     - `$1 + 2 + ... + n + n+1 = G(n) + n+1 = \\ \frac{n \cdot (n+1)}{2} + n+1 = \frac{n^2 + 3n + 2}{2} = \\ \frac{(n+1) \cdot (n+2)}{2} = G(n+1)$`
-- Quindi la formula vale `$\forall n$`
+- Quindi la formula vale $\forall n$
 
 ---
 
@@ -570,16 +570,16 @@ Alcuni predicati sono definiti a partire da un dato `$k$`, anzichè da 1
 
 - *Regola 1*: Spostare solo un disco alla volta
 - *Regola 2*: Poggiarlo solo su uno più grande
-- *Strategia* per `$n+1$` dischi
-    - `$n$` dischi → piolo di appoggio, in `$R(n)$` mosse
+- *Strategia* per $n+1$ dischi
+    - $n$ dischi → piolo di appoggio, in $R(n)$ mosse
     - poi ultimo disco → destinazione
-    - infine gli altri → destinazione, in `$R(n)$` mosse
-- Dimostrare *per induzione* che il numero di mosse per spostare `$n$` dischi è `$R(n) = 2^n-1$`
-- **①** Per 1 disco, 1 mossa: `$1 = 2^1-1 = R(1)$`
-- **②** Supponiamo servano `$R(n)$` mosse per `$n$` dischi...
-    - Allora per `$n+1$` dischi:
-    - `$R(n) + 1 + R(n) = 2 \cdot (2^n-1)+1 = 2^{n+1}-1 = R(n+1)$`
-- Quindi la formula vale `$\forall n$`
+    - infine gli altri → destinazione, in $R(n)$ mosse
+- Dimostrare *per induzione* che il numero di mosse per spostare $n$ dischi è $R(n) = 2^n-1$
+- **①** Per 1 disco, 1 mossa: $1 = 2^1-1 = R(1)$
+- **②** Supponiamo servano $R(n)$ mosse per $n$ dischi...
+    - Allora per $n+1$ dischi:
+    - $R(n) + 1 + R(n) = 2 \cdot (2^n-1)+1 = 2^{n+1}-1 = R(n+1)$
+- Quindi la formula vale $\forall n$
 
 ---
 
@@ -587,13 +587,13 @@ Alcuni predicati sono definiti a partire da un dato `$k$`, anzichè da 1
 # ⚠️ Sillogismi errati e quiz
 
 - *Premessa maggiore*: “Tutti i geni sono distratti”
-    - `$\forall x, genio(x) \implies distratto(x)$`
+    - $\forall x, genio(x) \implies distratto(x)$
 - *Premessa minore*: “Io sono distratto”
-    - `$distratto(Io)$`
+    - $distratto(Io)$
 - *Conclusione*: “Io sono un genio”
-    - `$genio(Io)$` – **Doh!** 😕
+    - $genio(Io)$ – **Doh!** 😕
 - Attenzione a usare l'implicazione giusta!
-    - `$P \implies Q$`: condizione sufficiente, ma non necessaria
+    - $P \implies Q$: condizione sufficiente, ma non necessaria
     - “Tutti gli svedesi sono biondi” …
 
 >

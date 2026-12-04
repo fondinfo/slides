@@ -71,7 +71,7 @@ $$`
 ![](http://fondinfo.github.io/images/repr/sum-binary.jpg)
 # 💡️ Codice binario
 
-- Base 2; cifre `$0-1$`
+- Base 2; cifre $0-1$
 - Informazione digitale rappresentata nei calcolatori
     - Sistema ideato da Leibniz, ~1700
     - Calcolatore programmabile di Zuse, ~1940
@@ -95,24 +95,24 @@ $$`
 - *(2)* Il resto è il nuovo bit del risultato, da anteporre a sinistra
 - *(3)* Il quoziente è il numero con cui continuare *(loop)*
 - Ossia continuare a dividere per 2 il quoziente, finché non si annulla
-- Es.: `$35_{dec} = 00100011_{bin} = 1·2^0 + 1·2^1 + 1·2^5$`
+- Es.: $35_{dec} = 00100011_{bin} = 1·2^0 + 1·2^1 + 1·2^5$
 
-`$n$`  | `$n \div B$` | `$n \bmod B$` | peso
+$n$  | $n \div B$ | $n \bmod B$ | peso
 -------|--------------|---------------|-------
-`$35$` |       `$17$` |         `$1$` | `$1 = 2^0$`
-`$17$` |        `$8$` |         `$1$` | `$2 = 2^1$`
- `$8$` |        `$4$` |         `$0$` | `$4 = 2^2$`
- `$4$` |        `$2$` |         `$0$` | `$8 = 2^3$`
- `$2$` |        `$1$` |         `$0$` | `$16 = 2^4$`
- `$1$` |        `$0$` |         `$1$` | `$32 = 2^5$`
+$35$ |       $17$ |         $1$ | $1 = 2^0$
+$17$ |        $8$ |         $1$ | $2 = 2^1$
+ $8$ |        $4$ |         $0$ | $4 = 2^2$
+ $4$ |        $2$ |         $0$ | $8 = 2^3$
+ $2$ |        $1$ |         $0$ | $16 = 2^4$
+ $1$ |        $0$ |         $1$ | $32 = 2^5$
 
 ---
 
 ![](http://fondinfo.github.io/images/repr/binary-fingers.svg) … 819
 # 🧪 Numeri naturali
 
-- Rappresentazione binaria di numero naturale `$N$`
-- Occorrono `$k$` bit, t.c. `$2^k > N$`
+- Rappresentazione binaria di numero naturale $N$
+- Occorrono $k$ bit, t.c. `$2^k > N$`
 - Es. 4 bit per numeri naturali da 0 a 15
 - Un calcolatore assegna un numero fisso di bit per diversi tipi di informazione
     - Casi di valori non rappresentabili
@@ -122,14 +122,14 @@ $$`
 
 | | |
 |---|---|
-| `$2^1 = 2$`   | `$2^9 = 512$` |
-| `$2^2 = 4$`   | `$2^{10} = 1024$` |
-| `$2^3 = 8$`   | `$2^{11} = 2048$` |
-| `$2^4 = 16$`  | `$2^{12} = 4096$` |
-| `$2^5 = 32$`  | `$2^{16} = 65'536$` |
-| `$2^6 = 64$`  | `$2^{24} = 16'777'216$` |
-| `$2^7 = 128$` | `$2^{32} = 4'294'967'296$` |
-| `$2^8 = 256$` | `$2^{64} ≃ 16 × 10^{18}$` |
+| $2^1 = 2$   | $2^9 = 512$ |
+| $2^2 = 4$   | $2^{10} = 1024$ |
+| $2^3 = 8$   | $2^{11} = 2048$ |
+| $2^4 = 16$  | $2^{12} = 4096$ |
+| $2^5 = 32$  | $2^{16} = 65'536$ |
+| $2^6 = 64$  | $2^{24} = 16'777'216$ |
+| $2^7 = 128$ | $2^{32} = 4'294'967'296$ |
+| $2^8 = 256$ | $2^{64} ≃ 16 × 10^{18}$ |
 # 🧪 Potenze di 2
 
 
@@ -162,7 +162,7 @@ $\boxed{\mathstrut a^x·a^y = a^{x+y}},
 ![small](http://fondinfo.github.io/images/repr/bin-hex.png)
 
 - Gruppo di 4 bit: 16 configurazioni diverse
-    - *Disposizioni con ripetizione*: `$2^4 = 16$`
+    - *Disposizioni con ripetizione*: $2^4 = 16$
 - Ciascuna configurazione corrisponde a uno dei 16 simboli esadecimali
 
 ---
@@ -339,34 +339,34 @@ $$`
     - **Virgola fissa**: segno, parte intera, parte decimale
     - **Virgola mobile**: segno, mantissa, esponente
 - In base 10, [notazione scientifica](https://it.wikipedia.org/wiki/Notazione_scientifica)
-    - Numero espresso come: `$m \times 10^n$`
-    - `$m$` *mantissa*, `$n$` *esponente*
+    - Numero espresso come: $m \times 10^n$
+    - $m$ *mantissa*, $n$ *esponente*
     - Forma normalizzata: `$1 \leq m < 10$`
-    - P.es. Numero di Avogadro: `$N_A=6.02214076 \times 10^{23}$`
+    - P.es. Numero di Avogadro: $N_A=6.02214076 \times 10^{23}$
 
 ---
 
 # ⭐ Parte frazionaria in binario
 
-- **➊** Moltiplicare la parte frazionaria (`$f$`) per 2
-- **➋** Assegnare la parte intera del risultato (`$\lfloor f \cdot B \rfloor$`) come valore del bit *(loop)*
+- **➊** Moltiplicare la parte frazionaria ($f$) per 2
+- **➋** Assegnare la parte intera del risultato ($\lfloor f \cdot B \rfloor$) come valore del bit *(loop)*
 - Ossia: continuare a moltiplicare per 2 la parte frazionaria del risultato... <br> finché non si annulla
 
-`$f$` | `$f \cdot B$` |  `$\lfloor f \cdot B \rfloor$`  | peso
+$f$ | $f \cdot B$ |  $\lfloor f \cdot B \rfloor$  | peso
 ----------|-------------------|-------|---------
-`$0.375$` |       `$0.750$`   | `$0$` | `$2^{-1} = \frac{1}{2} = 0.5$`
-`$0.750$` |       `$1.500$`   | `$1$` | `$2^{-2} = \frac{1}{4} = 0.25$`
-`$0.500$` |       `$1.000$`   | `$1$` | `$2^{-3} = \frac{1}{8} = 0.125$`
+$0.375$ |       $0.750$   | $0$ | $2^{-1} = \frac{1}{2} = 0.5$
+$0.750$ |       $1.500$   | $1$ | $2^{-2} = \frac{1}{4} = 0.25$
+$0.500$ |       $1.000$   | $1$ | $2^{-3} = \frac{1}{8} = 0.125$
 
 ---
 
 # 🧪 Virgola fissa
 
-- Numero espresso come: `$r = (i, f)$`
-    - **`$i$`** è la parte intera, `$n_1$` bit
-    - **`$f$`** è la parte frazionaria, `$n_2$` bit
+- Numero espresso come: $r = (i, f)$
+    - **$i$** è la parte intera, $n_1$ bit
+    - **$f$** è la parte frazionaria, $n_2$ bit
 - Precisione costante lungo l’asse reale
-    - P.es. `$f$` di 3 bit, valori consecutivi sempre distanziati di 1/8
+    - P.es. $f$ di 3 bit, valori consecutivi sempre distanziati di 1/8
     - Tra ciascun intero e il successivo, possiamo rappresentare 8 valori
 
 ![](http://fondinfo.github.io/images/repr/fixed-point.png)
@@ -375,10 +375,10 @@ $$`
 
 # ⭐ Virgola mobile
 
-- Numero espresso come: `$r = ±(1+f) \times 2^n$`
-    - **`$n$`** è l'esponente intero (o caratteristica), `$n_1$` bit
-    - **`$f$`** è la parte frazionaria (`$0 \leq f < 1$`), `$n_2$` bit
-    - `$2$` è la base, `$m = 1+f$` è anche detto *mantissa*
+- Numero espresso come: $r = ±(1+f) \times 2^n$
+    - **$n$** è l'esponente intero (o caratteristica), $n_1$ bit
+    - **$f$** è la parte frazionaria (`$0 \leq f < 1$`), $n_2$ bit
+    - $2$ è la base, $m = 1+f$ è anche detto *mantissa*
 - Precisione variabile lungo l’asse reale; p.es.:
     - `$f \in \{0, \frac{1}{4}, \frac{2}{4}, \frac{3}{4}\}$`, 2 bit <br> `$n \in \{-2, -1, 0, 1\}$`, 2 bit
 
@@ -392,11 +392,11 @@ $$`
 
 # ⭐ IEEE 754 double & single
 
-- **Precisione doppia**: *64 bit* (~ `$10^{±308}$`, con 16 cifre decimali)
+- **Precisione doppia**: *64 bit* (~ $10^{±308}$, con 16 cifre decimali)
     - 1 bit di segno, 11 bit di esponente, 52 bit di frazione
-    - All'esponente si somma `$1023$` (`$=2^{11-1} - 1$`)
-- **Precisione singola**: *32 bit* (~ `$10^{±38}$`, con 7 cifre decimali)
-    - All'esponente si somma `$127$` (`$=2^{8-1} - 1$`)
+    - All'esponente si somma $1023$ ($=2^{11-1} - 1$)
+- **Precisione singola**: *32 bit* (~ $10^{±38}$, con 7 cifre decimali)
+    - All'esponente si somma $127$ ($=2^{8-1} - 1$)
 
 ![large](http://fondinfo.github.io/images/repr/ieee754-32-ex.svg)
 
@@ -408,10 +408,10 @@ $$`
 
 # ⭐ IEEE 754 half-precision
 
-- **Mezza precisione**: *16 bit* (~ `$10^{±4.8}$` con 3 cifre decimali)
+- **Mezza precisione**: *16 bit* (~ $10^{±4.8}$ con 3 cifre decimali)
     - Usata nelle GPU (↓precisione ↑velocità)
-- All’esponente si somma `$15$` (`$=2^{5 − 1} − 1$`)
-- `$-118.625 = -1110110.101_{bin} = -1.110110101_{bin} × 2^6$`
+- All’esponente si somma $15$ ($=2^{5 − 1} − 1$)
+- $-118.625 = -1110110.101_{bin} = -1.110110101_{bin} × 2^6$
 
 ![small](http://fondinfo.github.io/images/repr/ieee754-16-ex.svg)
 

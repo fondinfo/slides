@@ -398,7 +398,7 @@ print("Sum of all values:", total)
 - *Partial sum*, but `for` over `range` is better
 - Verify result with Gauss's formula
 
-`$$\sum_{k=1}^n k = \frac{n(n+1)}{2}$$`
+$$\sum_{k=1}^n k = \frac{n(n+1)}{2}$$
 
 ``` py
 n = int(input("n? "))
@@ -419,7 +419,7 @@ for i in range(1, n + 1):
 
 - Find the maximum in a sequence of values
 - Variable for temporary maximum
-    - Initial value: `-math.inf` (`$-\infty$`)
+    - Initial value: `-math.inf` ($-\infty$)
     - Updated every time a better value is found
 
 ``` py
@@ -469,7 +469,7 @@ while val != "":
 - Keep track of a *partial sum*
 - Verify result with this formula (also by Gauss)
 
-`$$\sum_{k=0}^{n-1} 2^k = 2^n - 1$$`
+$$\sum_{k=0}^{n-1} 2^k = 2^n - 1$$
 
 >
 
@@ -545,8 +545,8 @@ Manhattan distance: how many cells to move horizontally and vertically, $|\Delta
 ---
 
 ![](http://fondinfo.github.io/images/misc/resistors.png)
-`$R_s = \Sigma R_i$` <br>
-`$\frac{1}{R_p} = \Sigma \frac{1}{R_i}$`
+$R_s = \Sigma R_i$ <br>
+$\frac{1}{R_p} = \Sigma \frac{1}{R_i}$
 
 # Resistors with Sentinel
 

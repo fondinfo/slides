@@ -25,7 +25,7 @@
 # ⭐ Riconoscimento di linguaggi
 
 - Problema dell'*appartenenza*, o *membership*
-    - Data stringa `$x$`, stabilire se `$x \in L$`
+    - Data stringa $x$, stabilire se $x \in L$
 - L. di **tipo 3**: riconosciuti da **FSM**, *macchine a stati finiti*
     - Es.: `$\{a^n b : n \geq 0\}$`, da `$S \to aS|b$`
 - L. **tipo 2**: **NPDA**, *automi a pila non determin.*
@@ -33,7 +33,7 @@
 - L. **tipo 1**: **LBA**, *automi limitati linearmente*
     - Es.: `$\{a^n b^n c^n : n \geq 1\}$`
 - L. **tipo 0**: **TM**, *macchine di Turing*
-    - Però semi-decidibili: se `$x \notin L$`, il processo può non terminare!
+    - Però semi-decidibili: se $x \notin L$, il processo può non terminare!
 
 ---
 
@@ -68,9 +68,9 @@
 - `$M := <\Sigma, Q, \delta, q_0, F>$`
 - `$\Sigma := \{\sigma_1,\dots,\sigma_m\}$`: alfabeto di input
 - `$Q := \{q_0, \dots, q_n\}$`: insieme finito non vuoto di stati
-- `$q_0 \in Q$`: stato iniziale
-- `$F \subseteq Q$`: insieme di stati finali accettanti
-- `$\delta: Q \times \Sigma \to Q$`: funzione di transizione
+- $q_0 \in Q$: stato iniziale
+- $F \subseteq Q$: insieme di stati finali accettanti
+- $\delta: Q \times \Sigma \to Q$: funzione di transizione
     - In base allo *stato* attuale…
     - e al simbolo di *input* attuale…
     - → determina lo *stato* successivo
@@ -105,15 +105,15 @@ $q_3$         | $q_2$ | $q_1$
 ![](http://fondinfo.github.io/images/comp/fsm4.svg) <br> `$S \to aA | bB | \varepsilon \\ A \to aS | bC \\ B \to aC | bS \\ C \to aB | bA$`
 # 💡️ Linguaggio riconosciuto da FSM
 
-- F. transiz. estesa a stringhe: `$\delta: Q \times \Sigma^\star \to Q$`
-    - `$\delta(q_i, \varepsilon) := q_i, \forall q_i \in Q$`
+- F. transiz. estesa a stringhe: $\delta: Q \times \Sigma^\star \to Q$
+    - $\delta(q_i, \varepsilon) := q_i, \forall q_i \in Q$
     - `$\delta(q_i, \sigma_j x) := \delta(\delta(q_i, \sigma_j), x) \\ \forall \sigma_j \in \Sigma, \forall x \in \Sigma^\star$`
 - Linguaggio riconosciuto da una macchina `M`:
     - `$L(M) = \{x \in \Sigma^\star : \delta(q_0, x) \in F\}$`
 - FSM riconoscono tutti e soli i *linguaggi REG*
 - Grammatica equiv. a FSM di esempio:
     - A ogni stato corrisponde un simbolo non terminale <br>
-    `$q_0: S, q_1: A, q_2: B, q_3: C$`
+    $q_0: S, q_1: A, q_2: B, q_3: C$
     - *$\varepsilon$-prod* per stati finali
 
 ---
@@ -121,13 +121,13 @@ $q_3$         | $q_2$ | $q_1$
 ![](http://fondinfo.github.io/images/comp/fsm-trap.svg)
 # Stato trappola
 
-- Se la sequenza di input è `$x := ababa…$`
-    - L'automa alterna gli stati `$q_0, q_1$`
-- Altrimenti, rimane *intrappolato* nello stato `$q_2$`
+- Se la sequenza di input è $x := ababa…$
+    - L'automa alterna gli stati $q_0, q_1$
+- Altrimenti, rimane *intrappolato* nello stato $q_2$
     - Da lì, nessun input potrà essere accettato
 - Stato trappola usato spesso per condizioni di errore
     - Ma spesso resta *implicito*
-    - Simbolo di input non previsto → `$x$` rifiutata
+    - Simbolo di input non previsto → $x$ rifiutata
 
 ---
 
@@ -137,11 +137,11 @@ $q_3$         | $q_2$ | $q_1$
 - `$M := <\Sigma, Q, \delta, q_0, F>$`
 - `$Σ := \{\sigma_1, \dots, \sigma_m\}$`: alfabeto di input
 - `$Q := \{q_0, \dots, q_n\}$`: insieme finito non vuoto di stati
-- `$F \subseteq Q$`: insieme di stati finali accettanti
-- `$q_0 \in Q$`: stato iniziale
-- `$\delta: Q \times \Sigma \to P(Q)$`: funz. transizione<br>Determina l'*insieme* di stati successivi
-    - `$P(Q)$`: insieme delle parti di `$Q$`
-    - Insieme di tutti i possibili sottoins. di `$Q$`
+- $F \subseteq Q$: insieme di stati finali accettanti
+- $q_0 \in Q$: stato iniziale
+- $\delta: Q \times \Sigma \to P(Q)$: funz. transizione<br>Determina l'*insieme* di stati successivi
+    - $P(Q)$: insieme delle parti di $Q$
+    - Insieme di tutti i possibili sottoins. di $Q$
 
 ---
 
@@ -190,8 +190,8 @@ $\delta'$        | $a$        | $b$
 - Nel caso di FSM, non-determinismo non aggiunge potere computazionale
 - FSM / NFSM: formalismi **equivalenti**
     - FSM è un caso particolare di NFSM
-    - Viceversa, ogni elemento di `$P(Q)$` di NFSM diventa uno stato di FSM
-    - `$P(Q)$` contiene `$2^n$` (`$n=|Q|$`) elementi: FSM può avere num. stati **esponenzialmente maggiore** dell'equivalente NFSM
+    - Viceversa, ogni elemento di $P(Q)$ di NFSM diventa uno stato di FSM
+    - $P(Q)$ contiene $2^n$ (`$n=|Q|$`) elementi: FSM può avere num. stati **esponenzialmente maggiore** dell'equivalente NFSM
 
 >
 
@@ -266,13 +266,13 @@ for state in states:
 - `$M := <\Sigma, \Gamma, z_0, Q, q_0, F, \delta>$`
 - `$\Sigma := \{\sigma_1, \dots, \sigma_n\}$`: alfabeto di input
 - `$\Gamma := \{z_0, \dots, z_m\}$`: simboli della pila
-- `$z_0 \in \Gamma$`: simbolo di pila iniziale
+- $z_0 \in \Gamma$: simbolo di pila iniziale
 - `$Q := \{q_0, \dots, q_k\}$`: insieme finito non vuoto di stati
-- `$q_0 \in Q$`: stato iniziale; `$F \subseteq Q$`: stati finali accettanti
-- `$\delta: Q \times \Sigma \times \Gamma \to Q \times \Gamma^\star$`: funzione di transizione
+- $q_0 \in Q$: stato iniziale; $F \subseteq Q$: stati finali accettanti
+- $\delta: Q \times \Sigma \times \Gamma \to Q \times \Gamma^\star$: funzione di transizione
     - In base a stato, simbolo di input, simbolo in cima a pila …
     - Determina stato successivo e simboli inseriti nella pila
-    - Per rimuovere il simbolo in cima alla pila, si scrive `$\varepsilon$`
+    - Per rimuovere il simbolo in cima alla pila, si scrive $\varepsilon$
 
 ---
 
@@ -282,9 +282,9 @@ for state in states:
 - PDA che riconosce `$L:=\{a^n b^n, n \geq 1\}$`
 - `$M := <\{a, b\}, \{Z, Y, A\}, Z, Q, q_0, \{q_2\}, \delta>$`
 - `$Q := \{q_0, q_1, q_2\}$`
-    - `$q_0$`: contare le `$a$` (impilando `$A$` su `$Y$`)
-    - `$q_1$`: contare le `$b$` (rimuovendo `$A$`)
-    - `$q_2$`: stato accettante
+    - $q_0$: contare le $a$ (impilando $A$ su $Y$)
+    - $q_1$: contare le $b$ (rimuovendo $A$)
+    - $q_2$: stato accettante
 
 $δ$   | $a,Z$   | $a,Y$    | $a,A$    | $b,Z$ | $b,Y$             | $b,A$
 ------|---------|----------|----------|-------|-------------------|------
@@ -302,10 +302,10 @@ $q_2$ |         |          |          |       |                   |
 # ⭐ PDA non deterministico (NPDA)
 
 - `$A := <\Sigma, \Gamma, z_0, Q, q_0, F, \delta_n>$`
-- `$\delta_n: Q \times \Sigma_\varepsilon \times \Gamma \to P(Q \times \Gamma^\star)$`: funzione di transizione, determina gli stati e i simboli di pila successivi
+- $\delta_n: Q \times \Sigma_\varepsilon \times \Gamma \to P(Q \times \Gamma^\star)$: funzione di transizione, determina gli stati e i simboli di pila successivi
 - Es. `$\delta(p, a, A) := \{(q, BA), (r, \varepsilon)\}$`, <br> due transizioni:
-    - ➊ Simbolo `$A$` in cima alla pila sostituito dalla stringa di caratteri `$BA$`, nuovo stato interno `$q$`
-    - ➋ Simbolo `$A$` in cima alla rimosso (`$\to\varepsilon$`), nuovo stato interno `$r$`
+    - ➊ Simbolo $A$ in cima alla pila sostituito dalla stringa di caratteri $BA$, nuovo stato interno $q$
+    - ➋ Simbolo $A$ in cima alla rimosso ($\to\varepsilon$), nuovo stato interno $r$
 - ⭐ NPDA: **maggiore potere computazionale** di PDA
     - `$L = \{a^n b^n\} \cup \{a^n b^{2n}\},  n \geq 0$`
     - `$S \to A|B, A \to aAb|\varepsilon, B \to aBbb|\varepsilon$`
@@ -342,8 +342,8 @@ $q_2$ |         |          |          |       |                   |
 - `$\Sigma := \{σ_1, ..., σ_n, \$\}$`: alfabeto del nastro
     - Con *blank*, **`$\$$`**
 - `$Q := \{q_0, \dots, q_m\}$`: insieme finito di stati
-- `$q_0 \in Q$`: stato iniziale
-- `$F \subseteq Q$`: stati finali accettanti
+- $q_0 \in Q$: stato iniziale
+- $F \subseteq Q$: stati finali accettanti
 - `$\delta: Q \times \Sigma → Q \times \Sigma \times \{L, R, N\}$`: f. di transizione
     - Determina la configurazione successiva: <br> stato; simbolo scritto su nastro; spostamento della testina
 
@@ -352,19 +352,19 @@ $q_2$ |         |          |          |       |                   |
 ![large](http://fondinfo.github.io/images/comp/tm-aaabbbccc.svg)
 # 🧪 TM per aⁿbⁿcⁿ
 
-- ① Marca la `$a$` con `$X$`
-    - Scorri a destra fino alla prima `$b$`
-    - Superando le `$a$` e le `$Y$`
-- ② Marca la `$b$` con `$Y$`
-    - Scorri a destra fino alla prima `$c$`
-    - Superando le `$b$` e le `$Z$`
-- ③ Marca la `$c$` con `$Z$`
-- ④ Scorri a sinistra fino alla prima `$X$`
-    - Superando le `$Z$`, `$b$`, `$Y$`, `$a$`
+- ① Marca la $a$ con $X$
+    - Scorri a destra fino alla prima $b$
+    - Superando le $a$ e le $Y$
+- ② Marca la $b$ con $Y$
+    - Scorri a destra fino alla prima $c$
+    - Superando le $b$ e le $Z$
+- ③ Marca la $c$ con $Z$
+- ④ Scorri a sinistra fino alla prima $X$
+    - Superando le $Z$, $b$, $Y$, $a$
 - ⑤…⑨ Ripetizioni di ①…④
-- ⑩ Simbolo `$Y$` a dx di `$X$`: `$a$` finite
+- ⑩ Simbolo $Y$ a dx di $X$: $a$ finite
     - Scorri a destra fino a `$\$$`
-    - Superando `$Y$` e `$Z$`
+    - Superando $Y$ e $Z$
 
 ---
 
@@ -384,14 +384,14 @@ $q_2$ |         |          |          |       |                   |
 - `$M := <\Sigma, Q, q_0, F, \delta_n>$`
 - `$δₙ: Q \times \Sigma \to P(Q \times \Sigma \times \{L, R, N\})$`: f. di transizione
     - Determina una o più configurazioni successive
-- *Grado di non-determinismo* `$n$`
+- *Grado di non-determinismo* $n$
     - Max transizioni alternative
     - Max figli di un nodo in albero di computazione
 - ⭐ NTM: **stessa potenza computazionale di TM**
-    - Data `$M$` NTM, `$\exists M'$` TM equivalente (`$M'$` simula `$M$`)
+    - Data $M$ NTM, $\exists M'$ TM equivalente ($M'$ simula $M$)
 - ⭐ Ma NTM **più efficiente** (finora…)
-    - `$k$` passi di `$M$` ⇒ `$k'$` passi di `M'`, `$k' \propto k n^k$`
-    - `$M'$` richiede tempo esponenzialmente maggiore
+    - $k$ passi di $M$ ⇒ $k'$ passi di `M'`, $k' \propto k n^k$
+    - $M'$ richiede tempo esponenzialmente maggiore
 
 ---
 
@@ -409,12 +409,12 @@ $q_2$ |         |          |          |       |                   |
 
 - UTM realizza la computazione:
     - `$(q'_0, D_m \#x) \to^\star (\alpha, q'_h, \beta)$` …
-    - `$q'_0$`, stato iniziale; `$q'_h$`, stato finale
+    - $q'_0$, stato iniziale; $q'_h$, stato finale
     - `$D_m\#x$`: input
-    - (`$D_m$`: descrizione della f. di transizione di `$M$`)
-- `$\iff M$` realizza la computazione: `$(q_0, x) \to^\star (\alpha, q_h, \beta)$`
-    - `$q_0$`, stato iniziale; `$q_h$`, stato accettante; `$x$`, input
-- Regole di transizione di `$M$` → Sequenza di quintuple
+    - ($D_m$: descrizione della f. di transizione di $M$)
+- $\iff M$ realizza la computazione: $(q_0, x) \to^\star (\alpha, q_h, \beta)$
+    - $q_0$, stato iniziale; $q_h$, stato accettante; $x$, input
+- Regole di transizione di $M$ → Sequenza di quintuple
     - `$D_m := d_1\#\#d_2\#\# \dots \#\#d_n$`
     - `$q_i\#\sigma_j\#q_h\#\sigma_k\#t_l \iff \delta(q_i, \sigma_j) = (q_h, σ_k, t_l)$`
 - Intuizione di Turing: *il programma è un dato*
@@ -425,8 +425,8 @@ $q_2$ |         |          |          |       |                   |
 # 💡 Funzionamento della UTM
 
 - UTM **interpreta** un arbitrario programma su nastro
-    - Dato lo stesso input, UTM produce lo stesso output di `$M$`
-    - Per ogni simbolo letto in `$x$` (input di `$M$`), scorre la lista di regole, per scegliere la giusta transizione
+    - Dato lo stesso input, UTM produce lo stesso output di $M$
+    - Per ogni simbolo letto in $x$ (input di $M$), scorre la lista di regole, per scegliere la giusta transizione
 
 ![](http://fondinfo.github.io/images/comp/utm.svg)
 
@@ -466,16 +466,16 @@ $q_2$ |         |          |          |       |                   |
 
 # 💡️ Problema della terminazione
 
-- Predicato della terminazione, **non calcolabile** (`$∀M ∀x$`)
-    - `$h(D_m,x)=1$`, se `$M$` con input `$x$` termina
-    - `$h(D_m,x)=0$`, se `$M$` con input `$x$` non termina
-- Costruiamo *per assurdo* `$H$`, TM che calcola `$h$`, `$∀M ∀x$`
-- Costruiamo quindi `$K$`
-    - Se `$h(D_m,D_m)=0 \implies k(D_m)=0$`
-    - Altrimenti, indefinito (`$K$` cicla all'infinito, se `$h=1$`)
-- Ma è assurdo: `$H$` deve funzionare `$\forall M$`, anche `$M=K$`
-    - Se `$k(Dₖ)$` definita ⇒ `$h(D_k,D_k)=1 \implies k(D_k)$` indefinita
-    - Se `$k(Dₖ)$` indefinita ⇒ `$h(D_k,D_k)=0 \implies k(D_k)=0$` definita
+- Predicato della terminazione, **non calcolabile** ($∀M ∀x$)
+    - $h(D_m,x)=1$, se $M$ con input $x$ termina
+    - $h(D_m,x)=0$, se $M$ con input $x$ non termina
+- Costruiamo *per assurdo* $H$, TM che calcola $h$, $∀M ∀x$
+- Costruiamo quindi $K$
+    - Se $h(D_m,D_m)=0 \implies k(D_m)=0$
+    - Altrimenti, indefinito ($K$ cicla all'infinito, se $h=1$)
+- Ma è assurdo: $H$ deve funzionare $\forall M$, anche $M=K$
+    - Se $k(Dₖ)$ definita ⇒ $h(D_k,D_k)=1 \implies k(D_k)$ indefinita
+    - Se $k(Dₖ)$ indefinita ⇒ $h(D_k,D_k)=0 \implies k(D_k)=0$ definita
 
 >
 

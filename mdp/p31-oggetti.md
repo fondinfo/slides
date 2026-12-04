@@ -475,7 +475,7 @@ def tick():
 - Campi privati (parametri del costruttore)
     - Semiassi: `a, b`
 - Metodi pubblici per ottenere...
-    - Area: `$A = \pi \cdot a \cdot b$`
+    - Area: $A = \pi \cdot a \cdot b$
     - Fuoco: `$c = \sqrt{|a^2 - b^2|}$`
 - Nel corpo principale del programma...
     - Creare un oggetto con dati forniti dall'utente

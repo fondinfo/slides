@@ -27,14 +27,14 @@
 
 # 💡️ Alfabeti e stringhe
 
-- Alfabeto `$\Sigma$`: insieme di simboli
-- Stringa `$s$`: sequenza di simboli di `$\Sigma$`
-    - `$s \in \Sigma^\star$`, insieme di tutte le stringhe
-    - `$\varepsilon$`: stringa vuota
-    - `$|s|$`: lunghezza della stringa `$s$`
-- Linguaggio `$L \subseteq \Sigma^\star$`
+- Alfabeto $\Sigma$: insieme di simboli
+- Stringa $s$: sequenza di simboli di $\Sigma$
+    - $s \in \Sigma^\star$, insieme di tutte le stringhe
+    - $\varepsilon$: stringa vuota
+    - `$|s|$`: lunghezza della stringa $s$
+- Linguaggio $L \subseteq \Sigma^\star$
     - Sottoinsieme di tutte le stringhe possibili
-    - Grammatica: regole formali per definire le “*stringhe ben formate*” di `$L$`
+    - Grammatica: regole formali per definire le “*stringhe ben formate*” di $L$
 
 ---
 
@@ -77,26 +77,26 @@
 
 # 💡️ Operazioni su linguaggi
 
-- `$L_1$` e `$L_2$` linguaggi su `$\Sigma^\star$` (due insiemi di stringhe)
+- $L_1$ e $L_2$ linguaggi su $\Sigma^\star$ (due insiemi di stringhe)
 - *Unione*
     - `$L_1 \cup L_2 := \{x \in \Sigma^\star : x \in L_1 \lor x \in L_2\}$`
 - *Intersezione*
     - `$L_1 \cap L_2 := \{x \in \Sigma^\star : x \in L_1 \land x \in L_2\}$`
-- *Complementazione* : ``
+- *Complementazione*
     - `$L^c := \{x \in \Sigma^\star : x \notin L\}$`
 
 ---
 
 # 💡️ Concatenazione di stringhe
 
-- Operazione di concatenazione: `$\cdot$`
-    - Propr. associativa: `$(x \cdot y) \cdot z = x \cdot (y \cdot z)$`
-    - Non commutativa: `$x \cdot y \neq y \cdot x$`
-    - `$\Sigma^\star$` chiuso rispetto a `$\cdot$`: `$\Sigma^\star \times \Sigma^\star \to \Sigma^\star$` *(coppia → stringa)*
+- Operazione di concatenazione: $\cdot$
+    - Propr. associativa: $(x \cdot y) \cdot z = x \cdot (y \cdot z)$
+    - Non commutativa: $x \cdot y \neq y \cdot x$
+    - $\Sigma^\star$ chiuso rispetto a $\cdot$: $\Sigma^\star \times \Sigma^\star \to \Sigma^\star$ *(coppia → stringa)*
 - Potenza
-    - `$x^n := x \cdot x \cdot x \cdot x \cdots$` (`$n$` volte)
-- Elemento neutro `$ε$`
-    - Stringa vuota, `$\forall x \in \Sigma^\star, ε \cdot x = x \cdot ε = x$`
+    - $x^n := x \cdot x \cdot x \cdot x \cdots$ ($n$ volte)
+- Elemento neutro $ε$
+    - Stringa vuota, $\forall x \in \Sigma^\star, ε \cdot x = x \cdot ε = x$
 - `$<\Sigma^\star, \cdot, ε>$`: **monoide** *(insieme, op. associativa, elem. neutro)*
 
 ---
@@ -109,24 +109,24 @@
     - Es. `$L_1 := \{ab, bb\}; L_2 := \{aa, ab\};$` <br> `$L_1 \cdot L_2 = \{abaa, abab, bbaa, bbab\}$`
 - *Potenza*
     - `$L^n := L \cdot L^{n-1}, n\geq1; L^0 := \{ε\}$` per convenzione
-    - Concatenazione di‌ `$n$` stringhe qualsiasi di `$L$`
+    - Concatenazione di‌ $n$ stringhe qualsiasi di $L$
     - Es. `$L := \{ab, bb\}; L^2 = \{abab, abbb, bbab, bbbb\}$`
 - *Stella di Kleene*
-    - `$L^\star := \bigcup_{n=0}^\infty L^n = L^0 \cup L^1 \cup L^2 \cup \dots$`
-    - Concatenazione arbitraria di‌ stringhe di `$L$`
-    - `$L^\star$`: chiusura di `$L$` rispetto a `$\cdot$`
+    - $L^\star := \bigcup_{n=0}^\infty L^n = L^0 \cup L^1 \cup L^2 \cup \dots$
+    - Concatenazione arbitraria di‌ stringhe di $L$
+    - $L^\star$: chiusura di $L$ rispetto a $\cdot$
 
 ---
 
 # 💡️ Espressioni regolari
 
-- *Espressione regolare* : stringa `$r$` su alfabeto `$\Sigma ∪ \{+,\star,(,),\cdot,\varnothing\}$` t.c.:
-    - `$r = \varnothing$`: linguaggio vuoto; oppure
-    - `$r \in \Sigma$`: linguaggio con un solo simbolo; oppure
-    - `$r = s + t$`: unione dei linguaggi `$L(s)$`, `$L(t)$`; oppure
-    - `$r = s \cdot t$`: concatenazione dei linguaggi `$L(s)$`, `$L(t)$`; oppure
-    - `$r = s^\star$`: chiusura del linguaggio `$L(s)$`
-    - (con `$s$` e `$t$` espressioni regolari; simbolo `$\cdot$` spesso implicito)
+- *Espressione regolare* : stringa $r$ su alfabeto `$\Sigma ∪ \{+,\star,(,),\cdot,\varnothing\}$` t.c.:
+    - $r = \varnothing$: linguaggio vuoto; oppure
+    - $r \in \Sigma$: linguaggio con un solo simbolo; oppure
+    - $r = s + t$: unione dei linguaggi $L(s)$, $L(t)$; oppure
+    - $r = s \cdot t$: concatenazione dei linguaggi $L(s)$, $L(t)$; oppure
+    - $r = s^\star$: chiusura del linguaggio $L(s)$
+    - (con $s$ e $t$ espressioni regolari; simbolo $\cdot$ spesso implicito)
 - *Linguaggi regolari* : rappresentabili con espressioni regolari (“*regex*”)
 
 ---
@@ -134,13 +134,13 @@
 # 💡️ Espressioni e linguaggi
 
 - `$\Sigma := \{a, b\}$`
-- <em>`$(a + b \cdot b)$`</em>
+- <em>$(a + b \cdot b)$</em>
     - `$\{a, bb\}$`
-- <em>`$(a + b \cdot b)^\star$`</em>
+- <em>$(a + b \cdot b)^\star$</em>
     - `$\{\varepsilon, a, bb, aa, abb, bba, bbbb, aaa, \dots\}$`
-- <em>`$(a + b)^\star$`</em>
+- <em>$(a + b)^\star$</em>
     - `$\{\varepsilon, a, b, aa, ab, ba, bb, aaa, \dots\}$`
-- <em>`$a \cdot (a + b)^\star \cdot b$`</em>
+- <em>$a \cdot (a + b)^\star \cdot b$</em>
     - `$\{ab, aab, abb, aaab, aabb, abab, \dots\}$`
 
 ---
