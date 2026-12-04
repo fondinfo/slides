@@ -235,11 +235,11 @@ for y, row in enumerate(reversed(image)):
 
 - Sound: waves of compression and rarefaction of air
     - Longitudinal oscillations, in direction of propagation
-    - Audible spectrum: 20-20'000 Hz
+    - Audible spectrum: 20-20'000 Hz *(1 Hz = 1 cycle/s)*
 - Analog quantity → discretization
     - **Sampling** in time
     - **Quantizing** of amplitudes
-- *Nyquist-Shannon*: $f_s \geq 2B$
+- *Nyquist-Shannon*: $f_s \geq 2B$ *(samples/s $\geq 2\times$ max freq.)*
     - *CD-DA*: stereo, 44.1 kHz, 16 bits
     - *Voice* (G.711): mono, 8 kHz, 8 bits
     - ❓ What is the *byte rate* (bytes/s)? And the *bit rate* (bits/s)?

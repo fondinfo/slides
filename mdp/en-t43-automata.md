@@ -303,6 +303,7 @@ $q_2$ |         |          |          |       |                   |
 
 - `$A := <\Sigma, \Gamma, z_0, Q, q_0, F, \delta_n>$`
 - $\delta_n: Q \times \Sigma_\varepsilon \times \Gamma \to P(Q \times \Gamma^\star)$: transition function, determines the next states and stack symbols
+    - `$\Sigma_\varepsilon = \Sigma \cup \{\varepsilon\}$` *(transitions even without reading input)*
 - Ex. `$\delta(p, a, A) := \{(q, BA), (r, \varepsilon)\}$`, <br> two transitions:
     - ➊ Symbol $A$ at the top of the stack replaced by the string $BA$, new internal state $q$
     - ➋ Symbol $A$ at the top of the stack removed ($\to\varepsilon$), new internal state $r$
@@ -390,7 +391,7 @@ $q_2$ |         |          |          |       |                   |
 - ⭐ NTM: **same computational power as TM**
     - Given $M$ NTM, $\exists M'$ equivalent TM ($M'$ simulates $M$)
 - ⭐ But NTM **more efficient** (so far…)
-    - $k$ steps of $M$ ⇒ $k'$ steps of `M'`, $k' \propto k n^k$
+    - $k$ steps of $M$ ⇒ $k'$ steps of $M'$, $k' \propto k n^k$ *(proportional to)*
     - $M'$ requires exponentially more time
 
 ---

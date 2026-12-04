@@ -457,11 +457,12 @@ MCD(a, b) = MCD(b, a mod b), se b > 0
 # Bisezione, ricorsione
 
 - Trovare lo zero della seguente funzione matematica
-    - $f(x) = x^3 - x - 1$, per $1 \leq x \leq 2$
-    - Trovare *x* t.c. *|f(x)| < 0.001*
+    - $f(x) = x^3 - x - 1$, per $1 \leq x \leq 2$ *($f(1) < 0$, $f(2) > 0$)*
+    - Trovare $x$ t.c. $|f(x)| < 0.001$
 - Definire una funzione ricorsiva di bisezione
     - Parametri necessari: *inizio intervallo* di ricerca, *fine intervallo* di ricerca
-    - Invocare a ogni livello la funzione su un intervallo dimezzato
+    - Valutare $f$ nel punto medio $m$
+    - Invocare la funzione sulla metà dell'intervallo in cui $f$ cambia segno
 
 >
 

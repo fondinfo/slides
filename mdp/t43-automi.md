@@ -303,9 +303,10 @@ $q_2$ |         |          |          |       |                   |
 
 - `$A := <\Sigma, \Gamma, z_0, Q, q_0, F, \delta_n>$`
 - $\delta_n: Q \times \Sigma_\varepsilon \times \Gamma \to P(Q \times \Gamma^\star)$: funzione di transizione, determina gli stati e i simboli di pila successivi
+    - `$\Sigma_\varepsilon = \Sigma \cup \{\varepsilon\}$` *(transizioni anche senza leggere input)*
 - Es. `$\delta(p, a, A) := \{(q, BA), (r, \varepsilon)\}$`, <br> due transizioni:
     - ➊ Simbolo $A$ in cima alla pila sostituito dalla stringa di caratteri $BA$, nuovo stato interno $q$
-    - ➋ Simbolo $A$ in cima alla rimosso ($\to\varepsilon$), nuovo stato interno $r$
+    - ➋ Simbolo $A$ in cima alla pila rimosso ($\to\varepsilon$), nuovo stato interno $r$
 - ⭐ NPDA: **maggiore potere computazionale** di PDA
     - `$L = \{a^n b^n\} \cup \{a^n b^{2n}\},  n \geq 0$`
     - `$S \to A|B, A \to aAb|\varepsilon, B \to aBbb|\varepsilon$`
@@ -390,7 +391,7 @@ $q_2$ |         |          |          |       |                   |
 - ⭐ NTM: **stessa potenza computazionale di TM**
     - Data $M$ NTM, $\exists M'$ TM equivalente ($M'$ simula $M$)
 - ⭐ Ma NTM **più efficiente** (finora…)
-    - $k$ passi di $M$ ⇒ $k'$ passi di `M'`, $k' \propto k n^k$
+    - $k$ passi di $M$ ⇒ $k'$ passi di $M'$, $k' \propto k n^k$ *(proporzionale a)*
     - $M'$ richiede tempo esponenzialmente maggiore
 
 ---

@@ -387,11 +387,12 @@ GCD(a, b) = GCD(b, a mod b), if b > 0
 # Bisection, Recursion
 
 - Find the zero of the following mathematical function
-    - $f(x) = x^3 - x - 1$, for $1 \leq x \leq 2$
-    - Find *x* such that *$|f(x)| < 0.001$*
+    - $f(x) = x^3 - x - 1$, for $1 \leq x \leq 2$ *($f(1) < 0$, $f(2) > 0$)*
+    - Find $x$ such that $|f(x)| < 0.001$
 - Define a recursive bisection function
     - Required parameters: *start of search interval*, *end of search interval*
-    - At each level, call the function on a halved interval
+    - Evaluate $f$ at the midpoint $m$
+    - Call the function on the half-interval where $f$ changes sign
 
 >
 
