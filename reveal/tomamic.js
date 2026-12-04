@@ -18,7 +18,7 @@
                 <section data-markdown="mdp/`+name+`.md" data-separator="^---\n">
                 </section>
             </div>
-            <div id="fondinfo"><a href="./" target="_self">fondinfo.github.io</a></div>
+            <div class="fondinfo"><a href="./" target="_self">fondinfo.github.io</a></div>
         </div>`;
     document.head.insertAdjacentHTML('beforeend', ico);
     document.head.insertAdjacentHTML('beforeend', css);
@@ -52,6 +52,25 @@
             if (lang && !['hljs', 'text'].includes(lang)) {
                 elem.setAttribute('data-lang', lang);
             }
+        }
+        var fondinfo = document.querySelector('.reveal > .fondinfo');
+        if (Reveal.isPrintView()) {
+            var addFooterToPdf = () => {
+                var pages = document.querySelectorAll('.pdf-page');
+                for (var page of pages) {
+                    page.appendChild(fondinfo.cloneNode(true));
+                    var sn = page.querySelector('.slide-number-pdf');
+                    if (sn) sn.innerHTML += '<span class="slide-number-delimiter">/</span>' + pages.length;
+                }
+                fondinfo.remove();
+            };
+            if (document.querySelector('.pdf-page')) addFooterToPdf();
+            else Reveal.on('pdf-ready', addFooterToPdf);
+        } else {
+            var slidesEl = Reveal.getSlidesElement();
+            slidesEl.appendChild(fondinfo);
+            var sn = document.querySelector('.reveal > .slide-number');
+            if (sn) slidesEl.appendChild(sn);
         }
     });
 })();
