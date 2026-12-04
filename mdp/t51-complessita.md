@@ -198,7 +198,7 @@ bubble_sort(vals, 0, len(vals))
     - *“Come bollicine di champagne”*
 - Caso peggiore: lista rovesciata
     - Numero di confronti e scambi
-    - `$(n-1)+(n-2)+...+2+1 = \\ = \frac{n(n-1)}{2} ≈ \frac{n^2}{2}, n→\infty$`
+    - $(n-1)+(n-2)+...+2+1 =$ <br> $= \frac{n(n-1)}{2} ≈ \frac{n^2}{2}, n→\infty$
     - Complessità **$O(n^2)$**
 - Anche in media, circa stessi valori
 

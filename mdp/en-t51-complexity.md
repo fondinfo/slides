@@ -198,7 +198,7 @@ bubble_sort(vals, 0, len(vals))
     - *“Like champagne bubbles”*
 - Worst case: reversed list
     - Number of comparisons and swaps
-    - `$(n-1)+(n-2)+...+2+1 = \\ = \frac{n(n-1)}{2} ≈ \frac{n^2}{2}, n→\infty$`
+    - $(n-1)+(n-2)+...+2+1 =$ <br> $= \frac{n(n-1)}{2} ≈ \frac{n^2}{2}, n→\infty$
     - Complexity **$O(n^2)$**
 - Also on average, approximately same values
 

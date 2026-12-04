@@ -48,7 +48,7 @@
 
 
 - `$G_{12} := <\{a,b\}, \{F,G\}, P_{12}, F>$`
-- `$P_{12} := \\ \{F \to ab, F \to aG, G \to Fb\} = \\ \{F \to ab | aG, G \to Fb\}$`
+- $P_{12} :=$ <br> `$\{F \to ab, F \to aG, G \to Fb\} =$` <br> `$\{F \to ab | aG, G \to Fb\}$`
 - $G_{11}$ e $G_{12}$ sono equivalenti
     - Generano lo stesso linguaggio
 
@@ -106,7 +106,7 @@ Vedremo che $P_3$ rende la grammatica di tipo 0, RE
 - Esempio di grammatica **ambigua** per notazione **infissa**: <br> due interpretazioni valide per `2 + 3 * 3`
     - `$V_t := \{0, 1, 2... 9, +, *, (, )\},  V_n := \{E, N, D\}$`
     - `$E \to E + E | E * E | ( E ) | N$`
-    - `$N \to D N | D \\ D \to 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9$`
+    - $N \to D N | D$ <br> $D \to 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9$
 
 ![](http://fondinfo.github.io/images/comp/ambiguity.svg)
 
@@ -117,7 +117,7 @@ Vedremo che $P_3$ rende la grammatica di tipo 0, RE
 - Notazione **infissa**, con *precedenza* tra operatori: `$2 + 3 * 3$`
 - Grammatica *non ambigua* per notazione infissa
     - `$E \to T + E | T \\ T \to F * T | F \\ F \to ( E ) | N$`
-    - `$N \to D N | D \\ D \to 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9$`
+    - $N \to D N | D$ <br> $D \to 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9$
 - Notazione **prefissa**, o *polacca*
     - Es.: `$* + 1\;\;2 - 3\;\;2$` ⇒ Infissa: `$(1 + 2) * (3 - 2)$`
 - *Grammatica* per notazione prefissa
@@ -226,7 +226,7 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 # 🥷 Pumping lemma REG
 
 - Formalmente, $\forall L$ regolare...
-    - `$\exists k : \forall z \in L, |z| \geq k \\ \exists u,v,w : z=u v w, |uv| \leq k, |v| \geq 1 \\ u v^i w \in L, \forall i \geq 0$`
+    - $\exists k : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w : z=u v w, |uv| \leq k, |v| \geq 1$ <br> $u v^i w \in L, \forall i \geq 0$
 - In ogni stringa abbastanza lunga,
     - c'è una parte che si può ripetere,
     - generando un'altra stringa di $L$
@@ -243,7 +243,7 @@ Esempio con $G_{21}$: `$S \to b | aA; A \to aS$`
 # 🥷 Pumping lemma CF
 
 - Formalmente, $\forall L$ non contestuale...
-    - `$\exists k : \forall z \in L, |z| \geq k \\ \exists u,v,w,x,y : \\ z=uvwxy, |vwx| \leq k,|vx| \geq 1 \\ u v^i w x^i y \in L, \forall i \geq 0$`
+    - $\exists k : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w,x,y :$ <br> $z=uvwxy, |vwx| \leq k,|vx| \geq 1$ <br> $u v^i w x^i y \in L, \forall i \geq 0$
 - In ogni stringa abbastanza lunga,
     - ci sono due parti che si possono
     - ripetere assieme, restando in $L$

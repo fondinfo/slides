@@ -47,7 +47,7 @@
 
 
 - `$G_{12} := <\{a,b\}, \{F,G\}, P_{12}, F>$`
-- `$P_{12} := \\ \{F \to ab, F \to aG, G \to Fb\} = \\ \{F \to ab | aG, G \to Fb\}$`
+- $P_{12} :=$ <br> `$\{F \to ab, F \to aG, G \to Fb\} =$` <br> `$\{F \to ab | aG, G \to Fb\}$`
 - $G_{11}$ and $G_{12}$ are equivalent
     - They generate the same language
 
@@ -105,7 +105,7 @@ We will see that $P_3$ makes the grammar type 0, RE
 - Example of an **ambiguous** grammar for **infix** notation: <br> two valid interpretations for `2 + 3 * 3`
     - `$V_t := \{0, 1, 2... 9, +, *, (, )\}, V_n := \{E, N, D\}$`
     - `$E \to E + E | E * E | ( E ) | N$`
-    - `$N \to D N | D \\ D \to 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9$`
+    - $N \to D N | D$ <br> $D \to 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9$
 
 ![](http://fondinfo.github.io/images/comp/ambiguity.svg)
 
@@ -116,7 +116,7 @@ We will see that $P_3$ makes the grammar type 0, RE
 - **Infix** notation, with operator *precedence*: `$2 + 3 * 3$`
 - *Unambiguous* grammar for infix notation
     - `$E \to T + E | T \\ T \to F * T | F \\ F \to ( E ) | N$`
-    - `$N \to D N | D \\ D \to 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9$`
+    - $N \to D N | D$ <br> $D \to 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9$
 - **Prefix** notation, or *Polish* notation
     - E.g.: `$* + 1\;\;2 - 3\;\;2$` ⇒ Infix: `$(1 + 2) * (3 - 2)$`
 - *Grammar* for prefix notation
@@ -225,7 +225,7 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 # 🥷 Pumping Lemma REG
 
 - Formally, $\forall L$ regular...
-    - `$\exists k : \forall z \in L, |z| \geq k \\ \exists u,v,w : z=u v w, |uv| \leq k, |v| \geq 1 \\ u v^i w \in L, \forall i \geq 0$`
+    - $\exists k : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w : z=u v w, |uv| \leq k, |v| \geq 1$ <br> $u v^i w \in L, \forall i \geq 0$
 - In any sufficiently long string,
     - there is a part that can be repeated,
     - generating another string in $L$
@@ -242,7 +242,7 @@ Example with $G_{21}$: `$S \to b | aA; A \to aS$`
 # 🥷 Pumping Lemma CF
 
 - Formally, $\forall L$ context-free...
-    - `$\exists k : \forall z \in L, |z| \geq k \\ \exists u,v,w,x,y : \\ z=uvwxy, |vwx| \leq k,|vx| \geq 1 \\ u v^i w x^i y \in L, \forall i \geq 0$`
+    - $\exists k : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w,x,y :$ <br> $z=uvwxy, |vwx| \leq k,|vx| \geq 1$ <br> $u v^i w x^i y \in L, \forall i \geq 0$
 - In any sufficiently long string,
     - there are two parts that can be
     - repeated together, staying in $L$
