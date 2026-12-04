@@ -156,9 +156,10 @@ def fibonacci(n: int) -> int:
 
 # 🧪 Ricorsione su sequenze
 
-- Per scorrere una lista o stringa riducendo il problema a ogni passo:
-    - Creare una *slice* (`vals[1:]`) copia tutti gli elementi rimanenti → costoso per sequenze lunghe
-    - Meglio passare un **indice** (`start: int = 0`), senza copiare dati
+- Ricorsione: scorrere una lista o stringa riducendo il problema a ogni passo
+    - Creare una *slice* (`vals[1:]`) copia tutti gli elementi rimanenti
+    - ⇒ Inefficiente per sequenze lunghe
+    - Alternativa: passare un **indice** di *inizio*, senza copiare dati
 
 ``` py
 def total(vals: list[int], start: int = 0) -> int:
@@ -167,9 +168,8 @@ def total(vals: list[int], start: int = 0) -> int:
     return vals[start] + total(vals, start + 1)
 ```
 
->
-
-Analogo per stringhe (`text[start]`) o con due indici `start, end` (es. palindromo, ricerca binaria)
+- Talvolta, servono due indici: *inizio* e *fine*
+    - P.es.: palindromo, ricerca binaria…
 
 ---
 

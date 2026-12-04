@@ -156,9 +156,10 @@ def fibonacci(n: int) -> int:
 
 # 🧪 Recursion on sequences
 
-- To process a list or string by shrinking the problem at each step:
-    - Creating a *slice* (`vals[1:]`) copies all remaining elements → costly for long sequences
-    - Better to pass an **index** (`start: int = 0`), without copying data
+- Recursion: scan a list or string, shrinking the problem at each step
+    - Creating a *slice* (`vals[1:]`) copies all remaining elements
+    - ⇒ Inefficient for long sequences
+    - Alternative: pass a *start* **index**, without copying data
 
 ``` py
 def total(vals: list[int], start: int = 0) -> int:
@@ -167,9 +168,8 @@ def total(vals: list[int], start: int = 0) -> int:
     return vals[start] + total(vals, start + 1)
 ```
 
->
-
-Same for strings (`text[start]`) or with two indices `start, end` (e.g. palindrome, binary search)
+- Sometimes, two indices are needed: *start* and *end*
+    - E.g.: palindrome, binary search…
 
 ---
 
