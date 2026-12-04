@@ -25,11 +25,20 @@
     document.head.insertAdjacentHTML('beforeend', tar);
     document.body.insertAdjacentHTML('afterbegin', slides);
     Reveal.initialize({
+        width: 1280,
+        height: 720,
+        margin: 0.03,
         slideNumber: 'c/t',
         controls: true,
         progress: true,
         center: true,
         hash: true,
+        mathjax2: {
+            tex2jax: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                skipTags: ['script', 'noscript', 'style', 'textarea', 'pre']
+            }
+        },
         plugins: [RevealZoom, RevealNotes, RevealSearch, RevealMarkdown, RevealHighlight, RevealMath]
     }).then(() => {
         document.title = document.querySelector('h1').innerHTML;
