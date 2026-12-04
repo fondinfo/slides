@@ -157,7 +157,7 @@ def fibonacci(n: int) -> int:
 # 🧪 Ricorsione su sequenze
 
 - Per scorrere una lista o stringa riducendo il problema a ogni passo:
-    - Creare uno *slice* (`vals[1:]`) copia tutti gli elementi rimanenti → costoso per sequenze lunghe
+    - Creare una *slice* (`vals[1:]`) copia tutti gli elementi rimanenti → costoso per sequenze lunghe
     - Meglio passare un **indice** (`start: int = 0`), senza copiare dati
 
 ``` py
