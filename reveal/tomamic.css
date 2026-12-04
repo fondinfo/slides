@@ -515,6 +515,7 @@ code:before {
     bottom: 20px;
     left: 52px;
     z-index: 32;
+    pointer-events: auto;
     background: url(../images/logo.svg) no-repeat left center;
     background-size: 22px 22px;
     padding-left: 28px;
@@ -536,6 +537,7 @@ code:before {
     right: 52px;
     bottom: 20px;
     z-index: 32;
+    pointer-events: auto;
     font-family: "Open Sans", Arial, sans-serif;
     font-size: 15px;
     color: white;

@@ -86,6 +86,7 @@ def binary_search(v: list, value, beg, end) -> int:
     - A ogni iterazione la dimensione $n$ è dimezzata
     - $n, ⌊\frac{n}{2}⌋, ⌊\frac{n}{4}⌋, \dots, ⌊\frac{n}{2^{k-1}}⌋$ alla iterazione $k$
     - Infine $⌊\frac{n}{2^{k-1}}⌋ = 1 \Rightarrow k = 1 + ⌊\log_2(n)⌋$
+    - $\log_2(n)$: quante volte si dimezza $n$ fino a $1$ *(esponente $k$ t.c. $2^k = n$)*
 
 ---
 
@@ -404,7 +405,7 @@ def merge_sort(v: list, beg, end: int):
 
 - *Costante* : numero op. non dipende da $n$
 - *Sotto-lineare* : `$n^k, k<1$` <br> Oppure $\log n$, ricerca binaria
-- *Lineare* : numero op. $\propto n$, ricerca lineare
+- *Lineare* : numero op. $\propto n$ *(proporzionale a $n$)*, ricerca lineare
 - *Sovra-lineare* : $n \log n$, merge sort
 - *Polinomiale* : $n^k, k \geq 2$, insertion sort <br>&nbsp;
 - **Algoritmo efficiente** : fino a classe polinomiale

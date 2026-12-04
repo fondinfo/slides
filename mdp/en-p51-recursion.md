@@ -154,6 +154,25 @@ def fibonacci(n: int) -> int:
 
 ---
 
+# 🧪 Recursion on sequences
+
+- To process a list or string by shrinking the problem at each step:
+    - Creating a *slice* (`vals[1:]`) copies all remaining elements → costly for long sequences
+    - Better to pass an **index** (`start: int = 0`), without copying data
+
+``` py
+def total(vals: list[int], start: int = 0) -> int:
+    if start >= len(vals):
+        return 0
+    return vals[start] + total(vals, start + 1)
+```
+
+>
+
+Same for strings (`text[start]`) or with two indices `start, end` (e.g. palindrome, binary search)
+
+---
+
 # 🧪 Contiguous Area
 
 - Find a contiguous and homogeneous area in a matrix

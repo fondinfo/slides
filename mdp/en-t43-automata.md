@@ -106,9 +106,9 @@ $q_3$         | $q_2$ | $q_1$
 # 💡️ Language Recognized by FSM
 
 - Transition function extended to strings: $\delta: Q \times \Sigma^\star \to Q$
-    - $\delta(q_i, \varepsilon) := q_i, \forall q_j \in Q$
+    - $\delta(q_i, \varepsilon) := q_i, \forall q_i \in Q$
     - $\delta(q_i, \sigma_j x) := \delta(\delta(q_i, \sigma_j), x)$ <br> $\forall \sigma_j \in \Sigma, \forall x \in \Sigma^\star$
-- Language recognized by a machine `M`:
+- Language recognized by a machine $M$:
     - `$L(M) = \{x \in \Sigma^\star : \delta(q_0, x) \in F\}$`
 - FSMs recognize all and only *REG languages*
 - Grammar equivalent to example FSM:

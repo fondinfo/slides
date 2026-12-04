@@ -110,8 +110,8 @@ row 31, scanline 0  99 99 99 99 99 99 99 99 99 99 99 99 99 99 99 90
 
 - Normal header: $54$ bytes
 - Each color in palette: $4$ bytes
-- Each row always occupies a multiple of 4 bytes (with *padding*)
-- File size, in bytes
+- Each row always occupies a multiple of 4 bytes (*padding*, e.g. 50 → 52 bytes)
+- File size, in bytes *(with $⌈\cdot⌉$ ceiling, rounding up)*
 
 $$54 + 4\cdot colors + ⌈w\cdot bpp / 32⌉\cdot 4\cdot h$$
 

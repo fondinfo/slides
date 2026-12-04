@@ -86,6 +86,7 @@ def binary_search(v: list, value, beg, end) -> int:
     - At each iteration, dimension $n$ is halved
     - $n, ⌊\frac{n}{2}⌋, ⌊\frac{n}{4}⌋, \dots, ⌊\frac{n}{2^{k-1}}⌋$ at iteration $k$
     - Finally $⌊\frac{n}{2^{k-1}}⌋ = 1 \Rightarrow k = 1 + ⌊\log_2(n)⌋$
+    - $\log_2(n)$: how many times $n$ is halved down to $1$ *(exponent $k$ s.t. $2^k = n$)*
 
 ---
 
@@ -404,7 +405,7 @@ def merge_sort(v: list, beg, end: int):
 
 - *Constant*: number of operations does not depend on $n$
 - *Sub-linear*: `$n^k, k<1$` <br> Or $\log n$, binary search
-- *Linear*: number of operations $\propto n$, linear search
+- *Linear*: number of operations $\propto n$ *(proportional to $n$)*, linear search
 - *Super-linear*: $n \log n$, merge sort
 - *Polynomial*: $n^k, k \geq 2$, insertion sort <br> 
 - **Efficient algorithm**: up to polynomial class
