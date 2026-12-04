@@ -512,20 +512,37 @@ code:before {
 }
 .reveal #fondinfo {
     position: absolute;
-    bottom: 15px;
-    left: 15px;
-    z-index: 1;
-    background: url(../images/logo.svg) no-repeat;
-    background-size: 24px 24px;
+    bottom: 14px;
+    left: 20px;
+    z-index: 31;
+    background: url(../images/logo.svg) no-repeat left center;
+    background-size: 22px 22px;
     padding-left: 28px;
+    line-height: 22px;
 }
 .reveal #fondinfo a {
-    font-size: small;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-size: 15px;
     color: midnightblue;
+    border-bottom: none;
+    text-decoration: none;
 }
 .reveal #fondinfo a:hover {
-    color: midnightblue;
-    text-shadow: 0 0 1px dimgrey;
+    color: midnightblue !important;
+    text-decoration: underline;
+}
+.reveal .slide-number {
+    right: 18px;
+    bottom: 12px;
+    font-family: "Open Sans", Arial, sans-serif;
+    font-size: 14px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.45);
+    padding: 2px 9px;
+    border-radius: 3px;
+}
+.reveal .slide-number-delimiter {
+    margin: 0 3px;
 }
 
 table {
