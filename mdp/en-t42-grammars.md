@@ -225,7 +225,7 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 # 🥷 Pumping Lemma REG
 
 - Formally, $\forall L$ regular...
-    - $\exists k : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w : z=u v w, |uv| \leq k, |v| \geq 1$ <br> $u v^i w \in L, \forall i \geq 0$
+    - $\exists k \geq 1 : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w : z=u v w, |uv| \leq k, |v| \geq 1$ <br> $u v^i w \in L, \forall i \geq 0$
 - In any sufficiently long string,
     - there is a part that can be repeated,
     - generating another string in $L$
@@ -242,7 +242,7 @@ Example with $G_{21}$: `$S \to b | aA; A \to aS$`
 # 🥷 Pumping Lemma CF
 
 - Formally, $\forall L$ context-free...
-    - $\exists k : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w,x,y :$ <br> $z=uvwxy, |vwx| \leq k,|vx| \geq 1$ <br> $u v^i w x^i y \in L, \forall i \geq 0$
+    - $\exists k \geq 1 : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w,x,y :$ <br> $z=uvwxy, |vwx| \leq k,|vx| \geq 1$ <br> $u v^i w x^i y \in L, \forall i \geq 0$
 - In any sufficiently long string,
     - there are two parts that can be
     - repeated together, staying in $L$
@@ -253,11 +253,11 @@ Example with $G_{21}$: `$S \to b | aA; A \to aS$`
 # 🥷 Corollaries of the Two Lemmas
 
 - ⇒ `$L := \{a^n b^n : n \geq 0\}$` is not REG
-    * Take `$a^m b^m, m>k \to |uv|<m$`, all are $a$…
+    * Take `$a^m b^m, m > k \implies |uv| < m$`, all are $a$…
 - ⇒ `$L := \{a^n b^n c^n : n \geq 0\}$` is not CF
-    * Take `$a^m b^m c^m, m>k \to |vwx|<m$`
-    * If $v$ and $x$ have different symbols, $u v^2 w x^2 y$ with mixed symbols
-    * If $v$ and $x$ have only one symbol, $u v^2 w x^2 y$ with a different number of $a, b, c$
+    * Take `$a^m b^m c^m, m > k \implies |vwx| < m$`
+    * If $v$ or $x$ contains different symbols ⇒ $u v^2 w x^2 y$ has out-of-order symbols
+    * Otherwise $vwx$ spans at most 2 types among $a, b, c$ ⇒ $u v^2 w x^2 y$ has unbalanced counts
     * In both cases, the new string $z' \notin L$
 
 ---

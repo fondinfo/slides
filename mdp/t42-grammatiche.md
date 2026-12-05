@@ -226,7 +226,7 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 # 🥷 Pumping lemma REG
 
 - Formalmente, $\forall L$ regolare...
-    - $\exists k : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w : z=u v w, |uv| \leq k, |v| \geq 1$ <br> $u v^i w \in L, \forall i \geq 0$
+    - $\exists k \geq 1 : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w : z=u v w, |uv| \leq k, |v| \geq 1$ <br> $u v^i w \in L, \forall i \geq 0$
 - In ogni stringa abbastanza lunga,
     - c'è una parte che si può ripetere,
     - generando un'altra stringa di $L$
@@ -243,7 +243,7 @@ Esempio con $G_{21}$: `$S \to b | aA; A \to aS$`
 # 🥷 Pumping lemma CF
 
 - Formalmente, $\forall L$ non contestuale...
-    - $\exists k : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w,x,y :$ <br> $z=uvwxy, |vwx| \leq k,|vx| \geq 1$ <br> $u v^i w x^i y \in L, \forall i \geq 0$
+    - $\exists k \geq 1 : \forall z \in L, |z| \geq k$ <br> $\exists u,v,w,x,y :$ <br> $z=uvwxy, |vwx| \leq k,|vx| \geq 1$ <br> $u v^i w x^i y \in L, \forall i \geq 0$
 - In ogni stringa abbastanza lunga,
     - ci sono due parti che si possono
     - ripetere assieme, restando in $L$
@@ -254,11 +254,11 @@ Esempio con $G_{21}$: `$S \to b | aA; A \to aS$`
 # 🥷 Corollari dei due lemmi
 
 - ⇒ `$L := \{a^n b^n : n \geq 0\}$` non è REG
-    * Si prende `$a^m b^m, m>k \to |uv|<m$`, sono tutte $a$…
+    * Si prende `$a^m b^m, m > k \implies |uv| < m$`, sono tutte $a$…
 - ⇒ `$L := \{a^n b^n c^n : n \geq 0\}$` non è CF
-    * Si prende `$a^m b^m c^m, m>k \to |vwx|<m$`
-    * Se $v$ e $x$ con più simboli diversi, $u v^2 w x^2 y$ con simboli mescolati
-    * Se $v$ e $x$ con un solo simbolo, $u v^2 w x^2 y$ con numero diverso di $a, b, c$
+    * Si prende `$a^m b^m c^m, m > k \implies |vwx| < m$`
+    * Se $v$ o $x$ contiene simboli diversi ⇒ $u v^2 w x^2 y$ ha simboli fuori ordine
+    * Altrimenti $vwx$ tocca al più 2 tipi tra $a, b, c$ ⇒ $u v^2 w x^2 y$ ha conteggi sbilanciati
     * In entrambi i casi la nuova stringa $z' \notin L$
 
 ---
