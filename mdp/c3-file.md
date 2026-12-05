@@ -391,7 +391,7 @@ gcc main.o mylib.o -o prog    # linking
 - **Linker**: unisce i `.o` (e le librerie) in un eseguibile
 - Cambia solo `mylib.c`? Si ricompila solo quello
 
-![](http://fondinfo.github.io/images/comp/build.svg)
+![](http://fondinfo.github.io/images/dev/build.svg)
 
 ---
 

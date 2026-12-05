@@ -44,7 +44,6 @@ int main(void) {
 
 ---
 
-![](http://fondinfo.github.io/images/dev/build.svg)
 # ⭐ Compilare ed eseguire
 
 ``` sh
@@ -56,13 +55,14 @@ gcc hello.c -o hello
 - Poi si esegue il file prodotto
 - Windows: `hello.exe`
 
+![](http://fondinfo.github.io/images/dev/build.svg)
+
 > Python: `python hello.py` compila in *bytecode* (`.pyc`), poi lo esegue su una *macchina virtuale*
 <br>
 C: il risultato è codice macchina, eseguito direttamente dalla CPU
 
 ---
 
-![](http://fondinfo.github.io/images/dev/compiler.svg)
 # 💡 Le fasi della compilazione
 
 1. **Preprocessore**: `#include`, `#define`
