@@ -102,9 +102,9 @@ while (n < MAX && scanf("%d", &v[n]) == 1) {
 }
 ```
 
-- **Capacità**: `MAX`, fissa
-- **Dimensione effettiva**: `n`, contatore
-- Python: `v.append(x)`
+- **Capacità**: `MAX`, spazio allocato (fisso)
+- **Lunghezza** (effettiva): `n`, elementi presenti
+- Python gestisce entrambe di nascosto (`v.append(x)`)
 
 ---
 
@@ -477,8 +477,8 @@ line[len] = '\0';
 ```
 
 - `strcspn`: posizione del primo `'\n'` (o della fine)
-- Lì si mette il terminatore — e `len` è già la *lunghezza*
-    - Conservare la lunghezza nota evita di ricalcolarla con `strlen`
+- **Capacità** (`sizeof(line)`): sempre passata *in scrittura* (`fgets`, `snprintf`)
+- **Lunghezza** (`len`): già nota — conservarla e passarla *in lettura* evita `strlen`
 - Python: `input()` non include il `'\n'`
 
 ---
