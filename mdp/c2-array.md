@@ -386,16 +386,17 @@ for (int i = 0; s[i] != '\0'; i++) {
 
 # ⭐ Funzioni di string.h
 
-| Python | C |
-|---|---|
-| `len(s)` | `strlen(s)` |
-| `a == b` | `strcmp(a, b) == 0` |
-| `a < b` | `strcmp(a, b) < 0` |
-| `a = b` | `strcpy(a, b)` |
-| `a += b` | `strcat(a, b)` |
-| `b in a` | `strstr(a, b) != NULL` |
+| Python | C (base) | Alternativa sicura |
+|---|---|---|
+| `len(s)` | `strlen(s)` | *(richiede `'\0'`)* |
+| `a == b` | `strcmp(a, b) == 0` | `strncmp(a, b, n) == 0` |
+| `a < b` | `strcmp(a, b) < 0` | `strncmp(a, b, n) < 0` |
+| `a = b` | `strcpy(a, b)` | `snprintf(a, sizeof(a), "%s", b)` |
+| `a += b` | `strcat(a, b)` | `strncat(a, b, n)` |
+| `b in a` | `strstr(a, b) != NULL` | — |
 
 - In C la copia e la concatenazione sono *esplicite*
+- Preferire sempre le **versioni con limite** (`snprintf`, `strncat`, `strncmp`)
 
 ---
 
@@ -428,7 +429,7 @@ strcpy(buf, "Hello, world!");   // ⚠️
 - 14 byte copiati in uno spazio da 5
 - Python: le stringhe crescono da sole
 - C: si scrive *oltre l'array* → crash, o *falla di sicurezza*
-- Sempre controllare la capacità del buffer!
+- Evitare `strcpy`, `strcat`, `sprintf`, `scanf("%s")`: usare `snprintf` *(garantisce sempre `'\0'`, a differenza di `strncpy`)* e `fgets`
 
 ---
 
@@ -471,11 +472,13 @@ fgets(line, sizeof(line), stdin);
 ``` c
 char line[100];
 fgets(line, sizeof(line), stdin);
-line[strcspn(line, "\n")] = '\0';
+size_t len = strcspn(line, "\n");
+line[len] = '\0';
 ```
 
 - `strcspn`: posizione del primo `'\n'` (o della fine)
-- Lì si mette il terminatore
+- Lì si mette il terminatore — e `len` è già la *lunghezza*
+    - Conservare la lunghezza nota evita di ricalcolarla con `strlen`
 - Python: `input()` non include il `'\n'`
 
 ---
@@ -692,8 +695,7 @@ gcc -Wall hello.c -o hello && ./hello
 - Leggere una riga di testo
 - Contare le parole, separate da spazi
 - Stampare la parola più lunga
-- Copiare la parola in un array con `strcpy`
-    - Attenzione alla capacità!
+- Copiare la parola in un array in modo sicuro (`snprintf`)
 
 ---
 
