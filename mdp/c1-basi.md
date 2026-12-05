@@ -55,8 +55,6 @@ gcc hello.c -o hello
 - Poi si esegue il file prodotto
 - Windows: `hello.exe`
 
-![](http://fondinfo.github.io/images/dev/build.svg)
-
 > Python: `python hello.py` compila in *bytecode* (`.pyc`), poi lo esegue su una *macchina virtuale*
 <br>
 C: il risultato è codice macchina, eseguito direttamente dalla CPU
@@ -75,6 +73,8 @@ gcc -E hello.c    # solo preprocessore
 gcc -S hello.c    # fino ad assembly
 gcc -c hello.c    # fino a hello.o
 ```
+
+![](http://fondinfo.github.io/images/dev/build.svg)
 
 ---
 
