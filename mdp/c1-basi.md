@@ -1,5 +1,5 @@
 # Linguaggio C
-## Introduzione alla programmazione
+## Basi, array e stringhe
 
 ---
 
@@ -69,9 +69,9 @@ C: il risultato è codice macchina, eseguito direttamente dalla CPU
 4. **Linker**: oggetti + librerie → eseguibile
 
 ``` sh
-gcc -E hello.c    # solo preprocessore
-gcc -S hello.c    # fino ad assembly
-gcc -c hello.c    # fino a hello.o
+gcc -E hello.c    # preprocessor only
+gcc -S hello.c    # up to assembly
+gcc -c hello.c    # up to hello.o
 ```
 
 ![](http://fondinfo.github.io/images/dev/build.svg)
@@ -132,33 +132,19 @@ hello.c:5:5: error: expected ';' before 'return'
 
 - **`int`**: interi (tipicamente 32 bit)
 - **`long`, `long long`**: interi più ampi
-- **`double`**: reali (`float`: meno precisi)
+- **`float`**: reali (32 bit; `double` per doppia precisione)
 - **`char`**: un carattere (1 byte)
 - **`bool`**: con `#include <stdbool.h>`
 
 ``` c
 int n = 5;
-double x = 2.5;
+float x = 2.5;
 char c = 'A';
 ```
 
 - Variabili *dichiarate* con il loro tipo, che non cambia più
 - Una variabile C è una *scatola*, di dimensione fissa
     - Python: un'*etichetta* su un oggetto
-
----
-
-# 🧪 Dimensioni dei tipi
-
-``` c
-printf("%zu\n", sizeof(int));     // 4
-printf("%zu\n", sizeof(double));  // 8
-printf("%zu\n", sizeof(char));    // 1
-```
-
-- `sizeof`: dimensione in byte
-- Limiti: `<limits.h>` (`INT_MAX`), `<float.h>`
-- ❓ Quanti valori distinti in 32 bit?
 
 ---
 
@@ -186,8 +172,8 @@ printf("%d\n", -7 % 3);    // -1
 ```
 
 - `/` tra due interi: divisione *intera*
-- Per avere un reale: almeno un operando `double`
-- Cast: `(double) a / b`
+- Per avere un reale: almeno un operando `float`
+- Cast: `(float) a / b`
 - `%` con negativi: *diverso da Python*
 
 ---
@@ -216,23 +202,13 @@ c = c + 1;                 // 'B'
 - `'A'` (apici singoli): *un* carattere
 - `"A"` (virgolette): una *stringa*, tutt'altra cosa...
 
->
-
-Le stringhe in C: prossimo capitolo
-
----
-
-# 💡 Tabella ASCII
-
-![large](http://fondinfo.github.io/images/repr/ascii-large.svg)
-
 ---
 
 # 💡 Costanti
 
 ``` c
 #define N 10
-const double PI = 3.14159265;
+const float PI = 3.14159265;
 ```
 
 - `#define`: sostituzione di testo, prima di compilare
@@ -241,7 +217,7 @@ const double PI = 3.14159265;
 
 ---
 
-# Output
+# Input e Output
 
 ---
 
@@ -249,28 +225,15 @@ const double PI = 3.14159265;
 
 ``` c
 int n = 5;
-double x = 2.5;
+float x = 2.5;
 printf("n = %d, x = %f\n", n, x);
 ```
 
 - Prima la *stringa di formato*, poi i valori
-- **`%d`** int, **`%ld`** long, **`%f`** double
+- **`%d`** int, **`%ld`** long, **`%f`** float
 - **`%c`** char, **`%s`** stringa, **`%x`** esadecimale
 - **`%%`** per scrivere `%`
 - Niente a capo automatico: serve `\n`
-
----
-
-# 🧪 Larghezza e precisione
-
-``` c
-printf("%5d|%-5d|\n", 42, 42);   //    42|42   |
-printf("%.2f\n", 3.14159);       // 3.14
-printf("%8.3f\n", 3.14159);      //    3.142
-```
-
-- Python: `f"{x:.2f}"`, `f"{n:5}"`
-- ❓ Come stampare una tabella allineata?
 
 ---
 
@@ -284,10 +247,6 @@ printf("%f\n", 42);     // ???
 - Il compilatore *non controlla* il tipo dei valori
 - Risultato: numeri a caso, o crash
 - `-Wall` segnala molti di questi errori
-
----
-
-# Input
 
 ---
 
@@ -323,7 +282,6 @@ int r = scanf("%d", &n);
 
 ---
 
-![](http://fondinfo.github.io/images/algo/sentinel.svg)
 # 🧪 Sentinella: fino a fine input
 
 ``` c
@@ -336,27 +294,8 @@ printf("Sum: %d\n", total);
 
 - Si ferma con input non valido o con fine file
     - Ctrl-D (Linux/Mac), Ctrl-Z (Windows)
+- Salta automaticamente spazi, tab e a capo: i numeri possono stare sulla stessa riga o su righe diverse
 - Anche da file: `./sum < numbers.txt`
-
->
-
-`while`, come in Python: sintassi del C tra poche slide
-
----
-
-# ⚠️ Dettagli di scanf
-
-``` c
-double x;
-scanf("%lf", &x);   // lf per double, in scanf!
-
-char c;
-scanf(" %c", &c);   // lo spazio salta i bianchi
-```
-
-- `printf`: `%f` per `double`
-- `scanf`: `%lf` per `double`
-- Il tasto Invio resta nel buffer di input
 
 ---
 
@@ -381,17 +320,13 @@ int main(void) {
 - `rand() % n` → da `0` a `n-1`
 - Python: `random.randint(a, b)`
 
->
+---
 
-`for` del C: tra poche slide
+# Controllo del flusso e funzioni
 
 ---
 
-# Controllo del flusso
-
----
-
-![](http://fondinfo.github.io/images/algo/if-else.svg)
+![](http://fondinfo.github.io/images/algo/words.svg)
 # ⭐ if / else
 
 ``` c
@@ -427,9 +362,9 @@ if (!n) printf("false\n");
 # ⚠️ Due classici
 
 ``` c
-if (x = 5) { /* ... */ }        // assegnamento, non confronto!
-if (0 <= x && x <= 10) { }      // corretto
-if (0 <= x <= 10) { }           // sempre vero!
+if (x = 5) { /* ... */ }        // assignment, not comparison!
+if (0 <= x && x <= 10) { }      // ok
+if (0 <= x <= 10) { }           // always true!
 ```
 
 - Python: `0 <= x <= 10` funziona
@@ -438,7 +373,7 @@ if (0 <= x <= 10) { }           // sempre vero!
 
 ---
 
-![](http://fondinfo.github.io/images/algo/while.svg)
+![](http://fondinfo.github.io/images/algo/count.svg)
 # ⭐ Cicli for e while
 
 ``` c
@@ -446,8 +381,8 @@ for (int i = 0; i < n; i++) {
     printf("%d\n", i);
 }
 
-int count = 0;
-while (count < n) {
+int count = 1;
+while (count <= n) {
     printf("%d\n", count);
     count++;
 }
@@ -455,60 +390,6 @@ while (count < n) {
 
 - `for (init; condizione; passo)`
 - Python: `for i in range(n)`
-
----
-
-# 🧪 Ciclo do-while
-
-``` c
-int v;
-do {
-    printf("Value (>= 0)? ");
-    scanf("%d", &v);
-} while (v < 0);
-```
-
-- La condizione è controllata *dopo*
-- Utile per validare l'input
-- ❓ Come si farebbe in Python?
-
----
-
-![](http://fondinfo.github.io/images/fun/times-table.svg)
-# 🧪 Tavola pitagorica
-
-``` c
-for (int y = 1; y <= 10; y++) {
-    for (int x = 1; x <= 10; x++) {
-        printf("%4d", x * y);
-    }
-    printf("\n");
-}
-```
-
-- Python: `print(x * y, end="\t")`
-- Qui `%4d` + `\n` a fine riga
-
----
-
-# ⭐ switch
-
-``` c
-switch (op) {
-    case '+': r = a + b; break;
-    case '-': r = a - b; break;
-    case '*': r = a * b; break;
-    default:
-        printf("Operation not allowed\n");
-}
-```
-
-- Solo per interi e `char`
-- ⚠️ Senza `break`, l'esecuzione *prosegue* nel caso successivo
-
----
-
-# Funzioni
 
 ---
 
@@ -551,7 +432,24 @@ int square(int x) {
 
 ---
 
-# ⚠️ Parametri per valore
+# ⭐ Precondizioni con assert
+
+``` c
+#include <assert.h>
+
+float circle_area(float r) {
+    assert(r > 0);
+    return 3.14159265 * r * r;
+}
+```
+
+- In C non esistono le eccezioni (`raise ValueError`)
+- `assert(cond)`: se `cond` è falsa, il programma si ferma indicando file e riga
+- Utile per verificare le *precondizioni* sugli argomenti
+
+---
+
+# ⚠️ Passaggio per copia
 
 ``` c
 void inc(int x) {
@@ -563,23 +461,261 @@ inc(n);
 printf("%d\n", n);   // 5
 ```
 
-- La funzione riceve una *copia*
+- La funzione riceve una *copia* (passaggio *per valore*)
 - ❓ Come far modificare `n` a `inc`?
     - Come fa `scanf`...
 
 >
 
-Risposta: nel prossimo capitolo
+Risposta: negli approfondimenti (puntatori)
+
+---
+
+# Array e stringhe
+
+---
+
+![](http://fondinfo.github.io/images/misc/number-train.png)
+# 💡 Array: dimensione fissa
+
+- Python `list`: dinamica, elementi di tipi diversi
+- C **array**: dimensione *fissa*, elementi dello *stesso tipo*
+    - Tutti *contigui* in memoria
+- Variabile C = scatola; array = fila di scatole 📦📦📦
+
+``` c
+int v[5] = {3, 7, 5, 6, 2};
+```
+
+---
+
+# ⭐ Dichiarare un array
+
+``` c
+int v[5];                  // 5 ints, garbage values!
+int w[5] = {3, 7, 5, 6, 2};
+int z[5] = {0};            // all zeros
+int u[] = {1, 2, 3};       // inferred size: 3
+```
+
+- Python: `w = [3, 7, 5, 6, 2]`
+- Dimensione: *costante* nota alla compilazione
+- ⚠️ Senza inizializzatore, contenuto *indefinito*
+
+---
+
+# ⭐ Indici e cicli
+
+``` c
+int v[5] = {3, 7, 5, 6, 2};
+int n = 5;   // array does not know its length!
+
+for (int i = 0; i < n; i++) {
+    printf("%d\n", v[i]);
+}
+```
+
+- Indici da `0` a `n-1`, niente indici negativi
+- Niente `len(v)`: la dimensione `n` va tenuta in una variabile a parte
+- Python: `for x in v`
+
+---
+
+# ⚠️ Nessun controllo dei limiti
+
+``` c
+int v[5] = {3, 7, 5, 6, 2};
+v[5] = 99;                // ???
+printf("%d\n", v[-1]);    // ???
+```
+
+- Python: `IndexError` su `v[5]`
+- C: legge e scrive *memoria altrui*, senza avvisi
+    - Crash, o peggio: dati *corrotti*
+- Gli indici li controlla il programmatore
+
+---
+
+# ⭐ Array riempito in parte
+
+``` c
+#define MAX 100
+
+int v[MAX];
+int n = 0;
+while (n < MAX && scanf("%d", &v[n]) == 1) {
+    n++;
+}
+```
+
+- **Capacità**: `MAX`, spazio allocato (fisso)
+- **Lunghezza** (effettiva): `n`, elementi presenti
+- Python gestisce entrambe di nascosto (`v.append(x)`)
+
+---
+
+# ⭐ Array e funzioni
+
+``` c
+int largest(const int v[], int n) {
+    int best = v[0];
+    for (int i = 1; i < n; i++) {
+        if (v[i] > best) {
+            best = v[i];
+        }
+    }
+    return best;
+}
+
+printf("%d\n", largest(w, 5));
+```
+
+- La lunghezza **va passata** come parametro
+- `const int v[]`: la funzione *non modifica* l'array
+
+---
+
+![](http://fondinfo.github.io/images/misc/letters.png)
+# 💡 Stringhe in C
+
+- Nessun tipo `str`
+- Stringa = *array di `char`*, terminato da **`'\0'`**
+    - Il carattere di codice `0`
+
+``` c
+char s[] = "Hi";   // 'H', 'i', '\0'
+```
+
+- ❓ Quanti byte occupa `"Hello"`?
+
+---
+
+# 🧪 Lunghezza e terminatore
+
+``` c
+#include <string.h>
+
+char s[] = "Hello";  // s has size 6: ['H', 'e', 'l', 'l', 'o', '\0']
+printf("%s %zu\n", s, strlen(s));   // Hello 5
+
+s[2] = '\0';  // ['H', 'e', '\0', 'l', 'o', '\0']
+printf("%s %zu\n", s, strlen(s));   // He 2
+```
+
+- `strlen(s)`: lunghezza effettiva, *fino al primo* `'\0'`
+    - Restituisce tipo `size_t`, si stampa con `%zu`
+- `printf("%s")` si ferma allo stesso modo
+- Le stringhe C sono *modificabili*
+
+---
+
+# ⭐ Cicli su stringhe
+
+``` c
+char s[] = "Python";
+for (int i = 0; s[i] != '\0'; i++) {
+    printf("%d\n", s[i]);
+}
+```
+
+- Python: `for c in s: print(ord(c))`
+- Si prosegue fino al terminatore
+- ❓ E con `i < strlen(s)`? Funziona... ma a che costo?
+
+---
+
+# 🧪 Contare vocali e cifre
+
+``` c
+int digits = 0, vowels = 0;
+for (int i = 0; s[i] != '\0'; i++) {
+    char c = s[i];
+    if ('A' <= c && c <= 'Z') {
+        c += 'a' - 'A';   // +32 in ASCII
+    }
+    if ('0' <= c && c <= '9') {
+        digits++;
+    } else if (c == 'a' || c == 'e' || c == 'i' ||
+               c == 'o' || c == 'u') {
+        vowels++;
+    }
+}
+```
+
+- In alternativa, `<ctype.h>`: `isdigit`, `isalpha`, `isupper`, `tolower`, `toupper`
+- Python: `c in "aeiou"`
+
+---
+
+# ⚠️ Confronto tra stringhe
+
+``` c
+char a[] = "abc";
+char b[] = "abc";
+
+if (a == b) {                // ⚠️ compares addresses!
+    printf("equal\n");
+}
+if (strcmp(a, b) == 0) {     // ✅
+    printf("equal\n");
+}
+```
+
+- `strcmp`: confronto, *fino al primo* `'\0'`
+    - `0` se uguali, `< 0` se `a` precede `b`, `> 0` altrimenti
+- Ordine *lessicografico*, come in Python
+
+---
+
+# ⭐ Leggere una riga
+
+``` c
+#define MAX 100
+
+char line[MAX];
+if (fgets(line, MAX, stdin) != NULL) {
+    printf("%s", line);
+}
+```
+
+- `fgets` e `stdin` sono in `<stdio.h>`
+- In questo caso, legge *al massimo* 99 caratteri, più `'\0'`
+- Restituisce `line`, oppure `NULL` a fine stream di input
+- Simile a `line = input()` di Python
+- ⚠️ Conserva il `'\n'` finale
+
+>
+
+`stdin`: stream standard di input, nel prossimo capitolo
+
+---
+
+# ⭐ Funzione read_line
+
+``` c
+int read_line(char s[], int cap) {
+    if (fgets(s, cap, stdin) == NULL) {
+        return -1;
+    }
+    int len = strcspn(s, "\r\n");  // find first '\r' or '\n'
+    s[len] = '\0';
+    return len;
+}
+```
+
+- Toglie `'\n'` e restituisce la **lunghezza** (`-1` a fine input)
+- `while (read_line(line, MAX) >= 0)` → fino a `EOF`
+- `while (read_line(line, MAX) > 0)` → fino a riga vuota
 
 ---
 
 # 💡 Riepilogo
 
 - *Compilare* prima di eseguire; **`-Wall -Wextra`** sempre
-- Tipi statici, dimensioni finite
-- `printf` / `scanf`: stringhe di formato
-- Controllo flusso: stessa logica, sintassi diversa
-- Funzioni: tipi e prototipi
+- Tipi statici, dimensioni finite; `printf` / `scanf`
+- Controllo flusso e funzioni: stessa logica, sintassi diversa
+- **Array**: dimensione fissa, capacità vs lunghezza, *nessun controllo* dei limiti
+- **Stringhe**: `char[]` + `'\0'`, `fgets`, `<ctype.h>`, `strlen` / `strcmp`
 
 ---
 
@@ -595,16 +731,6 @@ Risposta: nel prossimo capitolo
     - Dimenticare `#include <stdio.h>`
     - Scrivere `pritnf`
 - Per ciascuno, leggere il messaggio e spiegarlo
-
----
-
-# Dimensioni dei tipi
-
-- Stampare `sizeof` di `char`, `int`, `long`, `long long`, `double`
-- Stampare anche `INT_MAX` e `INT_MIN`
-- Eseguire poi `INT_MAX + 1`
-    - Cosa si ottiene?
-    - Cosa dice il compilatore?
 
 ---
 
@@ -631,39 +757,6 @@ Python non ha questo problema: perché?
 
 ---
 
-# Somma di potenze di 2
-
-- Chiedere all'utente un numero $n$
-- Sommare le prime $n$ potenze di 2
-    - $2^0 + 2^1 + ... + 2^{n-1}$
-- Verificare con la formula $2^n - 1$
-- ⚠️ Fino a quale $n$ funziona con `int`?
-
----
-
-![](http://fondinfo.github.io/images/misc/bingo-balls.png)
-# Numero segreto
-
-- Generare un numero casuale tra 1 e 90
-    - `rand() % 90 + 1`, con `<stdlib.h>`
-    - `srand(time(NULL))`, `<time.h>`: *una sola volta*, all'inizio
-- Chiedere ripetutamente un numero, finché l'utente non indovina
-- Dire se è maggiore o minore
-- Contare i tentativi
-
----
-
-![](http://fondinfo.github.io/images/fun/times-table.svg)
-# Tavola pitagorica allineata
-
-- Chiedere all'utente la dimensione $n$
-- Stampare la tabella $n \times n$ delle moltiplicazioni
-- Le colonne devono essere allineate
-    - Larghezza calcolata in base ai valori massimi
-- Stampare anche una riga di intestazione
-
----
-
 # Distanza dagli angoli
 
 - Chiedere due interi $w$ e $h$
@@ -679,25 +772,41 @@ Python non ha questo problema: perché?
 
 ---
 
-![](http://fondinfo.github.io/images/algo/calc.svg)
-# Calcolatrice
+# Statistiche di un array
 
-- Leggere un'operazione nella forma `a op b`
-    - Es. `3.5 * 2`
-- Operatori: `+ - * /`
-- Usare `switch` sull'operatore
-- Divisione per zero: messaggio di errore
-- Ripetere finché l'input è valido
+- Leggere da input fino a 100 interi, in un array
+    - Fino a fine input, o input non valido
+- Calcolare minimo, massimo e media con funzioni dedicate
+- Stampare lo scarto di ogni valore dalla media
 
 ---
 
-![](http://fondinfo.github.io/images/games/climbing.svg)
-# Free climbing
+# Vocali e cifre in una riga
 
-- Gara tra due arrampicatori, in forma testuale
-- Ripetutamente, generare due numeri casuali in $[-1, 3]$
-    - Seme impostato una volta sola
-- Il livello non scende mai sotto $0$
-- Vince chi arriva prima in cima (`#define TOP 30`)
-- Suddividere il codice in funzioni
-    - Es. `int jump(int level)`
+- Leggere una riga con `fgets`
+- Contare vocali, cifre e altri caratteri
+    - Rivedere esempio in Python
+    - Usare `tolower`, `isdigit`
+- Togliere il `'\n'` finale prima dei conteggi
+
+---
+
+# Palindromi
+
+- Leggere una riga di testo
+- Verificare se è una frase *palindroma*
+    - Ignorando maiuscole/minuscole e spazi
+    - Es. "Anna", "I topi non avevano nipoti"
+- Usare due indici, dall'inizio e dalla fine
+
+---
+
+![](http://fondinfo.github.io/images/hist/caesar-cipher.jpg)
+# Cifrario di Cesare
+
+- Leggere una frase e un intero $k$
+- Cifrare ogni lettera, spostandola di $k$ posizioni
+    - Es. $k = 3$: `A` → `D`, `Z` → `C`
+    - Maiuscole e minuscole separate
+    - Altri caratteri invariati
+- Decifrare, usando $-k$

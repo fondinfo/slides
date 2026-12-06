@@ -137,6 +137,17 @@
 
 ---
 
+# Percorsi nel file system
+
+- **Percorso assoluto**: parte dalla radice `/` (es. `/home/ana/data/prod.csv`)
+- **Percorso relativo**: parte dalla *cartella di lavoro attuale* (es. `data/prod.csv`)
+- Cartelle speciali
+    - `.` — cartella corrente
+    - `..` — cartella superiore (genitore)
+    - `~` — cartella *home* dell'utente
+
+---
+
 # Comandi per cartelle
 
 - `pwd` — Mostrare il percorso della cartella di lavoro attuale

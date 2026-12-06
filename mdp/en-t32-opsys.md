@@ -137,6 +137,17 @@
 
 ---
 
+# File System Paths
+
+- **Absolute path**: starts from the root `/` (e.g., `/home/ana/data/prod.csv`)
+- **Relative path**: starts from the *current working directory* (e.g., `data/prod.csv`)
+- Special folders
+    - `.` — current directory
+    - `..` — parent directory
+    - `~` — user's *home* directory
+
+---
+
 # Folder Commands
 
 - `pwd` — Show the path of the current working directory
