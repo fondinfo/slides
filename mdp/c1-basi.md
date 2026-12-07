@@ -23,10 +23,6 @@
 
 ---
 
-# Dal sorgente all'eseguibile
-
----
-
 ![](http://fondinfo.github.io/images/algo/helloworld.png)
 # 🧪 Il primo programma
 
@@ -53,11 +49,9 @@ gcc hello.c -o hello
 
 - Il **compilatore** traduce *tutto* il sorgente in codice macchina
 - Poi si esegue il file prodotto
-- Windows: `hello.exe`
-
-> Python: `python hello.py` compila in *bytecode* (`.pyc`), poi lo esegue su una *macchina virtuale*
-<br>
-C: il risultato è codice macchina, eseguito direttamente dalla CPU
+- Windows: `hello.exe` <br> <br>
+- *Python*: `python hello.py` compila in *bytecode* (`.pyc`), <br> poi lo esegue su una *macchina virtuale*
+- *C*: il risultato è codice macchina, eseguito direttamente dalla CPU
 
 ---
 
@@ -163,7 +157,15 @@ x = x + 1;        // ???
 
 ---
 
-# ⚠️ Divisione intera e resto
+| Python | C |
+|---|---|
+| `a // b` | `a / b` (tra interi) |
+| `a ** b` | `pow(a, b)` (`<math.h>`) |
+| `and`, `or`, `not` | `&&`, `\|\|`, `!` |
+| `i += 1` | `i++`, `i += 1` |
+| `x = y = 0` | idem |
+
+# 💡 Operatori: da Python a C
 
 ``` c
 printf("%d\n", 7 / 2);     // 3
@@ -175,18 +177,6 @@ printf("%d\n", -7 % 3);    // -1
 - Per avere un reale: almeno un operando `float`
 - Cast: `(float) a / b`
 - `%` con negativi: *diverso da Python*
-
----
-
-# 💡 Operatori: da Python a C
-
-| Python | C |
-|---|---|
-| `a // b` | `a / b` (tra interi) |
-| `a ** b` | `pow(a, b)` (`<math.h>`) |
-| `and`, `or`, `not` | `&&`, `\|\|`, `!` |
-| `i += 1` | `i++`, `i += 1` |
-| `x = y = 0` | idem |
 
 ---
 
@@ -394,7 +384,7 @@ while (count <= n) {
 
 ---
 
-![](http://fondinfo.github.io/images/fun/function.png)
+![](http://fondinfo.github.io/images/fun/juicer.svg)
 # ⭐ Definire una funzione
 
 ``` c
