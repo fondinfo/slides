@@ -12,7 +12,7 @@
 
 - [Logica](/slides/t11-logica.html)
 - [Codifica](/slides/t21-codifica.html) - [Multimedia](/slides/t22-multimedia.html)
-- [Calcolatori](/slides/t31-calcolatori.html) - [Sistemi operativi](/slides/t32-sisop.html)
+- [Calcolatori](/slides/t31-calcolatori.html) ([Pulce-16](/pulce)) - [Sistemi operativi](/slides/t32-sisop.html)
 - [Regex](/slides/t41-regex.html) - [Grammatiche](/slides/t42-grammatiche.html) - [Automi](/slides/t43-automi.html)
 - [Complessità](/slides/t51-complessita.html)
 
@@ -21,6 +21,7 @@
 - [Sviluppo](/slides/p33-sviluppo.html) - [Collaudo](p34-collaudo.html)
 - [Analisi dei dati in Python](/slides/scipy.html)
 - [Backtracking](/slides/p52-backtrack.html) - [Minimax](/slides/p53-minimax.html)
+- Linguaggio C: [Basi](/slides/c1-basi.html) - [Sequenze](/slides/c2-sequenze.html) - [Extra](/slides/c3-extra.html)
 
 ## [🇬🇧 Slides in English](english.md)
 

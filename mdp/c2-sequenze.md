@@ -1,5 +1,243 @@
 # Linguaggio C
-## Stream, moduli e progetti
+## Array, stringhe, stream e moduli
+
+---
+
+# Array e stringhe
+
+---
+
+![](http://fondinfo.github.io/images/misc/number-train.png)
+# 💡 Array: dimensione fissa
+
+- Python `list`: dinamica, elementi di tipi diversi
+- C **array**: dimensione *fissa*, elementi dello *stesso tipo*
+    - Tutti *contigui* in memoria
+- Variabile C = scatola; array = fila di scatole 📦📦📦
+
+``` c
+int v[5] = {3, 7, 5, 6, 2};
+```
+
+---
+
+# ⭐ Dichiarare un array
+
+``` c
+int v[5];                  // 5 ints, garbage values!
+int w[5] = {3, 7, 5, 6, 2};
+int z[5] = {0};            // all zeros
+int u[] = {1, 2, 3};       // inferred size: 3
+```
+
+- Python: `w = [3, 7, 5, 6, 2]`
+- Dimensione: *costante* nota alla compilazione
+- ⚠️ Senza inizializzatore, contenuto *indefinito*
+
+---
+
+# ⭐ Indici e cicli
+
+``` c
+int v[5] = {3, 7, 5, 6, 2};
+int n = 5;   // array does not know its length!
+
+for (int i = 0; i < n; i++) {
+    printf("%d\n", v[i]);
+}
+```
+
+- Indici da `0` a `n-1`, niente indici negativi
+- Niente `len(v)`: la dimensione `n` va tenuta in una variabile a parte
+- Python: `for x in v`
+
+---
+
+# ⚠️ Nessun controllo dei limiti
+
+``` c
+int v[5] = {3, 7, 5, 6, 2};
+v[5] = 99;                // ???
+printf("%d\n", v[-1]);    // ???
+```
+
+- Python: `IndexError` su `v[5]`
+- C: legge e scrive *memoria altrui*, senza avvisi
+    - Crash, o peggio: dati *corrotti*
+- Gli indici li controlla il programmatore
+
+---
+
+# ⭐ Array riempito in parte
+
+``` c
+#define MAX 100
+
+int v[MAX];
+int n = 0;
+while (n < MAX && scanf("%d", &v[n]) == 1) {
+    n++;
+}
+```
+
+- **Capacità**: `MAX`, spazio allocato (fisso)
+- **Lunghezza** (effettiva): `n`, elementi presenti
+- Python gestisce entrambe di nascosto (`v.append(x)`)
+
+---
+
+# ⭐ Array e funzioni
+
+``` c
+int largest(const int v[], int n) {
+    int best = v[0];
+    for (int i = 1; i < n; i++) {
+        if (v[i] > best) {
+            best = v[i];
+        }
+    }
+    return best;
+}
+
+printf("%d\n", largest(w, 5));
+```
+
+- La lunghezza **va passata** come parametro
+- `const int v[]`: la funzione *non modifica* l'array
+
+---
+
+![](http://fondinfo.github.io/images/misc/letters.png)
+# 💡 Stringhe in C
+
+- Nessun tipo `str`
+- Stringa = *array di `char`*, terminato da **`'\0'`**
+    - Il carattere di codice `0`
+
+``` c
+char s[] = "Hi";   // 'H', 'i', '\0'
+```
+
+- ❓ Quanti byte occupa `"Hello"`?
+
+---
+
+# 🧪 Lunghezza e terminatore
+
+``` c
+#include <string.h>
+
+char s[] = "Hello";  // s has size 6: ['H', 'e', 'l', 'l', 'o', '\0']
+printf("%s %zu\n", s, strlen(s));   // Hello 5
+
+s[2] = '\0';  // ['H', 'e', '\0', 'l', 'o', '\0']
+printf("%s %zu\n", s, strlen(s));   // He 2
+```
+
+- `strlen(s)`: lunghezza effettiva, *fino al primo* `'\0'`
+    - Restituisce tipo `size_t`, si stampa con `%zu`
+- `printf("%s")` si ferma allo stesso modo
+- Le stringhe C sono *modificabili*
+
+---
+
+# ⭐ Cicli su stringhe
+
+``` c
+char s[] = "Python";
+for (int i = 0; s[i] != '\0'; i++) {
+    printf("%d\n", s[i]);
+}
+```
+
+- Python: `for c in s: print(ord(c))`
+- Si prosegue fino al terminatore
+- ❓ E con `i < strlen(s)`? Funziona... ma a che costo?
+
+---
+
+# 🧪 Contare vocali e cifre
+
+``` c
+int digits = 0, vowels = 0;
+for (int i = 0; s[i] != '\0'; i++) {
+    char c = s[i];
+    if ('A' <= c && c <= 'Z') {
+        c += 'a' - 'A';   // +32 in ASCII
+    }
+    if ('0' <= c && c <= '9') {
+        digits++;
+    } else if (c == 'a' || c == 'e' || c == 'i' ||
+               c == 'o' || c == 'u') {
+        vowels++;
+    }
+}
+```
+
+- In alternativa, `<ctype.h>`: `isdigit`, `isalpha`, `isupper`, `tolower`, `toupper`
+- Python: `c in "aeiou"`
+
+---
+
+# ⚠️ Confronto tra stringhe
+
+``` c
+char a[] = "abc";
+char b[] = "abc";
+
+if (a == b) {                // ⚠️ compares addresses!
+    printf("equal\n");
+}
+if (strcmp(a, b) == 0) {     // ✅
+    printf("equal\n");
+}
+```
+
+- `strcmp`: confronto, *fino al primo* `'\0'`
+    - `0` se uguali, `< 0` se `a` precede `b`, `> 0` altrimenti
+- Ordine *lessicografico*, come in Python
+
+---
+
+# ⭐ Leggere una riga
+
+``` c
+#define MAX 100
+
+char line[MAX];
+if (fgets(line, MAX, stdin) != NULL) {
+    printf("%s", line);
+}
+```
+
+- `fgets` e `stdin` sono in `<stdio.h>`
+- In questo caso, legge *al massimo* 99 caratteri, più `'\0'`
+- Restituisce `line`, oppure `NULL` a fine stream di input
+- Simile a `line = input()` di Python
+- ⚠️ Conserva il `'\n'` finale
+
+>
+
+`stdin`: stream standard di input, nella prossima sezione
+
+---
+
+# ⭐ Funzione read_line
+
+``` c
+int read_line(char s[], int cap) {
+    if (fgets(s, cap, stdin) == NULL) {
+        return -1;
+    }
+    int len = strcspn(s, "\r\n");  // find first '\r' or '\n'
+    s[len] = '\0';
+    return len;
+}
+```
+
+- Toglie `'\n'` e restituisce la **lunghezza** (`-1` a fine input)
+- `while (read_line(line, MAX) >= 0)` → fino a `EOF`
+- `while (read_line(line, MAX) > 0)` → fino a riga vuota
 
 ---
 
@@ -501,6 +739,8 @@ with subprocess.Popen(
 
 # 💡 Riepilogo
 
+- **Array**: dimensione fissa, capacità vs lunghezza, *nessun controllo* dei limiti
+- **Stringhe**: `char[]` + `'\0'`, `fgets`, `<ctype.h>`, `strlen` / `strcmp`
 - **Stream**: `stdin`, `stdout`, `stderr`; redirezione, pipe e filtri (`EOF`)
 - **`argc` / `argv`**: argomenti da riga di comando e codici di uscita
 - **Moduli e `struct`**: `.h`/`.c`, `#ifndef`, `typedef struct` (`Point`, `Color`), `g2d_svg`
@@ -510,6 +750,47 @@ with subprocess.Popen(
 ---
 
 # 🏊 Esercizi
+
+---
+
+# Statistiche di un array
+
+- Leggere da input fino a 100 interi, in un array
+    - Fino a fine input, o input non valido
+- Calcolare minimo, massimo e media con funzioni dedicate
+- Stampare lo scarto di ogni valore dalla media
+
+---
+
+# Vocali e cifre in una riga
+
+- Leggere una riga con `fgets`
+- Contare vocali, cifre e altri caratteri
+    - Rivedere esempio in Python
+    - Usare `tolower`, `isdigit`
+- Togliere il `'\n'` finale prima dei conteggi
+
+---
+
+# Palindromi
+
+- Leggere una riga di testo
+- Verificare se è una frase *palindroma*
+    - Ignorando maiuscole/minuscole e spazi
+    - Es. "Anna", "I topi non avevano nipoti"
+- Usare due indici, dall'inizio e dalla fine
+
+---
+
+![](http://fondinfo.github.io/images/hist/caesar-cipher.jpg)
+# Cifrario di Cesare
+
+- Leggere una frase e un intero $k$
+- Cifrare ogni lettera, spostandola di $k$ posizioni
+    - Es. $k = 3$: `A` → `D`, `Z` → `C`
+    - Maiuscole e minuscole separate
+    - Altri caratteri invariati
+- Decifrare, usando $-k$
 
 ---
 
@@ -550,7 +831,7 @@ with subprocess.Popen(
 
 - Creare una piccola libreria di funzioni per stringhe
 - File `strutil.h`, `strutil.c`, `main.c`
-- Riutilizzare esercizi del capitolo precedente
+- Riutilizzare gli esercizi precedenti
     - `is_palindrome`, `count_vowels`
 - Mettere *include guard* nell'header
 - Compilare e verificare su diverse frasi da `stdin`
