@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/repr/binary-hacker.jpg)
+![](/images/repr/binary-hacker.jpg)
 # Information Encoding
 ## Introduction to Computer Science <br> Michele Tomaiuolo @ Ingegneria UniPR
 
 ---
 
-![](http://fondinfo.github.io/images/repr/analog-clock.png) ![](http://fondinfo.github.io/images/repr/digital-clock.png)
+![](/images/repr/analog-clock.png) ![](/images/repr/digital-clock.png)
 # 💡️ Analog and Digital
 
 - A quantity (physical or abstract) can be represented in two forms
@@ -36,7 +36,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/repr/child-fingers.png)
+![](/images/repr/child-fingers.png)
 # 💡️ Positional Code
 
 - A natural number can be represented with a positional notation
@@ -65,12 +65,12 @@ $$`
 ---
 
 
-![](http://fondinfo.github.io/images/repr/binary-tunnel.jpg)
+![](/images/repr/binary-tunnel.jpg)
 # Binary Numbers
 
 ---
 
-![](http://fondinfo.github.io/images/repr/sum-binary.jpg)
+![](/images/repr/sum-binary.jpg)
 # 💡️ Binary Code
 
 - Base 2; c: $0-1$
@@ -110,7 +110,7 @@ $17$ |        $8$ |         $1$ | $2 = 2^1$
 
 ---
 
-![](http://fondinfo.github.io/images/repr/binary-fingers.svg) … 819
+![](/images/repr/binary-fingers.svg) … 819
 # 🧪 Natural Numbers
 
 - Represent a natural number $N$ in binary form
@@ -143,14 +143,14 @@ $1K = 2^{10} ≃ 10^3$, $1M = 2^{20} ≃ 10^6$, $1G = 2^{30} ≃ 10^9$
 
 # 🧪 Hexadecimal (Hex)
 
-![large](http://fondinfo.github.io/images/repr/hex-numbers.svg)
+![large](/images/repr/hex-numbers.svg)
 
 ---
 
-![](http://fondinfo.github.io/images/repr/hex-table.svg)
+![](/images/repr/hex-table.svg)
 # 🧪 Bin ↔ Hex
 
-![small](http://fondinfo.github.io/images/repr/bin-hex.png)
+![small](/images/repr/bin-hex.png)
 
 - Group of 4 bits: 16 different configurations
     - *Arrangements with repetition*: $2^4 = 16$
@@ -247,7 +247,7 @@ txt = hex(32)  # "0x20"
 
 ---
 
-![](http://fondinfo.github.io/images/repr/sign-magn.svg)
+![](/images/repr/sign-magn.svg)
 # 💡️ Integers
 
 - Negative numbers also need to be represented
@@ -260,7 +260,7 @@ txt = hex(32)  # "0x20"
 
 ---
 
-![](http://fondinfo.github.io/images/repr/twos-compl.svg)
+![](/images/repr/twos-compl.svg)
 # ⭐ Two's Complement
 
 - Alternative, *different from magnitude and sign representation!*
@@ -360,7 +360,7 @@ $0.500$ |       $1.000$   | $1$ | $2^{-3} = \frac{1}{8} = 0.125$
     - E.g. $f$ of 3 bits, consecutive values always spaced by 1/8
     - Between each integer and the next, we can represent 8 values
 
-![](http://fondinfo.github.io/images/repr/fixed-point.png)
+![](/images/repr/fixed-point.png)
 
 ---
 
@@ -373,7 +373,7 @@ $0.500$ |       $1.000$   | $1$ | $2^{-3} = \frac{1}{8} = 0.125$
 - Variable precision along the real axis; e.g.:
     - `$f \in \{0, \frac{1}{4}, \frac{2}{4}, \frac{3}{4}\}$`, 2 bits <br> `$n \in \{-2, -1, 0, 1\}$`, 2 bits
 
-![large](http://fondinfo.github.io/images/repr/float4.svg)
+![large](/images/repr/float4.svg)
 
 >
 
@@ -389,7 +389,7 @@ $0.500$ |       $1.000$   | $1$ | $2^{-3} = \frac{1}{8} = 0.125$
 - **Single precision**: *32 bits* (~ $10^{±38}$, with 7 decimal digits)
     - $127$ ($=2^{8-1} - 1$) is added to the exponent
 
-![large](http://fondinfo.github.io/images/repr/ieee754-32-ex.svg)
+![large](/images/repr/ieee754-32-ex.svg)
 
 >
 
@@ -404,7 +404,7 @@ $0.500$ |       $1.000$   | $1$ | $2^{-3} = \frac{1}{8} = 0.125$
 - $15$ ($=2^{5 − 1} − 1$) is added to the exponent
 - $-118.625 = -1110110.101_{bin} = -1.110110101_{bin} × 2^6$
 
-![small](http://fondinfo.github.io/images/repr/ieee754-16-ex.svg)
+![small](/images/repr/ieee754-16-ex.svg)
 
 >
 
@@ -462,7 +462,7 @@ math.isclose(x, y) → True
 
 ---
 
-![](http://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # Characters and Text
 
 ---
@@ -479,7 +479,7 @@ math.isclose(x, y) → True
 
 # ⭐ Base ASCII Table
 
-![large](http://fondinfo.github.io/images/repr/ascii.svg)
+![large](/images/repr/ascii.svg)
 
 - Each row has 16 characters with consecutive codes
 - Character code: count all characters preceding it
@@ -498,7 +498,7 @@ math.isclose(x, y) → True
 
 ---
 
-![large](http://fondinfo.github.io/images/repr/codepage-437.png)
+![large](/images/repr/codepage-437.png)
 # 💡️ Extended ASCII Table
 
 - Accented characters + graphic characters
@@ -513,7 +513,7 @@ math.isclose(x, y) → True
 
 ---
 
-![](http://fondinfo.github.io/images/repr/hieroglyphics.jpg) ![](http://fondinfo.github.io/images/repr/no-klingon.png)
+![](/images/repr/hieroglyphics.jpg) ![](/images/repr/no-klingon.png)
 # 💡️ Unicode
 
 - Unicode associates a precise **code-point** (32 bits) with each symbol
@@ -532,8 +532,8 @@ math.isclose(x, y) → True
 
 ---
 
-![small](http://fondinfo.github.io/images/repr/unicode.svg)
-![](http://fondinfo.github.io/images/repr/text-len.png)
+![small](/images/repr/unicode.svg)
+![](/images/repr/text-len.png)
 # ⭐ Unicode Transformation Format
 
 - Encoding of a *code-point* into a bit sequence
@@ -543,11 +543,11 @@ math.isclose(x, y) → True
 - *UTF-8* – 8-bit code-unit, length 1-4 c.u.
     - Max compatibility with ASCII
 
-![](http://fondinfo.github.io/images/repr/utf8.jpg)
+![](/images/repr/utf8.jpg)
 
 ---
 
-![](http://fondinfo.github.io/images/repr/utf8-web-growth.svg)
+![](/images/repr/utf8-web-growth.svg)
 # ⭐ UTF-8
 
 - If highest bit is `0` in the *code-point*
@@ -557,7 +557,7 @@ math.isclose(x, y) → True
     - Subsequent bytes all start with `10`
 - Payload bits / encoding length: `7/8`, `11/16`, `16/24`, `21/32`
 
-![large](http://fondinfo.github.io/images/repr/utf8-examples.png)
+![large](/images/repr/utf8-examples.png)
 
 >
 

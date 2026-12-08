@@ -1,4 +1,4 @@
-![](http://fondinfo.github.io/images/algo/bulb.svg)
+![](/images/algo/bulb.svg)
 # Problem solving
 ## Introduzione alla programmazione
 
@@ -8,7 +8,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/hist/polya.jpg)
+![](/images/hist/polya.jpg)
 # 💡️ Problem solving
 
 - George Polya, [“How to solve it”](https://www.dropbox.com/s/86ua0v7mbr6tkgm/Polya_How-to-solve-it.pdf?dl=1), 1945
@@ -18,7 +18,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/dev/problem-solving.svg) ![](http://fondinfo.github.io/images/algo/space-diagonal.svg)
+![](/images/dev/problem-solving.svg) ![](/images/algo/space-diagonal.svg)
 # 💡 Analisi del problema
 
 - **➊ See.** Capire il problema
@@ -33,7 +33,7 @@ Ad esempio, per il calcolo della diagonale di un parallelepipedo, <br> una buona
 
 ---
 
-![](http://fondinfo.github.io/images/dev/problem-solving.svg)
+![](/images/dev/problem-solving.svg)
 # 💡 Dal problema alla soluzione
 
 - **➋ Plan.** Elaborare un progetto
@@ -49,7 +49,7 @@ Ad esempio, per il calcolo della diagonale di un parallelepipedo, <br> una buona
 
 ---
 
-![](http://fondinfo.github.io/images/dev/problem-solving.svg) ![](http://fondinfo.github.io/images/hist/david-michelangelo.jpg) David di Michelangelo
+![](/images/dev/problem-solving.svg) ![](/images/hist/david-michelangelo.jpg) David di Michelangelo
 # 💡 … E ritorno
 
 - **➍ Check.** Controllare la soluzione
@@ -86,7 +86,7 @@ Una soluzione più breve e chiara si ottiene dopo più iterazioni
 
 ---
 
-![large](http://fondinfo.github.io/images/algo/origami.svg) Gli origami sono algoritmi
+![large](/images/algo/origami.svg) Gli origami sono algoritmi
 # 💡️ Elementi di un algoritmo
 
 - 🤖️ *Algoritmo*: procedimento che risolve un determinato problema attraverso un numero finito di passi elementari (al-Khwarizmi, ~800)
@@ -101,7 +101,7 @@ Una soluzione più breve e chiara si ottiene dopo più iterazioni
 
 ---
 
-![](http://fondinfo.github.io/images/algo/spaghetti-flowchart.svg)
+![](/images/algo/spaghetti-flowchart.svg)
 # 💡️ Diagramma di flusso
 
 - **Flow-chart**: *grafo orientato*, nodi + archi
@@ -113,14 +113,14 @@ Una soluzione più breve e chiara si ottiene dopo più iterazioni
     - Operazioni aritmetico-logiche
     - Controllo del flusso di esecuzione
 
-![small](http://fondinfo.github.io/images/algo/nodes.svg)
+![small](/images/algo/nodes.svg)
 
 ---
 
-![](http://fondinfo.github.io/images/algo/recipe.png)
+![](/images/algo/recipe.png)
 # ⭐️ Programmazione strutturata
 
-![](http://fondinfo.github.io/images/algo/structures.svg)
+![](/images/algo/structures.svg)
 
 > Si può implementare qualunque algoritmo con queste sole strutture *(Böhm-Jacopini, 1966)*
 
@@ -136,7 +136,7 @@ Una soluzione più breve e chiara si ottiene dopo più iterazioni
 
 # 🧪 Programmazione a blocchi
 
-![](http://fondinfo.github.io/images/algo/blockly.png)
+![](/images/algo/blockly.png)
 
 >
 

@@ -1,10 +1,10 @@
-![](https://fondinfo.github.io/images/games/waving-hand.svg)
+![](/images/games/waving-hand.svg)
 # Presentazione del corso
 ## Informatica e lab di programmazione<br> Michele Tomaiuolo @ Ingegneria UniPR
 
 ---
 
-![large](https://fondinfo.github.io/images/sys/globe.jpg)
+![large](/images/sys/globe.jpg)
 # ➊ Teoria
 
 - *Logica*
@@ -16,7 +16,7 @@
 
 ---
 
-![large](https://fondinfo.github.io/images/misc/space-invaders-school.png)
+![large](/images/misc/space-invaders-school.png)
 # ➋ Programmazione
 
 - Problem solving, linguaggio Python
@@ -34,7 +34,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/dev/geek-girl.svg)
+![](/images/dev/geek-girl.svg)
 # ➌ Esercitazioni in laboratorio
 
 - Brevi *esercizi*, in Python
@@ -50,7 +50,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/dev/lab.jpg)
+![](/images/dev/lab.jpg)
 # ℹ️ Istruzioni per i laboratori
 
 - Esercitazioni in lab ogni lunedì
@@ -74,7 +74,7 @@
 
 ---
 
-![large](https://fondinfo.github.io/images/misc/videogames.png)
+![large](/images/misc/videogames.png)
 # 👾 Istruzioni per i progetti
 
 - Per i *frequentanti*, un paio di progetti (*P₁*, *P₂*)
@@ -92,7 +92,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/quiz.png)
+![](/images/misc/quiz.png)
 # 🎓 Modalità d'esame
 
 - Voto finale composto da 3 parti principali
@@ -108,7 +108,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/quiz.png)
+![](/images/misc/quiz.png)
 # ✅ Svolgimento delle prove
 
 - Ciascuna prova si può svolgere in qualsiasi data prevista, in qualsiasi ordine
@@ -126,7 +126,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/quiz.png)
+![](/images/misc/quiz.png)
 # 📅 Calendario indicativo
 
 - Fine ottobre
@@ -144,7 +144,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/algo/fondinfo-book.jpg)
+![](/images/algo/fondinfo-book.jpg)
 # 📚 Testo di riferimento
 
 - M. Tomaiuolo, A. Ferrari: <br> [Introduzione all'informatica con Python](https://www.mheducation.it/9788838613586) <br> McGraw-Hill 2024 (~44€, ~370pp.) <br> ISBN 978-8838613586
@@ -155,7 +155,7 @@
 
 ---
 
-![small](https://fondinfo.github.io/images/dev/python-logo.svg)
+![small](/images/dev/python-logo.svg)
 # 💾 Strumenti software
 
 - **[▶️ Playground nel browser](https://fondinfo.github.io/play)**, con esempi

@@ -1,11 +1,11 @@
 
-![](http://fondinfo.github.io/images/repr/binary-hacker.jpg)
+![](/images/repr/binary-hacker.jpg)
 # Codifica dell'informazione
 ## Introduzione all'informatica <br> Michele Tomaiuolo @ Ingegneria UniPR
 
 ---
 
-![](http://fondinfo.github.io/images/repr/analog-clock.png) ![](http://fondinfo.github.io/images/repr/digital-clock.png)
+![](/images/repr/analog-clock.png) ![](/images/repr/digital-clock.png)
 # 💡️ Analogico e digitale
 
 - Una grandezza (fisica o astratta) può essere rappresentata in due forme
@@ -44,7 +44,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/repr/child-fingers.png)
+![](/images/repr/child-fingers.png)
 # 💡️ Numerazione posizionale
 
 - Un numero naturale è rappresentabile come somma di potenze positive della *base* di numerazione
@@ -53,7 +53,7 @@
 N = c_0 \cdot base^0 + c_1 \cdot base^1 + \cdots + c_n \cdot base^n
 $$`
 
-![](http://fondinfo.github.io/images/repr/positional-notation.svg)
+![](/images/repr/positional-notation.svg)
 
 - Sistemi di numerazione posizionali di uso comune
     - Decimale: $base=10$; $A=\\{0,1,…,9\\}$
@@ -63,12 +63,12 @@ $$`
 ---
 
 
-![](http://fondinfo.github.io/images/repr/binary-tunnel.jpg)
+![](/images/repr/binary-tunnel.jpg)
 # Numeri binari
 
 ---
 
-![](http://fondinfo.github.io/images/repr/sum-binary.jpg)
+![](/images/repr/sum-binary.jpg)
 # 💡️ Codice binario
 
 - Base 2; cifre $0-1$
@@ -108,7 +108,7 @@ $17$ |        $8$ |         $1$ | $2 = 2^1$
 
 ---
 
-![](http://fondinfo.github.io/images/repr/binary-fingers.svg) … 819
+![](/images/repr/binary-fingers.svg) … 819
 # 🧪 Numeri naturali
 
 - Rappresentazione binaria di numero naturale $N$
@@ -152,14 +152,14 @@ $\boxed{\mathstrut a^x·a^y = a^{x+y}},
 
 # 🧪 Esadecimale (Hex)
 
-![large](http://fondinfo.github.io/images/repr/hex-numbers.svg)
+![large](/images/repr/hex-numbers.svg)
 
 ---
 
-![](http://fondinfo.github.io/images/repr/hex-table.svg)
+![](/images/repr/hex-table.svg)
 # 🧪 Bin ↔ Hex
 
-![small](http://fondinfo.github.io/images/repr/bin-hex.png)
+![small](/images/repr/bin-hex.png)
 
 - Gruppo di 4 bit: 16 configurazioni diverse
     - *Disposizioni con ripetizione*: $2^4 = 16$
@@ -256,7 +256,7 @@ txt = hex(32)  # "0x20"
 
 ---
 
-![](http://fondinfo.github.io/images/repr/sign-magn.svg)
+![](/images/repr/sign-magn.svg)
 # 💡️ Numeri interi
 
 - Occorre rappresentare anche i numeri negativi
@@ -269,7 +269,7 @@ txt = hex(32)  # "0x20"
 
 ---
 
-![](http://fondinfo.github.io/images/repr/twos-compl.svg)
+![](/images/repr/twos-compl.svg)
 # ⭐ Complemento a due
 
 - Alternativa, rappr. *diversa da modulo e segno!*
@@ -369,7 +369,7 @@ $0.500$ |       $1.000$   | $1$ | $2^{-3} = \frac{1}{8} = 0.125$
     - P.es. $f$ di 3 bit, valori consecutivi sempre distanziati di 1/8
     - Tra ciascun intero e il successivo, possiamo rappresentare 8 valori
 
-![](http://fondinfo.github.io/images/repr/fixed-point.png)
+![](/images/repr/fixed-point.png)
 
 ---
 
@@ -382,7 +382,7 @@ $0.500$ |       $1.000$   | $1$ | $2^{-3} = \frac{1}{8} = 0.125$
 - Precisione variabile lungo l’asse reale; p.es.:
     - `$f \in \{0, \frac{1}{4}, \frac{2}{4}, \frac{3}{4}\}$`, 2 bit <br> `$n \in \{-2, -1, 0, 1\}$`, 2 bit
 
-![large](http://fondinfo.github.io/images/repr/float4.svg)
+![large](/images/repr/float4.svg)
 
 >
 
@@ -398,7 +398,7 @@ $0.500$ |       $1.000$   | $1$ | $2^{-3} = \frac{1}{8} = 0.125$
 - **Precisione singola**: *32 bit* (~ $10^{±38}$, con 7 cifre decimali)
     - All'esponente si somma $127$ ($=2^{8-1} - 1$)
 
-![large](http://fondinfo.github.io/images/repr/ieee754-32-ex.svg)
+![large](/images/repr/ieee754-32-ex.svg)
 
 >
 
@@ -413,7 +413,7 @@ $0.500$ |       $1.000$   | $1$ | $2^{-3} = \frac{1}{8} = 0.125$
 - All’esponente si somma $15$ ($=2^{5 − 1} − 1$)
 - $-118.625 = -1110110.101_{bin} = -1.110110101_{bin} × 2^6$
 
-![small](http://fondinfo.github.io/images/repr/ieee754-16-ex.svg)
+![small](/images/repr/ieee754-16-ex.svg)
 
 >
 
@@ -471,7 +471,7 @@ math.isclose(x, y) → True
 
 ---
 
-![](http://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # Caratteri e testo
 
 ---
@@ -488,7 +488,7 @@ math.isclose(x, y) → True
 
 # ⭐ Tabella ASCII di base
 
-![large](http://fondinfo.github.io/images/repr/ascii.svg)
+![large](/images/repr/ascii.svg)
 
 - In ogni riga 16 caratteri con codici consecutivi
 - Codice di un carattere: si contano tutti quelli che lo precedono
@@ -507,7 +507,7 @@ math.isclose(x, y) → True
 
 ---
 
-![large](http://fondinfo.github.io/images/repr/codepage-437.png)
+![large](/images/repr/codepage-437.png)
 # 💡️ Tabella ASCII estesa
 
 - Caratteri accentati + caratteri per grafici
@@ -522,7 +522,7 @@ math.isclose(x, y) → True
 
 ---
 
-![](http://fondinfo.github.io/images/repr/hieroglyphics.jpg) ![](http://fondinfo.github.io/images/repr/no-klingon.png)
+![](/images/repr/hieroglyphics.jpg) ![](/images/repr/no-klingon.png)
 # 💡️ Unicode
 
 - Unicode associa un preciso **code-point** (32 bit) a ciascun simbolo
@@ -541,8 +541,8 @@ math.isclose(x, y) → True
 
 ---
 
-![small](http://fondinfo.github.io/images/repr/unicode.svg)
-![](http://fondinfo.github.io/images/repr/text-len.png)
+![small](/images/repr/unicode.svg)
+![](/images/repr/text-len.png)
 # ⭐ Unicode Transformation Format
 
 - Codifica di un *code-point* in una sequenza di bit
@@ -552,11 +552,11 @@ math.isclose(x, y) → True
 - *UTF-8* – code-unit di 8-bit, lunghezza 1-4 c.u.
     - Max compatibilità con ASCII
 
-![](http://fondinfo.github.io/images/repr/utf8.jpg)
+![](/images/repr/utf8.jpg)
 
 ---
 
-![](http://fondinfo.github.io/images/repr/utf8-web-growth.svg)
+![](/images/repr/utf8-web-growth.svg)
 # ⭐ UTF-8
 
 - Se bit più alto a `0`, nel *code-point*
@@ -566,7 +566,7 @@ math.isclose(x, y) → True
     - Byte seguenti cominciano tutti con `10`
 - Bit di payload / lunghezza codifica: `7/8`, `11/16`, `16/24`, `21/32`
 
-![large](http://fondinfo.github.io/images/repr/utf8-examples.png)
+![large](/images/repr/utf8-examples.png)
 
 >
 

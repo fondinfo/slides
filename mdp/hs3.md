@@ -1,4 +1,4 @@
-![](https://fondinfo.github.io/images/fun/haskell-logo.svg)
+![](/images/fun/haskell-logo.svg)
 # Haskell
 ## Functional programming
 
@@ -585,7 +585,7 @@ False
 
 ---
 
-![](http://fondinfo.github.io/images/repr/file-system.svg)
+![](/images/repr/file-system.svg)
 # Folders
 
 ``` hs
@@ -609,7 +609,7 @@ main = print $ elemSize desktopF  -- i/o action…
 
 ---
 
-![](http://fondinfo.github.io/images/comp/expression.svg)
+![](/images/comp/expression.svg)
 # Expressions
 
 ``` hs
@@ -633,7 +633,7 @@ main = print $ exprEval prod2  -- i/o action…
 
 ---
 
-![](http://fondinfo.github.io/images/comp/list-tree.svg)
+![](/images/comp/list-tree.svg)
 # Nested lists
 
 
@@ -672,7 +672,7 @@ main = print $ sumNested vals  -- i/o action…
 
 ---
 
-![](https://fondinfo.github.io/images/algo/helloworld.png)
+![](/images/algo/helloworld.png)
 # Hello, world!
 
 - Load functions into GHCI to test them
@@ -739,7 +739,7 @@ main = do
 
 ---
 
-![](https://fondinfo.github.io/images/algo/luggage.png)
+![](/images/algo/luggage.png)
 # Getting data
 
 ``` hs
@@ -1428,7 +1428,7 @@ instance Functor (Either a) where
 
 ---
 
-![](https://fondinfo.github.io/images/oop/actors.svg)
+![](/images/oop/actors.svg)
 # Ex.: Actor typeclass
 
 - Define a `Actor` typeclass, for things that can be moved
@@ -1536,7 +1536,7 @@ ghci> take 5 $ randoms (mkStdGen 11) :: [Bool]
 
 ---
 
-![](https://fondinfo.github.io/images/misc/dice.png)
+![](/images/misc/dice.png)
 # Random in a range
 
 - `randomR`: single random value within a defined range

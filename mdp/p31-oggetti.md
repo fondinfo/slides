@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/oop/basic-object.svg)
+![](/images/oop/basic-object.svg)
 # Oggetti
 ## Introduzione alla programmazione
 
 ---
 
-![](http://fondinfo.github.io/images/dev/abstraction.png)
+![](/images/dev/abstraction.png)
 # 💡️ Pensiero astratto
 
 - **Astrazione**, da “*ab trahere*” = togliere via ✂️
@@ -27,11 +27,11 @@ https://thevaluable.dev/abstraction-type-software-example/
 
 # 💡️ The map is not the territory
 
-![large](http://fondinfo.github.io/images/dev/map-levels.png)
+![large](/images/dev/map-levels.png)
 
 ---
 
-![](http://fondinfo.github.io/images/oop/basic-object.svg)
+![](/images/oop/basic-object.svg)
 # 💡️ Oggetto
 
 - Rappresenta un *oggetto fisico* o un *concetto* del dominio
@@ -42,7 +42,7 @@ https://thevaluable.dev/abstraction-type-software-example/
 
 ---
 
-![](http://fondinfo.github.io/images/oop/cookie-cutter.png)
+![](/images/oop/cookie-cutter.png)
 # 💡️ Classi e oggetti
 
 - Ogni *oggetto* ha una **classe** di origine
@@ -53,7 +53,7 @@ https://thevaluable.dev/abstraction-type-software-example/
 
 ---
 
-![](http://fondinfo.github.io/images/oop/ball-object.svg) ![](http://fondinfo.github.io/images/oop/ball-uml.svg) Class diagram UML
+![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
 # ⭐ Definizione della classe
 
 - **Incapsulamento** dei dati: *convenzione* sui nomi
@@ -75,7 +75,7 @@ class Ball:  # …
 
 ---
 
-![](http://fondinfo.github.io/images/oop/bob-builder.jpg)
+![](/images/oop/bob-builder.jpg)
 # ⭐ Costruzione oggetti
 
 - **`__init__`** : metodo *costruttore*
@@ -95,7 +95,7 @@ ball = Ball(40, 80)  # Allocation and initialization
 
 ---
 
-![](http://fondinfo.github.io/images/oop/anim-bounce.png)
+![](/images/oop/anim-bounce.png)
 # ⭐ Metodi
 
 - Espongono *servizi* ad altri oggetti
@@ -119,7 +119,7 @@ class Ball:  # …
 
 ---
 
-![](http://fondinfo.github.io/images/oop/balls.png)
+![](/images/oop/balls.png)
 # ⭐ Uso degli oggetti
 
 ``` py
@@ -226,7 +226,7 @@ b1.multiple_move(2)
 
 ---
 
-![large](http://fondinfo.github.io/images/misc/slope.svg)
+![large](/images/misc/slope.svg)
 # 🧪 Modello lineare
 
 ``` py
@@ -262,7 +262,7 @@ def main():
 
 ---
 
-![](http://fondinfo.github.io/images/misc/hiccup.png)
+![](/images/misc/hiccup.png)
 # 🧪 Personaggio D&D
 
 - Consideriamo un personaggio fantasy
@@ -326,7 +326,7 @@ print(c.alive())
 
 ---
 
-![](http://fondinfo.github.io/images/fun/shopping-list.png)
+![](/images/fun/shopping-list.png)
 # ⭐ Lista
 
 - Sequenza *mutabile* di valori *omogenei*
@@ -468,7 +468,7 @@ def tick():
 ---
 
 
-![](http://fondinfo.github.io/images/misc/ellipse.svg)
+![](/images/misc/ellipse.svg)
 # Classe per ellisse
 
 - Classe che modella un'ellisse
@@ -513,7 +513,7 @@ Partire dall'esempio di modello lineare
 
 ---
 
-![](http://fondinfo.github.io/images/misc/frogger.png)
+![](/images/misc/frogger.png)
 # Animazione di un veicolo
 
 - Creare una classe `Vehicle`
@@ -530,7 +530,7 @@ Partire dall'esempio di modello lineare
 
 ---
 
-![](http://fondinfo.github.io/images/misc/space-invaders-school.png)
+![](/images/misc/space-invaders-school.png)
 # Animazione di un alieno
 
 - Creare una classe `Alien`
@@ -558,7 +558,7 @@ Partire dall'esempio di modello lineare
 
 ---
 
-![](http://fondinfo.github.io/images/draw/spiral-circles.svg)
+![](/images/draw/spiral-circles.svg)
 # Spirale a oggetti
 
 - Mostrare un cerchio in movimento
@@ -574,7 +574,7 @@ Partire dall'esempio di modello lineare
 
 ---
 
-![](http://fondinfo.github.io/images/games/climbing.svg)
+![](/images/games/climbing.svg)
 # Free climbing
 
 - Continuare esercizi su free climbing da capitoli precedenti

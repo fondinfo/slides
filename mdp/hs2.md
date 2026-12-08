@@ -1,10 +1,10 @@
-![](https://fondinfo.github.io/images/fun/haskell-logo.svg)
+![](/images/fun/haskell-logo.svg)
 # Haskell
 ## Functional programming
 
 ---
 
-![](https://fondinfo.github.io/images/fun/matryoshka.png)
+![](/images/fun/matryoshka.png)
 # Recursion
 
 > If you still don't know what recursion is, read this sentence
@@ -68,7 +68,7 @@ maximum' [x] = x
 maximum' (x:xs) = max x (maximum' xs)
 ```
 
-![](https://fondinfo.github.io/images/fun/maxs.png)
+![](/images/fun/maxs.png)
 
 ---
 
@@ -189,7 +189,7 @@ repeat' x = x:repeat' x
 
 ---
 
-![large](https://fondinfo.github.io/images/fun/quicksort.png)
+![large](/images/fun/quicksort.png)
 # Quicksort
 
 - List of comparable things (`Ord`)
@@ -243,7 +243,7 @@ ghci> quicksort "the quick brown fox jumps over the lazy dog"
 
 ---
 
-![large](https://fondinfo.github.io/images/comp/merge.svg)
+![large](/images/comp/merge.svg)
 # Merging in Python
 
 - Take two *sorted* lists
@@ -264,7 +264,7 @@ def merge(v1: list, b1, e1,  # beg, end
 
 ---
 
-![large](https://fondinfo.github.io/images/comp/merge-sort.svg) Split is red; merge is green
+![large](/images/comp/merge-sort.svg) Split is red; merge is green
 # Merge Sort in Python
 
 - Take a list, split it at half
@@ -282,7 +282,7 @@ def merge_sort(v: list, beg, end: int):
 
 ---
 
-![large](https://fondinfo.github.io/images/comp/divide-et-impera.svg)
+![large](/images/comp/divide-et-impera.svg)
 # Divide et impera
 
 - At each step, the problem space is halved
@@ -295,7 +295,7 @@ def merge_sort(v: list, beg, end: int):
 
 ---
 
-![](https://fondinfo.github.io/images/fun/stack.svg)
+![](/images/fun/stack.svg)
 # Traditional recursion example
 
 ``` hs
@@ -313,7 +313,7 @@ ghci> factorial 3
 
 ---
 
-![](https://fondinfo.github.io/images/fun/stack-tr.svg)
+![](/images/fun/stack-tr.svg)
 # Tail recursion example
 
 ``` hs
@@ -336,7 +336,7 @@ ghci> fact_tr 3 1
 
 ---
 
-![](https://fondinfo.github.io/images/fun/stack-tr.svg)
+![](/images/fun/stack-tr.svg)
 # Tail recursion optimization
 
 ``` c
@@ -749,7 +749,7 @@ collatz n
 
 ---
 
-![large](https://fondinfo.github.io/images/fun/collatz-xkcd.png)
+![large](/images/fun/collatz-xkcd.png)
 # Collatz conjecture
 
 - For all starting numbers
@@ -952,7 +952,7 @@ Used on multiple lists, `map` works ~ like `zipWith`
 
 ---
 
-![](https://fondinfo.github.io/images/fun/legomap.png)
+![](/images/fun/legomap.png)
 # Mapping on processes
 
 - Vectorize a task over a *pool* of processes
@@ -1105,7 +1105,7 @@ required argument
 
 ---
 
-![](https://fondinfo.github.io/images/fun/foldl.png)
+![](/images/fun/foldl.png)
 # Alternative sum function
 
 ``` hs
@@ -1133,7 +1133,7 @@ ghci> sum [3, 5, 2, 1]
 
 ---
 
-![](https://fondinfo.github.io/images/fun/foldl.png)
+![](/images/fun/foldl.png)
 # Left fold
 
 - The `foldl` f. folds the list up from the left side
@@ -1300,7 +1300,7 @@ ghci> sum (map sqrt [1..131])  -- try also 130
 
 ---
 
-![small](https://fondinfo.github.io/images/fun/foldl.png)
+![small](/images/fun/foldl.png)
 # Python reduce
 
 - `reduce` f. in `functools` module
@@ -1319,7 +1319,7 @@ ghci> sum (map sqrt [1..131])  -- try also 130
 
 ---
 
-![small](https://fondinfo.github.io/images/fun/foldl.png)
+![small](/images/fun/foldl.png)
 # Python reduce with operators
 
 ``` py

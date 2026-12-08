@@ -1,4 +1,4 @@
-![](https://fondinfo.github.io/images/fun/shopping-list.png)
+![](/images/fun/shopping-list.png)
 # Sequenze
 ## Introduzione alla programmazione
 
@@ -8,7 +8,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/fun/shopping-list.png)
+![](/images/fun/shopping-list.png)
 # ⭐ Lista
 
 - Sequenza mutabile di elementi omogenei
@@ -27,7 +27,7 @@ results_by_month = [0] * 12  # 12 times 0 (list repetition)
 
 ---
 
-![](http://fondinfo.github.io/images/misc/rock-cubes.png)
+![](/images/misc/rock-cubes.png)
 # ⭐ Cicli su liste: for
 
 ``` py
@@ -50,7 +50,7 @@ for val in values:
 
 ---
 
-![](http://fondinfo.github.io/images/fun/wile-coyote.png)
+![](/images/fun/wile-coyote.png)
 # ⭐ Accesso agli elementi
 
 - **Attenzione a usare indici validi!**
@@ -70,7 +70,7 @@ groceries                    # guess!
 
 ---
 
-![](http://fondinfo.github.io/images/fun/month-list.svg)
+![](/images/fun/month-list.svg)
 # 🧪 Elementi e slice
 
 - Indici *negativi* contano dalla fine
@@ -162,7 +162,7 @@ def main():
 
 ---
 
-![](http://fondinfo.github.io/images/fun/fun-reset.svg)
+![](/images/fun/fun-reset.svg)
 # 🧪 Variabili e valori
 
 - ❓ Qual è l'output del seguente programma?
@@ -212,7 +212,7 @@ days = "mon|wed|fri".split("|")  # ["mon", "wed", "fri"]
 
 ---
 
-![large](http://fondinfo.github.io/images/fun/list-monster.svg)
+![large](/images/fun/list-monster.svg)
 # 🧪 Spacchettamento
 
 - Spacchettamento per qualsiasi sequenza
@@ -237,7 +237,7 @@ fst, snd, *middle, lst = [1, 2, 3, 4, 5]  # guess…
 
 ---
 
-![](http://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # 🧪 Cicli su stringhe
 
 - Il ciclo `for` scorre i valori di qualsiasi sequenza
@@ -260,7 +260,7 @@ for c in line:
 
 ---
 
-![](http://fondinfo.github.io/images/fun/brackets.svg)
+![](/images/fun/brackets.svg)
 # 🧪 Testo tra marcatori
 
 - Di un testo, trascrivere solo parti comprese tra `<` e `>`
@@ -286,7 +286,7 @@ for c in text:
 
 ---
 
-![](http://fondinfo.github.io/images/misc/numbers.png)
+![](/images/misc/numbers.png)
 # 🧪 Lista di contatori
 
 - Contare separatamente le cifre in un testo
@@ -330,7 +330,7 @@ a, b = b, a
 
 ---
 
-![](http://fondinfo.github.io/images/fun/rollinz.jpg)
+![](/images/fun/rollinz.jpg)
 # ⭐ Insieme
 
 - Collezione non ordinata e *senza ripetizioni*
@@ -355,7 +355,7 @@ empty_set = set()  # ⚠️ {} is an empty dict
 
 ---
 
-![](http://fondinfo.github.io/images/fun/dictionary.png)
+![](/images/fun/dictionary.png)
 # ⭐ Dizionario
 
 - Chiamato anche *mappa* o *array associativo*
@@ -411,7 +411,7 @@ print(val)
 
 ---
 
-![](http://fondinfo.github.io/images/misc/thanos-glove.png)
+![](/images/misc/thanos-glove.png)
 # 💡 List comprehension
 
 - Modo conciso per creare una lista, rielaborando una data sequenza
@@ -434,7 +434,7 @@ nums = [int(c) for c in "h3ll0 w0rld" if "0" <= c <= "9"]
 
 ---
 
-![](http://fondinfo.github.io/images/fun/zip.png)
+![](/images/fun/zip.png)
 # 💡 Zip
 
 - Accoppia elementi di due (o +) sequenze
@@ -457,7 +457,7 @@ z = list(zip(groceries, quantities))  # if you *really* need a list
 
 ---
 
-![](http://fondinfo.github.io/images/repr/child-fingers.png)
+![](/images/repr/child-fingers.png)
 # 💡 Enumerate
 
 - Accoppia un indice crescente con i valori di una sequenza
@@ -524,7 +524,7 @@ r2 = sorted(records, key=itemgetter(1), reverse=True)
 
 ---
 
-![](http://fondinfo.github.io/images/fun/legomap.png)
+![](/images/fun/legomap.png)
 # 🥷 Map
 
 - Parametri: funzione `f`, sequenza `l`
@@ -667,7 +667,7 @@ True
 
 ---
 
-![](http://fondinfo.github.io/images/misc/histogram-rot.svg)
+![](/images/misc/histogram-rot.svg)
 # Istogramma con barre orizzontali
 
 - Chiedere all'utente una lista di valori positivi
@@ -678,7 +678,7 @@ True
 
 ---
 
-![](http://fondinfo.github.io/images/misc/dice.png)
+![](/images/misc/dice.png)
 # Risultati casuali
 
 - Simulare `n` lanci di una coppia di dadi
@@ -712,7 +712,7 @@ Per conteggiare i vari risultati, usare una lista di (almeno) 11 valori
 
 ---
 
-![](http://fondinfo.github.io/images/misc/merge-sign.png) ![](http://fondinfo.github.io/images/comp/merge.svg)
+![](/images/misc/merge-sign.png) ![](/images/comp/merge.svg)
 # Merge
 
 - Definire una funzione `merge`
@@ -729,7 +729,7 @@ Per conteggiare i vari risultati, usare una lista di (almeno) 11 valori
 
 ---
 
-![](https://fondinfo.github.io/images/misc/clamp.svg)
+![](/images/misc/clamp.svg)
 # Clamp di lista
 
 - Definire la funzione `clamp` con tre parametri
@@ -748,7 +748,7 @@ clamp(data, 5, 10)
 
 ---
 
-![](https://fondinfo.github.io/images/misc/shuffle.svg)
+![](/images/misc/shuffle.svg)
 # Shuffle
 
 - Definire una funzione `shuffle`

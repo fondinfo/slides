@@ -1,4 +1,4 @@
-![](https://fondinfo.github.io/images/dev/geek-girl.svg)
+![](/images/dev/geek-girl.svg)
 # Esercizi 2025
 ## Introduzione alla programmazione
 
@@ -8,7 +8,7 @@
 
 ---
 
-![large](https://fondinfo.github.io/images/algo/holy-grail.jpg)
+![large](/images/algo/holy-grail.jpg)
 # 1.1 Lancelot
 
 - Porre una domanda all'utente:
@@ -20,7 +20,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/slope.svg) y = m·x + b
+![](/images/misc/slope.svg) y = m·x + b
 # 1.2 Pendenza tra due punti
 
 - Chiedere all'utente le coordinate di due punti sul piano cartesiano
@@ -31,7 +31,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/draw/random-circles.svg)
+![](/images/draw/random-circles.svg)
 # 1.3 Cerchi casuali
 
 - Chiedere all'utente un numero `n`
@@ -46,7 +46,7 @@ Cominciare a disegnare un solo cerchio, in posizione casuale
 
 ---
 
-![](https://fondinfo.github.io/images/draw/shadowed-squares.svg)
+![](/images/draw/shadowed-squares.svg)
 # 1.4 Quadrati con ombra
 
 - Chiedere all'utente un numero `n`
@@ -61,7 +61,7 @@ Fare in modo che i quadrati e le ombre siano completamente all'interno nel canva
 
 ---
 
-![](https://fondinfo.github.io/images/draw/shadowed-rects.svg)
+![](/images/draw/shadowed-rects.svg)
 # 1.5 Rettangoli con ombra
 
 - Chiedere all'utente un numero `n`
@@ -77,7 +77,7 @@ Fare in modo che i rettangoli e le ombre siano tutti all'interno nel canvas
 
 ---
 
-![](https://fondinfo.github.io/images/misc/quadratic-eq.svg) ![](https://fondinfo.github.io/images/misc/quadratic-formula.svg)
+![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
 # 1.6 Equazione di secondo grado
 
 - Chiedere all'utente i tre coefficienti `a, b, c` di una equazione di secondo grado
@@ -93,7 +93,7 @@ Valutare `Δ = b² - 4·a·c`. Non è richiesto il valore delle soluzioni.
 
 ---
 
-![](https://fondinfo.github.io/images/misc/quadratic-eq.svg) ![](https://fondinfo.github.io/images/misc/quadratic-formula.svg)
+![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
 # 1.7 Equazione di 2° grado, con ciclo
 
 - Riprendere l'esercizio precedente
@@ -114,7 +114,7 @@ Valutare `Δ = b² - 4·a·c`. Non è richiesto il valore delle soluzioni.
 
 ---
 
-![large](https://fondinfo.github.io/images/draw/center-target.svg)
+![large](/images/draw/center-target.svg)
 # 1.9 Bersaglio al centro
 
 - Su un canvas 500×500, disegnare vari cerchi casuali
@@ -129,7 +129,7 @@ Valutare `Δ = b² - 4·a·c`. Non è richiesto il valore delle soluzioni.
 
 Usare il teorema di Pitagora per calcolare la distanza tra due punti
 <br>
-<https://fondinfo.github.io/images/misc/slope.svg>
+</images/misc/slope.svg>
 
 ---
 
@@ -137,7 +137,7 @@ Usare il teorema di Pitagora per calcolare la distanza tra due punti
 
 ---
 
-![](https://fondinfo.github.io/images/misc/greek-pi.png)
+![](/images/misc/greek-pi.png)
 # 2.1 Funzione, circonferenza
 
 - Definire una funzione `circumference`
@@ -157,7 +157,7 @@ Tenere le operazioni di I/O fuori dalla funzione `circumference`
 
 ---
 
-![](https://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # 2.2 Caratteri alfabetici
 
 - Definire una funzione `all_alpha` (*predicato*)
@@ -171,7 +171,7 @@ Tenere le operazioni di I/O fuori dalla funzione `circumference`
 
 ---
 
-![](https://fondinfo.github.io/images/draw/n-points.svg)
+![](/images/draw/n-points.svg)
 # 2.3 Punti allineati
 
 - Chiedere all'utente il numero *n* di punti da visualizzare
@@ -182,7 +182,7 @@ Tenere le operazioni di I/O fuori dalla funzione `circumference`
 
 ---
 
-![](https://fondinfo.github.io/images/draw/n-points.svg)
+![](/images/draw/n-points.svg)
 # 2.4 Punti colorati
 
 - Riprendere l'esercizio precedente
@@ -194,7 +194,7 @@ Tenere le operazioni di I/O fuori dalla funzione `circumference`
 
 ---
 
-![](https://fondinfo.github.io/images/games/play-pause.svg)
+![](/images/games/play-pause.svg)
 # 2.5 Pallina in pausa
 
 - Partire dall'animazione della pallina vista a lezione
@@ -214,7 +214,7 @@ Conteggio alla rovescia, da 30 a 0
 
 ---
 
-![](https://fondinfo.github.io/images/games/anim-right.svg)
+![](/images/games/anim-right.svg)
 # 2.6 Svolta casuale
 
 - Partire dall'animazione della pallina vista a lezione
@@ -228,7 +228,7 @@ Conteggio alla rovescia, da 30 a 0
 
 ---
 
-![](https://fondinfo.github.io/images/fun/sin-cos.png)
+![](/images/fun/sin-cos.png)
 # 2.7 Oscillazione
 
 - Partire dall'animazione della pallina vista a lezione
@@ -262,7 +262,7 @@ Usare una variabile globale booleana, `visible`
 
 ---
 
-![](https://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # 2.9 Gruppi di lettere
 
 - Definire una funzione `count_groups`
@@ -282,7 +282,7 @@ Usare una variabile globale booleana, `visible`
 
 ---
 
-![](https://fondinfo.github.io/images/algo/space-diagonal.svg)
+![](/images/algo/space-diagonal.svg)
 # 3.1 Parallelepipedo
 
 - Classe che modella un parallelepipedo
@@ -302,7 +302,7 @@ $z^2 = l^2 + w^2; d^2 = z^2 + h^2 = l^2 + w^2 + h^2$
 
 ---
 
-![](https://fondinfo.github.io/images/comp/orders.svg)
+![](/images/comp/orders.svg)
 # 3.2 Modello esponenziale
 
 - Creare una classe delle curve esponenziali
@@ -321,7 +321,7 @@ from math import e, exp
 
 ---
 
-![](https://fondinfo.github.io/images/games/anim-bounce.svg)
+![](/images/games/anim-bounce.svg)
 # 3.3 Pallina colorata
 
 - Partire dalla classe `Ball` vista a lezione
@@ -335,7 +335,7 @@ from math import e, exp
 
 ---
 
-![](https://fondinfo.github.io/images/games/anim-right.svg)
+![](/images/games/anim-right.svg)
 # 3.4 Mai indietro
 
 - Riprendere l'esercizio 2.6
@@ -353,7 +353,7 @@ Consiglio: usare come bozza iniziale la classe `Ball`
 
 ---
 
-![](https://fondinfo.github.io/images/draw/green-squares.svg)
+![](/images/draw/green-squares.svg)
 # 3.5 Sequenza di quadrati
 
 - Chiedere all'utente un numero `n`
@@ -371,7 +371,7 @@ Determinare automaticamente le variazioni migliori per lato e colore, prima di i
 
 ---
 
-![](https://fondinfo.github.io/images/draw/hflip-squares.svg)
+![](/images/draw/hflip-squares.svg)
 # 3.6 Quadrati allineati a destra
 
 - Ripetere l'esercizio 3.5, però…
@@ -381,7 +381,7 @@ Determinare automaticamente le variazioni migliori per lato e colore, prima di i
 
 ---
 
-![](https://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # 3.7 Codici pari e dispari
 
 - Data una stringa inserita dall'utente
@@ -393,7 +393,7 @@ Determinare automaticamente le variazioni migliori per lato e colore, prima di i
 
 ---
 
-![](https://fondinfo.github.io/images/algo/guard.png)
+![](/images/algo/guard.png)
 # 3.8 Sentinella
 
 - Riprendere l'esercizio precedente
@@ -424,7 +424,7 @@ Determinare automaticamente le variazioni migliori per lato e colore, prima di i
 
 ---
 
-![](https://fondinfo.github.io/images/misc/gold-price.svg)
+![](/images/misc/gold-price.svg)
 # 4.1 Sopra e sotto la media
 
 - Chiedere all'utente una sequenza di interi
@@ -439,7 +439,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/draw/n2-circles.svg)
+![](/images/draw/n2-circles.svg)
 # 4.2 Figure affiancate
 
 - Definire una funzione `draw_figure`
@@ -453,7 +453,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/oop/personal-data.png)
+![](/images/oop/personal-data.png)
 # 4.3 Dati anagrafici
 
 - Creare classe `Person`: dati anagrafici di una persona
@@ -472,7 +472,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/draw/segments-4.svg)
+![](/images/draw/segments-4.svg)
 # 4.4 Linea spezzata
 
 - Funzione `randline`
@@ -489,7 +489,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/misc/letters.png)
+![](/images/misc/letters.png)
 # 4.5 Stringa casuale
 
 - Definire una funzione `add_letter`
@@ -507,7 +507,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/games/ghost.svg)
+![](/images/games/ghost.svg)
 # 4.6 Fantasma a casa
 
 - Modificare la classe `Ghost` dell'esempio “*bounce*”
@@ -523,7 +523,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](http://fondinfo.github.io/images/games/viewport.svg)
+![](/images/games/viewport.svg)
 # 4.7 Focus su un personaggio
 
 - Risolvere l'esercizio “*Scroll della vista*” *(✶)*
@@ -537,7 +537,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/games/ghosts-goblins.png)
+![](/images/games/ghosts-goblins.png)
 # 4.8 Arthur - Salti [P1]
 
 - Gioco “*Ghosts 'N Goblins*”
@@ -560,7 +560,7 @@ Gioco: <https://archive.org/details/GNG_DOS>
 
 ---
 
-![](https://fondinfo.github.io/images/games/ghosts-goblins.png)
+![](/images/games/ghosts-goblins.png)
 # 4.9 Zombie [P1]
 
 - Creare personaggio **`Zombie`**
@@ -586,7 +586,7 @@ Regolare i valori numerici a piacere
 
 ---
 
-![](https://fondinfo.github.io/images/games/ghosts-goblins.png)
+![](/images/games/ghosts-goblins.png)
 # 5.1 Piattaforme [P1]
 
 - Creare personaggio **`Platform`**
@@ -601,7 +601,7 @@ Regolare i valori numerici a piacere
 
 ---
 
-![](https://fondinfo.github.io/images/games/ghosts-goblins.png)
+![](/images/games/ghosts-goblins.png)
 # 5.2 Fiaccole [P1]
 
 - *Arthur* può lanciare delle *fiaccole*
@@ -623,7 +623,7 @@ Regolare i valori numerici a piacere
 
 ---
 
-![](https://fondinfo.github.io/images/misc/troll-key.png)
+![](/images/misc/troll-key.png)
 # 6.1 Maiuscole tra asterischi
 
 - Scrivere una funzione `shout` che:
@@ -653,7 +653,7 @@ Segnare in un `bool` se si è incontrato un asterisco iniziale, ma non ancora un
 
 ---
 
-![](https://fondinfo.github.io/images/algo/red-dice.svg)
+![](/images/algo/red-dice.svg)
 # 6.3 Risultati casuali
 
 - Simulare `n` lanci di una coppia di dadi
@@ -684,7 +684,7 @@ Memorizzare in una lista le posizioni dei quadrati
 
 ---
 
-![](https://fondinfo.github.io/images/misc/histogram-rot.svg)
+![](/images/misc/histogram-rot.svg)
 # 6.5 Istogramma in orizzontale
 
 - Chiedere all'utente una sequenza di valori (positivi)
@@ -700,7 +700,7 @@ Memorizzare i valori in una lista
 
 ---
 
-![](https://fondinfo.github.io/images/misc/clamp.svg)
+![](/images/misc/clamp.svg)
 # 6.6 Clamp su lista
 
 - Definire una funzione con due parametri
@@ -725,7 +725,7 @@ Memorizzare i valori in una lista
 
 ---
 
-![](https://fondinfo.github.io/images/games/ghosts-goblins.png)
+![](/images/games/ghosts-goblins.png)
 # 6.8 Scale [P1]
 
 - Creare personaggio **`Ladder`**
@@ -737,7 +737,7 @@ Memorizzare i valori in una lista
 
 ---
 
-![](https://fondinfo.github.io/images/games/ghosts-goblins.png)
+![](/images/games/ghosts-goblins.png)
 # 6.9 Piante [P1]
 
 - Creare personaggio **`Plant`**
@@ -753,7 +753,7 @@ Memorizzare i valori in una lista
 
 ---
 
-![](https://fondinfo.github.io/images/fun/matryoshka.png)
+![](/images/fun/matryoshka.png)
 # 7.1 Potenze con ricorsione
 
 - Definire una funzione ricorsiva `recursive_pow` per calcolare la potenza intera positiva di un numero
@@ -770,7 +770,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # 7.2 Carattere casuale
 
 - Definire funzione `randchar`
@@ -801,7 +801,7 @@ t,r,e,f
 
 ---
 
-![](https://fondinfo.github.io/images/draw/rec-circles.svg)
+![](/images/draw/rec-circles.svg)
 # 7.4 Cerchi ricorsivi
 
 - Definire funzione `rec_circles`
@@ -859,7 +859,7 @@ $$[3, 4, 5, 6] \to 3 \cdot 10^0 + 4 \cdot 10^1 + 5 \cdot 10^2 + 6 \cdot 10^3$$
 
 ---
 
-![](https://fondinfo.github.io/images/games/ghosts-goblins.png)
+![](/images/games/ghosts-goblins.png)
 # 7.8 GnG - Gioco e GUI [P1]
 
 - Classe `GngGame`, sottoclasse di `Arena` specializzata per *Ghosts'n Goblins*
@@ -886,7 +886,7 @@ $$[3, 4, 5, 6] \to 3 \cdot 10^0 + 4 \cdot 10^1 + 5 \cdot 10^2 + 6 \cdot 10^3$$
 
 ---
 
-![](https://fondinfo.github.io/images/misc/handwriting.jpg)
+![](/images/misc/handwriting.jpg)
 # 7.8 GnG - Bella copia [P1]
 
 - **Codice leggibile**
@@ -901,7 +901,7 @@ $$[3, 4, 5, 6] \to 3 \cdot 10^0 + 4 \cdot 10^1 + 5 \cdot 10^2 + 6 \cdot 10^3$$
 
 ---
 
-![](https://fondinfo.github.io/images/games/tents.png)
+![](/images/games/tents.png)
 # 7.9 Tents puzzle [P2]
 
 - Definire sottoclasse di `BoardGame`
@@ -926,7 +926,7 @@ $$[3, 4, 5, 6] \to 3 \cdot 10^0 + 4 \cdot 10^1 + 5 \cdot 10^2 + 6 \cdot 10^3$$
 
 ---
 
-![](https://fondinfo.github.io/images/fun/matryoshka.png)
+![](/images/fun/matryoshka.png)
 # 8.1 Somma ricorsiva di cifre
 
 - Definire una funzione ricorsiva `sum_digits`
@@ -942,7 +942,7 @@ $$[3, 4, 5, 6] \to 3 \cdot 10^0 + 4 \cdot 10^1 + 5 \cdot 10^2 + 6 \cdot 10^3$$
 
 ---
 
-![](https://fondinfo.github.io/images/draw/palette-circles.svg)
+![](/images/draw/palette-circles.svg)
 # 8.2 Tavolozza di colori
 
 - Leggere da un file una sequenza di colori
@@ -970,7 +970,7 @@ $$[3, 4, 5, 6] \to 3 \cdot 10^0 + 4 \cdot 10^1 + 5 \cdot 10^2 + 6 \cdot 10^3$$
 
 ---
 
-![](https://fondinfo.github.io/images/draw/rec-circles-2.svg)
+![](/images/draw/rec-circles-2.svg)
 # 8.4 Cerchi ricorsivi con palette
 
 - Riprendere l'esercizio 7.4
@@ -990,7 +990,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/games/minesweeper.svg)
+![](/images/games/minesweeper.svg)
 # 8.5 Mines
 
 - Chiedere all'utente numeri $w, h, n$
@@ -1007,7 +1007,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/repr/file-system.svg)
+![](/images/repr/file-system.svg)
 # 8.6 Profondità albero
 
 - Partire dall'albero di documenti e cartelle
@@ -1026,7 +1026,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/games/tents.png)
+![](/images/games/tents.png)
 # 8.7 Tents, click [P2]
 
 - Rotazione al click
@@ -1120,7 +1120,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](http://fondinfo.github.io/images/fun/polygon.svg) ![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
 # 9.5 Poligono in rotazione
 
 - Definire una funzione `regular_poly`
@@ -1134,7 +1134,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/repr/file-system.svg)
+![](/images/repr/file-system.svg)
 # 9.6 Documento più grande
 
 - Partire dall'esempio di cartelle e documenti
@@ -1171,7 +1171,7 @@ Saranno accettate solo le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/misc/dead-end.jpg)
+![](/images/misc/dead-end.jpg)
 # 9.8 Tents, vicolo cieco [P2]
 
 - Metodo booleano `wrong`, senza parametri
@@ -1202,7 +1202,7 @@ Saranno accettate solo le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/misc/artificial-intelligence.png)
+![](/images/misc/artificial-intelligence.png)
 # 10.1 Tents, suggerimenti [P2]
 
 - Cercare automaticamente la prossima mossa
@@ -1221,7 +1221,7 @@ Se invece una ipotesi non risulta `wrong`, non è detto che sia giusta; non si p
 
 ---
 
-![](https://fondinfo.github.io/images/misc/artificial-intelligence.png)
+![](/images/misc/artificial-intelligence.png)
 # 11.2 Tents, altri suggerimenti [P2]
 
 - Considerare ogni cella non annotata, singolarmente

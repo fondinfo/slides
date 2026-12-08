@@ -1,4 +1,4 @@
-![](https://fondinfo.github.io/images/dev/geek-girl.svg)
+![](/images/dev/geek-girl.svg)
 # Esercizi 2024
 ## Introduzione alla programmazione
 
@@ -8,7 +8,7 @@
 
 ---
 
-![large](https://fondinfo.github.io/images/algo/holy-grail.jpg)
+![large](/images/algo/holy-grail.jpg)
 # 1.1 The Bridge of Death
 
 - Porre tre domande all'utente:
@@ -28,7 +28,7 @@ Prima versione: chiedere e controllare solo il nome
 
 ---
 
-![large](https://fondinfo.github.io/images/draw/three-circles.svg)
+![large](/images/draw/three-circles.svg)
 # 1.2 Raggi decrescenti
 
 - Scrivere un programma Python basato su g2d
@@ -41,7 +41,7 @@ Prima versione: chiedere e controllare solo il nome
 
 ---
 
-![large](https://fondinfo.github.io/images/draw/three-circles.svg)
+![large](/images/draw/three-circles.svg)
 # 1.3 Cerchi in loop
 
 - Scrivere un programma Python basato su g2d
@@ -53,7 +53,7 @@ Prima versione: chiedere e controllare solo il nome
 
 ---
 
-![](https://fondinfo.github.io/images/misc/leap-centuries.svg)
+![](/images/misc/leap-centuries.svg)
 # 1.4 Anni bisestili
 
 - Chiedere all'utente di inserire un anno
@@ -68,7 +68,7 @@ Un anno è bisestile se il suo numero è divisibile per 4, con l'eccezione degli
 
 ---
 
-![](https://fondinfo.github.io/images/draw/shadowed-rects.svg)
+![](/images/draw/shadowed-rects.svg)
 # 1.5 Rettangoli con ombra
 
 - Chiedere all'utente un numero `n`
@@ -82,7 +82,7 @@ Fare in modo che i rettangoli e le ombre siano tutti all'interno nel canvas
 
 ---
 
-![large](https://fondinfo.github.io/images/draw/center-target.svg)
+![large](/images/draw/center-target.svg)
 # 1.6 Bersaglio al centro
 
 - Disegnare vari cerchi casuali
@@ -106,7 +106,7 @@ Fare in modo che i rettangoli e le ombre siano tutti all'interno nel canvas
 
 ---
 
-![large](https://fondinfo.github.io/images/misc/random-walk.svg)
+![large](/images/misc/random-walk.svg)
 # 1.8 Passeggiata casuale
 
 - Chiedere all'utente un numero `n` (`<50`)
@@ -127,7 +127,7 @@ Non occorre disegnare
 
 ---
 
-![large](https://fondinfo.github.io/images/misc/random-walk.png)
+![large](/images/misc/random-walk.png)
 # 1.9 Passeggiata a crocette
 
 - Riprendere l'esercizio precedente
@@ -143,7 +143,7 @@ Non occorre disegnare
 
 ---
 
-![](https://fondinfo.github.io/images/draw/green-squares.svg)
+![](/images/draw/green-squares.svg)
 # 2.1 Sequenza di quadrati
 
 - Chiedere all'utente un numero `n`
@@ -161,7 +161,7 @@ Determinare automaticamente le variazioni migliori per lato e colore, prima di i
 
 ---
 
-![](https://fondinfo.github.io/images/misc/triangle-notations.svg)
+![](/images/misc/triangle-notations.svg)
 # 2.2 Funzione, Erone
 
 - Definire una funzione `heron` per il calcolo dell'area di un triangolo
@@ -200,7 +200,7 @@ Con `s = (a + b + c)/2`, semiperimetro
 
 ---
 
-![](https://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # 2.4 Carattere Unicode
 
 - Chiedere all'utente un numero
@@ -236,7 +236,7 @@ Non c'è input dell'utente
 
 ---
 
-![](https://fondinfo.github.io/images/misc/gold-price.svg)
+![](/images/misc/gold-price.svg)
 # 2.7 Valori sopra e sotto la media
 
 - Chiedere all'utente una sequenza di interi
@@ -251,7 +251,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/repr/binary-tunnel.jpg)
+![](/images/repr/binary-tunnel.jpg)
 # 2.8 Conteggio di 0 e 1
 
 - Definire una funzione che conta separatamente il numero di cifre `0` e `1` presenti in un testo
@@ -268,7 +268,7 @@ Nella funzione, usare un ciclo `for` sulla stringa
 
 ---
 
-![](https://fondinfo.github.io/images/draw/green-squares.svg) Ribaltare in orizzontale ⇄
+![](/images/draw/green-squares.svg) Ribaltare in orizzontale ⇄
 # 2.9 Quadrati allineati a destra
 
 - Ripetere l'esercizio 2.1, però…
@@ -282,7 +282,7 @@ Nella funzione, usare un ciclo `for` sulla stringa
 
 ---
 
-![](https://fondinfo.github.io/images/games/anim-wrap.svg)
+![](/images/games/anim-wrap.svg)
 # 3.1 Pallina modificata
 
 - Partire dalla classe `Ball` vista a lezione
@@ -297,7 +297,7 @@ Nella funzione, usare un ciclo `for` sulla stringa
 
 ---
 
-![](https://fondinfo.github.io/images/misc/solids.png)
+![](/images/misc/solids.png)
 # 3.2 Parallelepipedo
 
 - Classe che modella un parallelepipedo
@@ -333,7 +333,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](https://fondinfo.github.io/images/misc/slope.svg)
+![](/images/misc/slope.svg)
 # 3.4 Pendenza di una retta
 
 - Definire una funzione `slope`
@@ -376,7 +376,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/draw/xmas-triangle.svg)
+![](/images/draw/xmas-triangle.svg)
 # 3.7 Triangolo di cerchi colorati
 
 - Chiedere all'utente un numero `n`
@@ -387,7 +387,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/draw/xmas-tree.svg)
+![](/images/draw/xmas-tree.svg)
 # 3.8 Albero di cerchi colorati
 
 - Chiedere all'utente un numero `n`
@@ -398,7 +398,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/games/bomberman.png)
+![](/images/games/bomberman.png)
 # 3.9 Bomberman: Ballom [P1]
 
 - Creare una classe `Ballom`
@@ -460,7 +460,7 @@ from math import e, exp
 
 ---
 
-![](https://fondinfo.github.io/images/draw/circle-grid.svg)
+![](/images/draw/circle-grid.svg)
 # 4.3 Griglia di cerchi
 
 - Su canvas 500×500, disegnare griglia `n×n` di cerchi
@@ -504,7 +504,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/games/anim-gravity.svg)
+![](/images/games/anim-gravity.svg)
 # 4.6 Pallina con gravità
 
 - Aggiungere l'effetto della gravità alla classe `Ball`
@@ -519,7 +519,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/games/bomberman.png)
+![](/images/games/bomberman.png)
 # 4.7 Bomberman: tastiera [P1]
 
 - Ridenominare come `Bomberman` la classe `Turtle` dell'esempio `bounce`
@@ -535,7 +535,7 @@ Il progetto si può sviluppare da soli o in coppia, ma non in gruppi più numero
 
 ---
 
-![](https://fondinfo.github.io/images/games/bomberman.png)
+![](/images/games/bomberman.png)
 # 4.8 Bomberman: sprite [P1]
 
 - Ritagliare immagini diverse per Bomberman
@@ -545,7 +545,7 @@ Il progetto si può sviluppare da soli o in coppia, ma non in gruppi più numero
 
 ---
 
-![](https://fondinfo.github.io/images/games/bomberman.png)
+![](/images/games/bomberman.png)
 # 4.9 Bomberman: Ballom [P1]
 
 - Riprendere la classe `Ballom` già realizzata
@@ -559,7 +559,7 @@ Il progetto si può sviluppare da soli o in coppia, ma non in gruppi più numero
 
 ---
 
-![](https://fondinfo.github.io/images/misc/clamp.svg)
+![](/images/misc/clamp.svg)
 # 5.1 Clamp su lista
 
 - Definire una funzione con due parametri
@@ -590,7 +590,7 @@ Il progetto si può sviluppare da soli o in coppia, ma non in gruppi più numero
 
 ---
 
-![](https://fondinfo.github.io/images/misc/solar-system.png)
+![](/images/misc/solar-system.png)
 # 5.3 Classe dei pianeti
 
 - Oggetto che ruota attorno a un centro di rotazione
@@ -633,7 +633,7 @@ Senza `Actor` e senza `Arena`
 
 ---
 
-![](https://fondinfo.github.io/images/games/bomberman.png)
+![](/images/games/bomberman.png)
 # 5.6 Bomberman: muri [P1]
 
 - Muri immobili e indistruttibili
@@ -642,7 +642,7 @@ Senza `Actor` e senza `Arena`
 
 ---
 
-![](https://fondinfo.github.io/images/games/bomberman.png)
+![](/images/games/bomberman.png)
 # 5.7 Bomberman: bomba [P1]
 
 - Bomberman può depositare una bomba
@@ -653,7 +653,7 @@ Senza `Actor` e senza `Arena`
 
 ---
 
-![](https://fondinfo.github.io/images/games/bomberman.png)
+![](/images/games/bomberman.png)
 # 5.8 Bomberman: fuoco [P1]
 
 - Fuoco dopo l'esplosione della bomba
@@ -680,7 +680,7 @@ $$[3, 4, 5, 6] \to 3 \cdot 10^0 + 4 \cdot 10^1 + 5 \cdot 10^2 + 6 \cdot 10^3$$
 
 ---
 
-![](https://fondinfo.github.io/images/misc/troll-key.png)
+![](/images/misc/troll-key.png)
 # 6.2 Maiuscole tra asterischi
 
 - Scrivere una funzione che:
@@ -698,7 +698,7 @@ Segnare in un `bool` se si è incontrato un asterisco iniziale, ma non ancora un
 
 ---
 
-![](https://fondinfo.github.io/images/misc/weather.png)
+![](/images/misc/weather.png)
 # 6.3 Dati di piovosità
 
 - Memorizzare dei dati di piovosità forniti dall'utente
@@ -758,7 +758,7 @@ Usare `insert`; evitare algoritmi per il *sort*
 
 ---
 
-![](https://fondinfo.github.io/images/games/bomberman.png)
+![](/images/games/bomberman.png)
 # 6.7 Bomberman, estensioni [P1]
 
 - Estensioni *opzionali* del gioco
@@ -770,7 +770,7 @@ Usare `insert`; evitare algoritmi per il *sort*
 
 ---
 
-![](https://fondinfo.github.io/images/games/bomberman.png)
+![](/images/games/bomberman.png)
 # 6.8 Bomberman, gioco e GUI [P1]
 
 - Classe `BombermanGame`, per gestire il gioco *Bomberman*
@@ -811,7 +811,7 @@ Sono accettabili solo soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/misc/dice.png)
+![](/images/misc/dice.png)
 # 7.2 Scrittura di risultati casuali
 
 - Simulare `n` lanci di una coppia di dadi
@@ -822,7 +822,7 @@ Sono accettabili solo soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/misc/dice.png)
+![](/images/misc/dice.png)
 # 7.3 Analisi di risultati casuali
 
 - Leggere i dati dal file generato nell'esercizio 7.2
@@ -837,7 +837,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](https://fondinfo.github.io/images/fun/htree.svg)
+![](/images/fun/htree.svg)
 # 7.4 Albero di H
 
 - Disegnare ricorsivamente un *H-Tree*
@@ -851,7 +851,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](https://fondinfo.github.io/images/oop/personal-data.png)
+![](/images/oop/personal-data.png)
 # 7.5 Classe delle persone
 
 - Definire una classe delle persone
@@ -868,7 +868,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](https://fondinfo.github.io/images/misc/hitori.svg) ![](https://fondinfo.github.io/images/misc/hitori-completed.svg)
+![](/images/misc/hitori.svg) ![](/images/misc/hitori-completed.svg)
 # 7.6 Hitori, regole [P2]
 
 - A ogni mossa, l'utente può:
@@ -887,7 +887,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](https://fondinfo.github.io/images/misc/hitori.svg)
+![](/images/misc/hitori.svg)
 # 7.7 Hitori, inizio [P2]
 
 - Classe che incapsula lo stato del gioco in due matrici
@@ -901,7 +901,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](https://fondinfo.github.io/images/misc/hitori-completed.svg)
+![](/images/misc/hitori-completed.svg)
 # 7.8 Hitori, righe e colonne
 
 - Nel metodo `finished`, controllare ogni riga e colonna
@@ -917,7 +917,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](https://fondinfo.github.io/images/fun/matryoshka.png)
+![](/images/fun/matryoshka.png)
 # 8.1 Somma ricorsiva di cifre
 
 - Definire una funzione ricorsiva `sum_digits`
@@ -971,7 +971,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](https://fondinfo.github.io/images/fun/circlex4.png) ![](https://fondinfo.github.io/images/fun/circlex4.svg)
+![](/images/fun/circlex4.png) ![](/images/fun/circlex4.svg)
 # 8.5 Cerchi speciali
 
 - Funzione che disegna un *cerchio speciale*
@@ -990,7 +990,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/fun/circlex4pal.png)
+![](/images/fun/circlex4pal.png)
 # 8.6 Livello di ricorsione
 
 - Riprendere la funzione di disegno dell'esercizio 8.5
@@ -1032,7 +1032,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/misc/handwriting.jpg)
+![](/images/misc/handwriting.jpg)
 # 8.9 Progetti in bella copia
 
 - **Codice leggibile**
@@ -1051,7 +1051,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/fun/matryoshka.png)
+![](/images/fun/matryoshka.png)
 # 9.1 Potenze con ricorsione
 
 - Calcolare la potenza intera di un numero, sfruttando la ricorsione
@@ -1066,7 +1066,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/repr/file-system.svg)
+![](/images/repr/file-system.svg)
 # 9.2 Documento più grande
 
 - Partire dall'esempio di cartelle e documenti
@@ -1085,7 +1085,7 @@ Strutture gerarchiche, ma il file system non c'entra
 
 ---
 
-![](https://fondinfo.github.io/images/misc/sierpinski-rgb.svg)
+![](/images/misc/sierpinski-rgb.svg)
 # 9.3 Quadratini in RGB
 
 - Scrivere una funzione ricorsiva di disegno
@@ -1103,7 +1103,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/comp/list-tree.svg)
+![](/images/comp/list-tree.svg)
 # 9.4 Somma in liste annidate
 
 - Definire una funzione *ricorsiva* `sum_nested`
@@ -1131,7 +1131,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/fun/sin-cos.png) ![](https://fondinfo.github.io/images/misc/interpolation.svg)
+![](/images/fun/sin-cos.png) ![](/images/misc/interpolation.svg)
 # 9.6 Classe FastSin
 
 - Definire una classe `FastSin`
@@ -1160,7 +1160,7 @@ from math import floor, ceil, round, sin, radians
 
 ---
 
-![](https://fondinfo.github.io/images/misc/dead-end.jpg)
+![](/images/misc/dead-end.jpg)
 # 9.8 Hitori, vicolo cieco [P2]
 
 - Metodo booleano `wrong`, senza parametri
@@ -1191,7 +1191,7 @@ from math import floor, ceil, round, sin, radians
 
 ---
 
-![](https://fondinfo.github.io/images/fun/matryoshka.png)
+![](/images/fun/matryoshka.png)
 # 10.1 Prodotto con ricorsione
 
 - Definire una funzione *ricorsiva* `multiply_all`
@@ -1230,7 +1230,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/fun/starstar.png)
+![](/images/fun/starstar.png)
 # 10.3 Stella di stelle
 
 - Definire una funzione di disegno ricorsiva
@@ -1251,7 +1251,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](http://fondinfo.github.io/images/repr/neighborhood4.svg)
+![](/images/repr/neighborhood4.svg)
 # 10.4 Zero in vicinato
 
 - Scrivere una classe `NeighborZero`
@@ -1270,7 +1270,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/comp/list-tree.svg)
+![](/images/comp/list-tree.svg)
 # 10.5 Liste annidate, fuori limite
 
 - Definire una funzione *ricorsiva* `out_of_range`
@@ -1325,7 +1325,7 @@ Possibilmente, usare lista di 26 contatori, anziché un dizionario
 
 ---
 
-![](https://fondinfo.github.io/images/misc/lines-around.svg)
+![](/images/misc/lines-around.svg)
 # 10.8 Linee al centro
 
 *Domanda di riserva: rispondere dopo aver completato o abbandonato le precedenti*
@@ -1344,7 +1344,7 @@ Possibilmente, usare lista di 26 contatori, anziché un dizionario
 
 ---
 
-![](https://fondinfo.github.io/images/misc/artificial-intelligence.png)
+![](/images/misc/artificial-intelligence.png)
 # 11.1 Hitori, suggerimenti [P2]
 
 - Cercare automaticamente la prossima mossa
@@ -1363,7 +1363,7 @@ Se invece una ipotesi non risulta `wrong`, non è detto che sia giusta; non si p
 
 ---
 
-![](https://fondinfo.github.io/images/misc/artificial-intelligence.png)
+![](/images/misc/artificial-intelligence.png)
 # 11.2 Hitori, altri suggerimenti [P2]
 
 - Considerare ogni cella non annotata, singolarmente

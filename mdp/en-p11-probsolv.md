@@ -1,4 +1,4 @@
-![](http://fondinfo.github.io/images/algo/bulb.svg)
+![](/images/algo/bulb.svg)
 # Problem solving
 ## Introduction to programming
 
@@ -8,7 +8,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/hist/polya.jpg)
+![](/images/hist/polya.jpg)
 # 💡️ Problem solving
 
 - George Polya, [“How to solve it”](https://www.dropbox.com/s/86ua0v7mbr6tkgm/Polya_How-to-solve-it.pdf?dl=1), 1945
@@ -18,7 +18,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/dev/problem-solving.svg) ![](http://fondinfo.github.io/images/algo/space-diagonal.svg)
+![](/images/dev/problem-solving.svg) ![](/images/algo/space-diagonal.svg)
 # 💡 Problem analysis
 
 - **➊ See.** Understand the problem
@@ -33,7 +33,7 @@ For example, when calculating the diagonal of a parallelepiped, <br> a good figu
 
 ---
 
-![](http://fondinfo.github.io/images/dev/problem-solving.svg)
+![](/images/dev/problem-solving.svg)
 # 💡 From problem to solution
 
 - **➋ Plan.** Devise a plan
@@ -49,7 +49,7 @@ For example, when calculating the diagonal of a parallelepiped, <br> a good figu
 
 ---
 
-![](http://fondinfo.github.io/images/dev/problem-solving.svg) ![](http://fondinfo.github.io/images/hist/david-michelangelo.jpg) Michelangelo's David
+![](/images/dev/problem-solving.svg) ![](/images/hist/david-michelangelo.jpg) Michelangelo's David
 # 💡 … And Looking Back
 
 - **➍ Check.** Look back at the solution
@@ -66,7 +66,7 @@ A shorter and clearer solution is obtained after several iterations
 
 ---
 
-![large](http://fondinfo.github.io/images/algo/origami.svg) Origami are algorithms
+![large](/images/algo/origami.svg) Origami are algorithms
 # 💡️ Elements of an algorithm
 
 - 🤖️ *Algorithm*: a procedure that solves a given problem through a finite number of elementary steps (al-Khwarizmi, ~800)
@@ -81,7 +81,7 @@ A shorter and clearer solution is obtained after several iterations
 
 ---
 
-![](http://fondinfo.github.io/images/algo/spaghetti-flowchart.svg)
+![](/images/algo/spaghetti-flowchart.svg)
 # 💡️ Flowchart
 
 - **Flowchart**: *directed graph*, nodes + edges
@@ -93,14 +93,14 @@ A shorter and clearer solution is obtained after several iterations
     - Arithmetic-logic operations
     - Control of the execution flow
 
-![small](http://fondinfo.github.io/images/algo/nodes.svg)
+![small](/images/algo/nodes.svg)
 
 ---
 
-![](http://fondinfo.github.io/images/algo/recipe.png)
+![](/images/algo/recipe.png)
 # ⭐️ Structured programming
 
-![](http://fondinfo.github.io/images/algo/structures.svg)
+![](/images/algo/structures.svg)
 
 > Any algorithm can be implemented using only these structures *(Böhm-Jacopini, 1966)*
 
@@ -116,7 +116,7 @@ A shorter and clearer solution is obtained after several iterations
 
 # 🧪 Block-based programming
 
-![](http://fondinfo.github.io/images/algo/blockly.png)
+![](/images/algo/blockly.png)
 
 >
 

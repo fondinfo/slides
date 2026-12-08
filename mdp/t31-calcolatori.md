@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/sys/motherboard-example.jpg)
+![](/images/sys/motherboard-example.jpg)
 # Calcolatori
 ## Introduzione all'informatica <br> Michele Tomaiuolo @ Ingegneria UniPR
 
 ---
 
-![](http://fondinfo.github.io/images/hist/1837-analytical-engine.jpg)
+![](/images/hist/1837-analytical-engine.jpg)
 # 💡️ Calcolatore
 
 - Macchina *programmabile*
@@ -21,7 +21,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/hist/zuse.jpg) ![](http://fondinfo.github.io/images/hist/eniac.jpg)
+![](/images/hist/zuse.jpg) ![](/images/hist/eniac.jpg)
 # 💡️ Primi calcolatori
 
 - 1941, *Z3* (Berlino, Konrad Zuse)
@@ -36,7 +36,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/hist/von-neumann.jpg) ![](http://fondinfo.github.io/images/sys/von-neumann-architecture.svg)
+![](/images/hist/von-neumann.jpg) ![](/images/sys/von-neumann-architecture.svg)
 # 💡️ Architettura di von Neumann
 
 - Dati e codice in *Random Access Memory*
@@ -57,7 +57,7 @@
 
 # 💡️ Computer girls
 
-![large](http://fondinfo.github.io/images/hist/women-in-cs.jpg)
+![large](/images/hist/women-in-cs.jpg)
 
 >
 
@@ -78,11 +78,11 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 # ⭐ Architettura CPU
 
-![large](http://fondinfo.github.io/images/sys/cpu-architecture.svg)
+![large](/images/sys/cpu-architecture.svg)
 
 ---
 
-![](http://fondinfo.github.io/images/sys/settling-time.svg) ![](http://fondinfo.github.io/images/sys/propagation-delay.png)
+![](/images/sys/settling-time.svg) ![](/images/sys/propagation-delay.png)
 # 🔬 Circuiti logici sincroni
 
 - Ritardo di commutazione delle porte logiche
@@ -106,37 +106,37 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 # ⭐ Lettura dalla memoria
 
-![large](http://fondinfo.github.io/images/sys/cpu-memory.svg)
+![large](/images/sys/cpu-memory.svg)
 
 ---
 
 # 🔬 Sequenza di lettura
 
-![large](http://fondinfo.github.io/images/sys/cpu-read-1.svg)
+![large](/images/sys/cpu-read-1.svg)
 
 ---
 
 # 🔬 Sequenza di lettura
 
-![large](http://fondinfo.github.io/images/sys/cpu-read-2.svg)
+![large](/images/sys/cpu-read-2.svg)
 
 ---
 
 # 🔬 Sequenza di scrittura
 
-![large](http://fondinfo.github.io/images/sys/cpu-write-1.svg)
+![large](/images/sys/cpu-write-1.svg)
 
 ---
 
 # 🔬 Sequenza di scrittura
 
-![large](http://fondinfo.github.io/images/sys/cpu-write-2.svg)
+![large](/images/sys/cpu-write-2.svg)
 
 ---
 
 # ⭐ Fetch istruzioni
 
-![large](http://fondinfo.github.io/images/sys/cpu-fetch.svg)
+![large](/images/sys/cpu-fetch.svg)
 
 - Al termine di *fetch*
     - IR contiene istruzione da eseguire
@@ -175,7 +175,7 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 # 🔬 Esecuzione istruzioni
 
-![large](http://fondinfo.github.io/images/sys/cpu-exec.svg)
+![large](/images/sys/cpu-exec.svg)
 
 - `ST 012`: `MEM[012] ← ACC`
 - Architetture con accumulatore, registro di *default*
@@ -184,7 +184,7 @@ Grace Hopper, Margaret Hamilton — Donne in corsi CS: 37%, 1983 → 18%, 2013
 
 ---
 
-![](http://fondinfo.github.io/images/sys/pulce.svg) [🌐 Web Simulator & Docs](http://fondinfo.github.io/pulce/#docs)
+![](/images/sys/pulce.svg) [🌐 Web Simulator & Docs](http://fondinfo.github.io/pulce/#docs)
 # ⭐ Pulce-16: ISA (16 bit)
 
 | Hex | Mnemonico | Operazione |
@@ -239,7 +239,7 @@ Stato finale: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R
 
 ---
 
-![small](http://fondinfo.github.io/images/comp/stack.svg)
+![small](/images/comp/stack.svg)
 
 # 🔬 Stack e chiamate a funzione
 
@@ -259,10 +259,10 @@ Stato finale: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R
 
 ---
 
-![large](http://fondinfo.github.io/images/sys/motherboard.svg)
+![large](/images/sys/motherboard.svg)
 # ⭐ Architettura PC
 
-![small](http://fondinfo.github.io/images/sys/motherboard-example.jpg)
+![small](/images/sys/motherboard-example.jpg)
 
 - *Northbridge*, ora integrato nella CPU
     - Graphics & Memory Controller Hub (GMCH) : ~ 50-100 GB/s
@@ -271,7 +271,7 @@ Stato finale: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R
 
 ---
 
-![large](http://fondinfo.github.io/images/sys/flynn.svg)
+![large](/images/sys/flynn.svg)
 # ⭐ Classificazione di Flynn
 
 - **Parallelismo**: ↑ prestazioni, a parità di velocità su singola istruzione

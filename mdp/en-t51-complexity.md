@@ -1,4 +1,4 @@
-![](http://fondinfo.github.io/images/comp/chess.jpg)
+![](/images/comp/chess.jpg)
 # Computational Complexity
 ## Introduction to Computer Science <br> Michele Tomaiuolo @ Ingegneria UniPR
 
@@ -17,7 +17,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/comp/catalogue.png)
+![](/images/comp/catalogue.png)
 # 🧪 Linear Search
 
 - Search in a not necessarily sorted list (*array*)
@@ -37,7 +37,7 @@ def linear_search(v: list, value, beg, end) -> int:
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/binary-search.svg)
+![large](/images/comp/binary-search.svg)
 # 🧪 Binary Search
 
 - Search in a sorted list
@@ -106,7 +106,7 @@ def binary_search(v: list, value, beg, end) -> int:
 
 ---
 
-![](http://fondinfo.github.io/images/comp/orders.svg)
+![](/images/comp/orders.svg)
 # 💡️ Asymptotic Analysis
 
 - For $n$ sufficiently large, up to a multiplicative constant, $f(n)$ does not exceed $g(n)$ in absolute value
@@ -160,7 +160,7 @@ def binary_search(v: list, value, beg, end) -> int:
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/bubble-sort.svg)
+![large](/images/comp/bubble-sort.svg)
 # 🧪 Bubble Sort
 
 ``` py
@@ -187,7 +187,7 @@ def bubble_sort(v: list, beg, end):
 
 ---
 
-![](http://fondinfo.github.io/images/hist/1840-gauss.png) $$\sum_{k=1}^n k = \frac{n(n+1)}{2}$$ “Gauss’ trick”
+![](/images/hist/1840-gauss.png) $$\sum_{k=1}^n k = \frac{n(n+1)}{2}$$ “Gauss’ trick”
 # ⭐ Bubble Sort Analysis
 
 ``` py
@@ -205,7 +205,7 @@ bubble_sort(vals, 0, len(vals))
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/selection-sort.svg)
+![large](/images/comp/selection-sort.svg)
 # 🧪 Selection Sort
 
 ``` py
@@ -248,7 +248,7 @@ $(n - 1) + (n - 2) + (n - 3) + ... + 0$
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/insertion-sort.svg)
+![large](/images/comp/insertion-sort.svg)
 # 🧪 Insertion Sort
 
 ``` py
@@ -287,7 +287,7 @@ def insertion_sort(v: list, beg, end, mid=1):
 
 ---
 
-![](http://fondinfo.github.io/images/comp/quick-sort.svg) ![large](http://fondinfo.github.io/images/comp/quick-sort.png)
+![](/images/comp/quick-sort.svg) ![large](/images/comp/quick-sort.png)
 # 🧪 Quick Sort
 
 ``` py
@@ -311,7 +311,7 @@ def quick_sort(v: list, beg, end):
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/quick-sort-best.svg)
+![large](/images/comp/quick-sort-best.svg)
 # ⭐ Quick Sort Best Case
 
 - ➊ Choose a `pivot` value (last?)
@@ -327,7 +327,7 @@ def quick_sort(v: list, beg, end):
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/quick-sort-worst.svg)
+![large](/images/comp/quick-sort-worst.svg)
 # ⭐ Quick Sort Worst Case
 
 - Complexity *worst case* : **$O(n^2)$**
@@ -338,7 +338,7 @@ def quick_sort(v: list, beg, end):
 
 ---
 
-![](http://fondinfo.github.io/images/comp/merge.svg)
+![](/images/comp/merge.svg)
 # 🧪 Merge, with auxiliary memory
 
 - Merge of *sorted* lists: **linear** cost
@@ -359,7 +359,7 @@ def merge(v1: list, b1, e1,  # beg, end
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/merge-sort.svg) Split in red; merge in green
+![large](/images/comp/merge-sort.svg) Split in red; merge in green
 # 🧪 Merge Sort
 
 - **Divide...** - *Split* always in half
@@ -400,7 +400,7 @@ def merge_sort(v: list, beg, end: int):
 
 ---
 
-![](http://fondinfo.github.io/images/comp/orders.svg) $n$: instance size
+![](/images/comp/orders.svg) $n$: instance size
 # 💡️ Complexity Classes
 
 - *Constant*: number of operations does not depend on $n$
@@ -413,7 +413,7 @@ def merge_sort(v: list, beg, end: int):
 
 ---
 
-![](http://fondinfo.github.io/images/comp/orders.svg)
+![](/images/comp/orders.svg)
 # 💡️ Exponential Complexity
 
 - *Exponential*: $k^n$
@@ -427,7 +427,7 @@ def merge_sort(v: list, beg, end: int):
 
 ---
 
-![](http://fondinfo.github.io/images/comp/knapsack.svg)
+![](/images/comp/knapsack.svg)
 # ⭐ P and NP Problems
 
 - **P** problems: $\exists$ *deterministic polynomial* algorithm
@@ -440,7 +440,7 @@ def merge_sort(v: list, beg, end: int):
 
 ---
 
-![](http://fondinfo.github.io/images/comp/challenges.jpg)
+![](/images/comp/challenges.jpg)
 # ⭐ Millennium Problem
 
 - We know that *$P \subseteq NP$* <br> (DTM: special case of NTM)
@@ -453,7 +453,7 @@ def merge_sort(v: list, beg, end: int):
 
 ---
 
-![](http://fondinfo.github.io/images/comp/classes.svg)
+![](/images/comp/classes.svg)
 # ⭐ NP-complete Problems
 
 - Every NP problem can be reduced to an **NP-complete** problem with a *polynomial deterministic* algorithm

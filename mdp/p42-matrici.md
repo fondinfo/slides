@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/misc/tic-tac-toe.svg)
+![](/images/misc/tic-tac-toe.svg)
 # Matrici
 ## Introduzione alla programmazione
 
 ---
 
-![large](http://fondinfo.github.io/images/repr/matrix.svg)
+![large](/images/repr/matrix.svg)
 # ⭐ Matrice in lista singola
 
 - Righe concatenate in una lista singola
@@ -207,7 +207,7 @@ def console_play(game: BoardGame):
 
 ---
 
-![](http://fondinfo.github.io/images/qt/fifteen-puzzle.jpg)
+![](/images/qt/fifteen-puzzle.jpg)
 # 🧪 Fifteen - Costruttore
 
 ``` py
@@ -282,7 +282,7 @@ class Fifteen(BoardGame):
 
 ---
 
-![](http://fondinfo.github.io/images/fun/cassette-tape.png)
+![](/images/fun/cassette-tape.png)
 # 💡️ Stream
 
 - Astrazione per flussi di informazione
@@ -300,7 +300,7 @@ class Fifteen(BoardGame):
 
 ---
 
-![](http://fondinfo.github.io/images/hist/typewriter.png)
+![](/images/hist/typewriter.png)
 # ⭐ Scrittura su file
 
 - Funzione **`open`** per accedere a un file (di testo)
@@ -318,7 +318,7 @@ with open("squares.txt", "w") as squares:
 
 ---
 
-![](http://fondinfo.github.io/images/fun/shopping-list.png)
+![](/images/fun/shopping-list.png)
 # ⭐ Ciclo di lettura da file
 
 - Apertura file in lettura con **`open`**
@@ -432,7 +432,7 @@ print("The square is", x ** 2)
 
 ---
 
-![](http://fondinfo.github.io/images/fun/tape-pencil.png)
+![](/images/fun/tape-pencil.png)
 # 🥷 Errori con i file
 
 - Per un `try`, possibili vari blocchi `except`
@@ -524,7 +524,7 @@ In ogni posizione, calcolare il carattere da visualizzare: `x * ROWS + y`...
 
 ---
 
-![](http://fondinfo.github.io/images/repr/neighborhood4.svg)
+![](/images/repr/neighborhood4.svg)
 # Funzione di smooth
 
 - Scrivere una funzione `smooth`
@@ -543,7 +543,7 @@ In ogni posizione, calcolare il carattere da visualizzare: `x * ROWS + y`...
 
 ---
 
-![](http://fondinfo.github.io/images/repr/matrix-spiral.svg)
+![](/images/repr/matrix-spiral.svg)
 # Spirale
 
 - Scrivere una funzione per riempire di numeri crescenti una matrice quadrata (o rettangolare)
@@ -564,7 +564,7 @@ In generale: `(x', y') = (x⋅cos(θ) - y⋅sin(θ), x⋅sin(θ) + y⋅cos(θ))`
 
 ---
 
-![](http://fondinfo.github.io/images/games/lightsout.svg)
+![](/images/games/lightsout.svg)
 # Lights out
 
 - Gioco basato su una griglia di luci
@@ -581,7 +581,7 @@ In generale: `(x', y') = (x⋅cos(θ) - y⋅sin(θ), x⋅sin(θ) + y⋅cos(θ))`
 
 ---
 
-![](http://fondinfo.github.io/images/games/ogre.svg)
+![](/images/games/ogre.svg)
 # La stanza del mostro
 
 - Gioco `BoardGame` su matrice $w×h$
@@ -611,7 +611,7 @@ Gli alfieri si muovono di un numero qualsiasi di passi in diagonale
 
 ---
 
-![](http://fondinfo.github.io/images/misc/resistors.png) `$$R_{ser} = \sum_i R_i$$` `$$\frac{1}{R_{par}} = \sum_i \frac{1}{R_i}$$`
+![](/images/misc/resistors.png) `$$R_{ser} = \sum_i R_i$$` `$$\frac{1}{R_{par}} = \sum_i \frac{1}{R_i}$$`
 # Resistenze da file
 
 - Leggere da un file una sequenza di valori di resistenze elettriche
@@ -620,7 +620,7 @@ Gli alfieri si muovono di un numero qualsiasi di passi in diagonale
 
 ---
 
-![](http://fondinfo.github.io/images/misc/histogram.svg)
+![](/images/misc/histogram.svg)
 # Sequenza di valori
 
 - Chiedere all'utente il nome di un file
@@ -630,7 +630,7 @@ Gli alfieri si muovono di un numero qualsiasi di passi in diagonale
 
 ---
 
-![](http://fondinfo.github.io/images/misc/merge-sign.png)
+![](/images/misc/merge-sign.png)
 # Fusione
 
 - Due file di testo contengono sequenze di numeri
@@ -668,7 +668,7 @@ Non estrarre un nuovo valore da uno stream, se quello precedente non è ancora s
 
 ---
 
-![](http://fondinfo.github.io/images/misc/pac-man.png)
+![](/images/misc/pac-man.png)
 # Mappe per Pac-Man
 
 - Classe `PacMan` da `Turtle` dell'es. `bounce`

@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/comp/walle-eve.png)
+![](/images/comp/walle-eve.png)
 # Automata
 ## Introduction to Computer Science <br> Michele Tomaiuolo @ Ingegneria UniPR
 
 ---
 
-![](http://fondinfo.github.io/images/comp/executor.svg) ![](http://fondinfo.github.io/images/comp/automata-theory.svg) ![](http://fondinfo.github.io/images/hist/1942-human-computers.jpg)
+![](/images/comp/executor.svg) ![](/images/comp/automata-theory.svg) ![](/images/hist/1942-human-computers.jpg)
 # 💡️ Automata and Computation
 
 - **Automaton**: *abstract machine*
@@ -21,7 +21,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/comp/c3po.png) ... 6M languages
+![](/images/comp/c3po.png) ... 6M languages
 # ⭐ Language Recognition
 
 - *Membership* problem
@@ -41,14 +41,14 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/pacman.svg) Pac-Man Ghost States
+![large](/images/comp/pacman.svg) Pac-Man Ghost States
 # 💡️ Games as FSM
 
 - Internal state of each character
 - Different behaviors in different states
 - Events determine transitions
 
-![small](http://fondinfo.github.io/images/comp/apple-fsm-jump.png)
+![small](/images/comp/apple-fsm-jump.png)
 
 >
 
@@ -58,7 +58,7 @@
 
 # 💡️ GUI States
 
-![large](http://fondinfo.github.io/images/comp/apple-fsm-gui.png)
+![large](/images/comp/apple-fsm-gui.png)
 
 ---
 
@@ -81,7 +81,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/comp/fsm4.svg) Strings with <br> even number of `a` and <br> even number of `b`
+![](/images/comp/fsm4.svg) Strings with <br> even number of `a` and <br> even number of `b`
 # 🧪 FSM Example
 
 - Representation of the transition function
@@ -102,7 +102,7 @@ $q_3$         | $q_2$ | $q_1$
 
 ---
 
-![](http://fondinfo.github.io/images/comp/fsm4.svg) <br> `$S \to aA | bB | \varepsilon \\ A \to aS | bC \\ B \to aC | bS \\ C \to aB | bA$`
+![](/images/comp/fsm4.svg) <br> `$S \to aA | bB | \varepsilon \\ A \to aS | bC \\ B \to aC | bS \\ C \to aB | bA$`
 # 💡️ Language Recognized by FSM
 
 - Transition function extended to strings: $\delta: Q \times \Sigma^\star \to Q$
@@ -118,7 +118,7 @@ $q_3$         | $q_2$ | $q_1$
 
 ---
 
-![](http://fondinfo.github.io/images/comp/fsm-trap.svg)
+![](/images/comp/fsm-trap.svg)
 # Trap State
 
 - If the input sequence is $x := ababa…$
@@ -131,7 +131,7 @@ $q_3$         | $q_2$ | $q_1$
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/nfa-compute.svg)
+![large](/images/comp/nfa-compute.svg)
 # 💡️ Non-deterministic FSM
 
 - `$M := <\Sigma, Q, \delta, q_0, F>$`
@@ -145,10 +145,10 @@ $q_3$         | $q_2$ | $q_1$
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/nfa-tree.svg)
+![large](/images/comp/nfa-tree.svg)
 # 💡️ Non-deterministic <br> Computation
 
-![small](http://fondinfo.github.io/images/comp/nfa.svg)
+![small](/images/comp/nfa.svg)
 
 - Sometimes a symbol can activate multiple transitions
 - In this case, the automaton develops *all* possible computation branches
@@ -156,7 +156,7 @@ $q_3$         | $q_2$ | $q_1$
 
 ---
 
-![](http://fondinfo.github.io/images/comp/nfsm.svg) ![](http://fondinfo.github.io/images/comp/nfsm-eq.svg) Accepts strings <br> ending with b
+![](/images/comp/nfsm.svg) ![](/images/comp/nfsm-eq.svg) Accepts strings <br> ending with b
 # 🧪 NFSM Example
 
 - `$M := <\{a, b\}, \{q_0, q_1\}, \delta, q_0, \{q_1\}>$`
@@ -247,7 +247,7 @@ for state in states:
 
 ---
 
-![](http://fondinfo.github.io/images/comp/pda.svg)
+![](/images/comp/pda.svg)
 # ⭐ Pushdown Automaton (PDA)
 
 - Pushdown Automaton (PDA)
@@ -276,7 +276,7 @@ for state in states:
 
 ---
 
-![](http://fondinfo.github.io/images/comp/pda3.svg)
+![](/images/comp/pda3.svg)
 # 🧪 PDA Example
 
 - PDA that recognizes `$L:=\{a^n b^n, n \geq 1\}$`
@@ -298,7 +298,7 @@ $q_2$ |         |          |          |       |                   |
 
 ---
 
-![](http://fondinfo.github.io/images/comp/nfa-compute.svg)
+![](/images/comp/nfa-compute.svg)
 # ⭐ Non-deterministic PDA (NPDA)
 
 - `$A := <\Sigma, \Gamma, z_0, Q, q_0, F, \delta_n>$`
@@ -317,7 +317,7 @@ $q_2$ |         |          |          |       |                   |
 
 ---
 
-![](http://fondinfo.github.io/images/hist/turing.jpg)
+![](/images/hist/turing.jpg)
 # 💡️ Turing Machine (TM)
 
 - Automaton with a read/write head on a "unlimited" bidirectional tape
@@ -336,7 +336,7 @@ $q_2$ |         |          |          |       |                   |
 
 ---
 
-![](http://fondinfo.github.io/images/comp/tm.png)
+![](/images/comp/tm.png)
 # 💡️ Deterministic TM
 
 - `$M := <\Sigma, Q, q_0, F, \delta>$`
@@ -350,7 +350,7 @@ $q_2$ |         |          |          |       |                   |
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/tm-aaabbbccc.svg)
+![large](/images/comp/tm-aaabbbccc.svg)
 # 🧪 TM for aⁿbⁿcⁿ
 
 - ① Mark $a$ with $X$
@@ -371,7 +371,7 @@ $q_2$ |         |          |          |       |                   |
 
 # 🧪 Diagram for aⁿbⁿcⁿ
 
-![](http://fondinfo.github.io/images/comp/tm-anbncn.png)
+![](/images/comp/tm-anbncn.png)
 
 >
 
@@ -379,7 +379,7 @@ $q_2$ |         |          |          |       |                   |
 
 ---
 
-![](http://fondinfo.github.io/images/comp/nfa-compute.svg)
+![](/images/comp/nfa-compute.svg)
 # ⭐ Non-deterministic TM (NTM)
 
 - `$M := <\Sigma, Q, q_0, F, \delta_n>$`
@@ -402,7 +402,7 @@ $q_2$ |         |          |          |       |                   |
 - The tape is limited to only the cells containing the input
 - LBAs recognize all and only *context-sensitive languages*, type 1
 
-![](http://fondinfo.github.io/images/comp/lba.svg)
+![](/images/comp/lba.svg)
 
 ---
 
@@ -429,7 +429,7 @@ $q_2$ |         |          |          |       |                   |
     - Given the same input, UTM produces the same output as $M$
     - For each symbol read in $x$ (input of $M$), it scrolls through the list of rules to choose the correct transition
 
-![](http://fondinfo.github.io/images/comp/utm.svg)
+![](/images/comp/utm.svg)
 
 ---
 
@@ -437,7 +437,7 @@ $q_2$ |         |          |          |       |                   |
 
 ---
 
-![](http://fondinfo.github.io/images/hist/church.jpg)
+![](/images/hist/church.jpg)
 # 💡️ Church-Turing Thesis
 
 - $\forall$ "effectively" computable problem, $\exists$ TM to compute it
@@ -451,7 +451,7 @@ $q_2$ |         |          |          |       |                   |
 
 ---
 
-![](http://fondinfo.github.io/images/comp/pinocchio-paradox.png)
+![](/images/comp/pinocchio-paradox.png)
 # 💡️ Classic Paradoxes
 
 - *Liar paradox*

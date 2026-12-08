@@ -1,4 +1,4 @@
-![](http://fondinfo.github.io/images/misc/videogames.png)
+![](/images/misc/videogames.png)
 # Creare un videogioco in Python
 ## Stage formativo — 08-12 giugno 2026 <br> Ingegneria dell'Informazione
 
@@ -16,7 +16,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/geek-girl.svg)
+![large](/images/dev/geek-girl.svg)
 # Come si svolgerà?
 
 - Ogni mattina, dalle 9:00 alle 13:00
@@ -59,7 +59,7 @@ Ven    | Completamento del gioco
 
 ---
 
-![](http://fondinfo.github.io/images/dev/python.svg) ![](http://fondinfo.github.io/images/dev/devices.svg) ![](http://fondinfo.github.io/images/dev/raspberry-pi.png)
+![](/images/dev/python.svg) ![](/images/dev/devices.svg) ![](/images/dev/raspberry-pi.png)
 # 💾 Strumenti software
 
 - **[▶️ Playground nel browser](https://fondinfo.github.io/play)**, con esempi
@@ -73,7 +73,7 @@ Ven    | Completamento del gioco
 
 ---
 
-![](http://fondinfo.github.io/images/fun/books-stack.png)
+![](/images/fun/books-stack.png)
 # 📚 Approfondimento
 
 - *Libro* di testo e *slide* del corso <br> <https://fondinfo.github.io/>

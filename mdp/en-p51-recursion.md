@@ -1,4 +1,4 @@
-![](http://fondinfo.github.io/images/fun/matryoshka.png)
+![](/images/fun/matryoshka.png)
 # Recursion
 ## Introduction to Programming
 
@@ -9,11 +9,11 @@
 - Many languages allow a function (or procedure) to call itself
 - Recursive call, direct or indirect
 
-![](http://fondinfo.github.io/images/fun/recursion.svg)
+![](/images/fun/recursion.svg)
 
 ---
 
-`$$\begin{cases}0! = 1 \\ n! = n · (n-1)!, n>0\end{cases}$$` ![](http://fondinfo.github.io/images/fun/stack.svg)
+`$$\begin{cases}0! = 1 \\ n! = n · (n-1)!, n>0\end{cases}$$` ![](/images/fun/stack.svg)
 # ⭐ Factorial, recursion
 
 ``` py
@@ -49,7 +49,7 @@ def factorial(n: int) -> int:
 
 ---
 
-![](http://fondinfo.github.io/images/fun/books-stack.png)
+![](/images/fun/books-stack.png)
 # 🔬 Application Stack
 
 - Stack: *LIFO (Last In First Out)* dynamic memory
@@ -67,13 +67,13 @@ In early days (Fortran 66, etc.) only static allocation <br> Fixed and unique sp
 
 # 🔬 Simplified Stack View
 
-![large](http://fondinfo.github.io/images/fun/stack-content.svg)
+![large](/images/fun/stack-content.svg)
 
 ---
 
 # 🔬 Activation Record
 
-![large](http://fondinfo.github.io/images/fun/records.svg)
+![large](/images/fun/records.svg)
 
 ---
 
@@ -94,7 +94,7 @@ In early days (Fortran 66, etc.) only static allocation <br> Fixed and unique sp
 
 # 🧪 Fibonacci's Rabbits
 
-![large](http://fondinfo.github.io/images/fun/fib-rabbits.png)
+![large](/images/fun/fib-rabbits.png)
 
 ---
 
@@ -107,7 +107,7 @@ def fibonacci(n: int) -> int:
     return fibonacci(n-1) + fibonacci(n-2)
 ```
 
-![](http://fondinfo.github.io/images/fun/fib-calls.svg)
+![](/images/fun/fib-calls.svg)
 
 >
 
@@ -202,7 +202,7 @@ def find_area(board, x, y, val, area=None):
     - Empty / `None`, or...
     - Head node, followed by a *linked list*
 
-![](http://fondinfo.github.io/images/fun/linked-list.svg)
+![](/images/fun/linked-list.svg)
 
 ``` py
 class ListNode:
@@ -216,7 +216,7 @@ class ListNode:
 
 ---
 
-![](http://fondinfo.github.io/images/comp/binary-tree.svg)
+![](/images/comp/binary-tree.svg)
 # Binary Tree
 
 - *Tree*
@@ -238,7 +238,7 @@ class TreeNode:
 
 ---
 
-![](http://fondinfo.github.io/images/comp/sorted-tree.svg)
+![](/images/comp/sorted-tree.svg)
 # Sorted Tree
 
 ``` py
@@ -261,7 +261,7 @@ def flatten(tree) -> list:
 
 ---
 
-![](http://fondinfo.github.io/images/comp/sorted-tree.svg)
+![](/images/comp/sorted-tree.svg)
 # Binary Search
 
 ``` py
@@ -286,7 +286,7 @@ print(contains(t, 5))
 
 ---
 
-![](http://fondinfo.github.io/images/repr/file-system.svg)
+![](/images/repr/file-system.svg)
 # Documents and Folders
 
 - A tree representing a hierarchy of documents
@@ -309,7 +309,7 @@ class Folder(Node):
 
 ---
 
-![](http://fondinfo.github.io/images/comp/list-tree.svg)
+![](/images/comp/list-tree.svg)
 # Nested Lists
 
 - Simple cases of trees: nested lists
@@ -353,7 +353,7 @@ Remaining string (without first and last letter) is a palindrome
 
 ---
 
-![](http://fondinfo.github.io/images/fun/sierpinski-triangle.svg)
+![](/images/fun/sierpinski-triangle.svg)
 # Sierpinski Triangle
 
 - Draw on a rectangular area (black): `x`, `y`, `w`, `h`
@@ -369,7 +369,7 @@ Remaining string (without first and last letter) is a palindrome
 
 ---
 
-![](http://fondinfo.github.io/images/fun/fractal-tree.png)
+![](/images/fun/fractal-tree.png)
 # Fractal Tree
 
 - Recursive function to draw a tree
@@ -385,7 +385,7 @@ Remaining string (without first and last letter) is a palindrome
 
 ---
 
-![](http://fondinfo.github.io/images/hist/euclid.jpg)
+![](/images/hist/euclid.jpg)
 # Greatest Common Divisor
 
 - Read two numbers
@@ -402,7 +402,7 @@ GCD(a, b) = GCD(b, a mod b), if b > 0
 
 ---
 
-![](http://fondinfo.github.io/images/misc/cubic-function.png)
+![](/images/misc/cubic-function.png)
 # Bisection, Recursion
 
 - Find the zero of the following mathematical function
@@ -419,7 +419,7 @@ GCD(a, b) = GCD(b, a mod b), if b > 0
 
 ---
 
-![](http://fondinfo.github.io/images/fun/bike-lock.png)
+![](/images/fun/bike-lock.png)
 # Password Generation
 
 - Generate all passwords of a given length (*arrangements with repetition*)
@@ -437,7 +437,7 @@ Only recursive solutions will be accepted
 
 ---
 
-![](http://fondinfo.github.io/images/fun/elvis-lives.svg)
+![](/images/fun/elvis-lives.svg)
 # Anagrams
 
 - Generate all anagrams (permutations) of a string
@@ -449,7 +449,7 @@ Only recursive solutions will be accepted
 
 ---
 
-![](http://fondinfo.github.io/images/fun/hanoi-tower.png) ![](http://fondinfo.github.io/images/fun/hanoi.svg)
+![](/images/fun/hanoi-tower.png) ![](/images/fun/hanoi.svg)
 # Tower of Hanoi
 
 - Three pegs + N disks of decreasing diameter
@@ -487,7 +487,7 @@ Assume all "tokens" are separated by spaces and that all operators have fixed ar
 
 ---
 
-![](http://fondinfo.github.io/images/repr/file-system.svg)
+![](/images/repr/file-system.svg)
 # Documents and Folders
 
 - A hierarchical document management system consists of two types of *nodes* (base class)
@@ -499,7 +499,7 @@ Assume all "tokens" are separated by spaces and that all operators have fixed ar
 
 ---
 
-![](http://fondinfo.github.io/images/repr/file-system.svg)
+![](/images/repr/file-system.svg)
 # Folder Size
 
 - `size` method for all nodes (previous exercise)
@@ -516,7 +516,7 @@ Assume all "tokens" are separated by spaces and that all operators have fixed ar
 
 ---
 
-![](http://fondinfo.github.io/images/comp/expression.svg)
+![](/images/comp/expression.svg)
 # Expressions
 
 - Define a class hierarchy to represent mathematical expressions
@@ -532,7 +532,7 @@ Assume all "tokens" are separated by spaces and that all operators have fixed ar
 
 ---
 
-![](http://fondinfo.github.io/images/comp/expression.svg)
+![](/images/comp/expression.svg)
 # Prefix Expressions
 
 - Add a `prefix` method to `Expression` (previous exercise)
@@ -554,7 +554,7 @@ print(prod2.prefix())
 
 ---
 
-![](http://fondinfo.github.io/images/comp/expression.svg)
+![](/images/comp/expression.svg)
 # Tree from String
 
 - Parse a string provided by the user

@@ -1,13 +1,13 @@
-![](http://fondinfo.github.io/images/dev/python-logo.svg)
+![](/images/dev/python-logo.svg)
 # Basics
 ## Introduction to programming
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/python-cases.png) Web, data science, machine learning, scripting, teaching, games, hardware, multiplatform…
+![large](/images/dev/python-cases.png) Web, data science, machine learning, scripting, teaching, games, hardware, multiplatform…
 # 💡️ Python is fun!
 
-![](http://fondinfo.github.io/images/algo/antigravity.png)
+![](/images/algo/antigravity.png)
 
 >
 
@@ -67,7 +67,7 @@ True
 
 ---
 
-![large](http://fondinfo.github.io/images/algo/assign.svg)
+![large](/images/algo/assign.svg)
 # ⭐ Assignment
 
 - A **variable** is used to remember a useful result
@@ -88,7 +88,7 @@ True
 
 ---
 
-![](http://fondinfo.github.io/images/algo/var-label.svg)
+![](/images/algo/var-label.svg)
 # 🔬 Variable
 
 - **Name** associated with a certain **value**
@@ -177,7 +177,7 @@ TypeError: can only concatenate str (not "int") to str
 
 ---
 
-![](http://fondinfo.github.io/images/fun/shopping-list.png) [Spam…](https://www.youtube.com/watch?v=Gxtsa-OvQLA)
+![](/images/fun/shopping-list.png) [Spam…](https://www.youtube.com/watch?v=Gxtsa-OvQLA)
 # ⭐ List
 
 - **Mutable** sequence of *homogeneous* values
@@ -201,7 +201,7 @@ True
 
 ---
 
-![large](http://fondinfo.github.io/images/algo/holy-grail.jpg) [The Bridge of Death](https://www.youtube.com/watch?v=Xel0c6mpqPA)
+![large](/images/algo/holy-grail.jpg) [The Bridge of Death](https://www.youtube.com/watch?v=Xel0c6mpqPA)
 
 # 🧪 Read and Write
 
@@ -220,7 +220,7 @@ Right. Off you go, Lancelot .
 
 ---
 
-![](http://fondinfo.github.io/images/algo/sum3.svg)
+![](/images/algo/sum3.svg)
 # 🧪 Sum of three numbers
 
 - Save the following program as “`sum3.py`”
@@ -250,7 +250,7 @@ print("The sum is", total)
 
 ---
 
-![large](http://fondinfo.github.io/images/repr/raster-coords.svg) ![large](http://fondinfo.github.io/images/repr/color-mixing.svg)
+![large](/images/repr/raster-coords.svg) ![large](/images/repr/color-mixing.svg)
 # ⭐ Drawing on canvas
 
 - **Raster coordinates**
@@ -266,7 +266,7 @@ print("The sum is", total)
 
 ---
 
-![large](http://fondinfo.github.io/images/repr/pixel-grid.png)
+![large](/images/repr/pixel-grid.png)
 # ⭐ Tuple
 
 - **Immutable** sequence of values
@@ -305,7 +305,7 @@ g2d.main_loop()  # manage the window/canvas
 
 ---
 
-![](http://fondinfo.github.io/images/repr/draw.svg)
+![](/images/repr/draw.svg)
 # 🧪 Lines and Text
 
 ``` py
@@ -351,7 +351,7 @@ g2d.main_loop()
 
 ---
 
-![](http://fondinfo.github.io/images/algo/calculator.svg) [☞ `math`](https://docs.python.org/3/library/math.html)
+![](/images/algo/calculator.svg) [☞ `math`](https://docs.python.org/3/library/math.html)
 # 🧪 Battery included 🔋
 
 - [`math`](https://docs.python.org/3/library/math.html) module in *Python Standard Library*
@@ -375,7 +375,7 @@ print(sqrt(4))
 
 ---
 
-![](http://fondinfo.github.io/images/algo/red-dice.svg) [☞ `random`](https://docs.python.org/3/library/random.html)
+![](/images/algo/red-dice.svg) [☞ `random`](https://docs.python.org/3/library/random.html)
 # 🧪 Random 🎲
 
 - [`random`](https://docs.python.org/3/library/random.html) module in *Python Standard Library*
@@ -399,7 +399,7 @@ prime = choice([2, 3, 5, 7, 11, 13])  # one from a sequence
 
 ---
 
-![](http://fondinfo.github.io/images/algo/if.svg)
+![](/images/algo/if.svg)
 # ⭐ Selection: if
 
 - `if` or `else` body: **indentation**
@@ -422,7 +422,7 @@ g2d.draw_circle((200, 200), 25)
 
 ---
 
-![](http://fondinfo.github.io/images/algo/if-else.svg)
+![](/images/algo/if-else.svg)
 # ⭐ Selection: else
 
 - `else` clause: optional
@@ -447,7 +447,7 @@ g2d.draw_circle((200, 200), 25)
 
 ---
 
-![](http://fondinfo.github.io/images/algo/dice.svg)
+![](/images/algo/dice.svg)
 # ⭐ Selection: elif
 
 - `elif`: contraction of `else if`
@@ -469,7 +469,7 @@ else:
 
 ---
 
-![](http://fondinfo.github.io/images/algo/while.svg)
+![](/images/algo/while.svg)
 # ⭐ Iteration: while
 
 - *Looping* condition
@@ -493,7 +493,7 @@ g2d.draw_circle((200, 200), r)
 
 ---
 
-![](http://fondinfo.github.io/images/misc/rock-cubes.png)
+![](/images/misc/rock-cubes.png)
 # ⭐ Iteration: for
 
 - Operates only on **sequences and iterables**
@@ -536,7 +536,7 @@ for i in reversed(range(5)):  # 4, 3, 2, 1, 0
 
 ---
 
-![](http://fondinfo.github.io/images/draw/red-squares.svg)
+![](/images/draw/red-squares.svg)
 # 🧪 Sequence of Squares
 
 ``` py
@@ -562,7 +562,7 @@ g2d.main_loop()
 
 ---
 
-![large](http://fondinfo.github.io/images/misc/slope.svg)
+![large](/images/misc/slope.svg)
 # 🧪 Useful formulas
 
 - Distance between two points
@@ -592,7 +592,7 @@ d = sqrt(dx ** 2 + dy ** 2)
 
 ---
 
-![](http://fondinfo.github.io/images/misc/handshake.svg)
+![](/images/misc/handshake.svg)
 # Hello, admin!
 
 - Write a program in a file `hello.py`
@@ -609,7 +609,7 @@ Hello, Adam!
 
 ---
 
-![](http://fondinfo.github.io/images/misc/greek-pi.png)
+![](/images/misc/greek-pi.png)
 # Circle
 
 - Ask the user for the radius `r` of a circle
@@ -623,7 +623,7 @@ Hello, Adam!
 
 ---
 
-![](http://fondinfo.github.io/images/games/dragon.svg)
+![](/images/games/dragon.svg)
 # The Year of the Dragon
 
 - The program asks the user for their birth year
@@ -633,7 +633,7 @@ Hello, Adam!
 
 ---
 
-![large](http://fondinfo.github.io/images/algo/holy-grail.jpg)
+![large](/images/algo/holy-grail.jpg)
 # The Bridge of Death
 
 - Ask the user three questions:
@@ -651,7 +651,7 @@ First version: ask and check only the name
 
 ---
 
-![](http://fondinfo.github.io/images/misc/calendar-cols.png)
+![](/images/misc/calendar-cols.png)
 # Age Calculation
 
 - Ask the user for their birth date
@@ -669,7 +669,7 @@ Boolean expression composed with `and`, `or`, `not`…
 
 ---
 
-![](http://fondinfo.github.io/images/misc/three-brothers.png)
+![](/images/misc/three-brothers.png)
 # Minimum and Maximum
 
 - Generate and print three random integers: `a`, `b`, `c`
@@ -686,7 +686,7 @@ Otherwise…
 
 ---
 
-![](http://fondinfo.github.io/images/draw/random-squares.svg)
+![](/images/draw/random-squares.svg)
 # Random Squares
 
 - Ask the user for a number `n`
@@ -701,7 +701,7 @@ Start by drawing only one gray square, in a random position
 
 ---
 
-![](http://fondinfo.github.io/images/draw/diagonal-squares.svg)
+![](/images/draw/diagonal-squares.svg)
 # Diagonal Squares
 
 - Ask the user for a number `n`
@@ -714,7 +714,7 @@ Start by drawing only one gray square, in a random position
 ---
 
 
-![large](http://fondinfo.github.io/images/draw/segments-1.svg)
+![large](/images/draw/segments-1.svg)
 # Random Segments
 
 - Ask the user for the number of segments to draw
@@ -725,7 +725,7 @@ Start by drawing only one gray square, in a random position
 
 ---
 
-![large](http://fondinfo.github.io/images/draw/segments-2.svg)
+![large](/images/draw/segments-2.svg)
 # Polyline
 
 - Ask the user for the number of segments to draw

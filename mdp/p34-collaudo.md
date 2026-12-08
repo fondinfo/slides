@@ -1,4 +1,4 @@
-![](http://fondinfo.github.io/images/dev/bug-feature.png)
+![](/images/dev/bug-feature.png)
 # Sviluppo del software
 ## Introduzione alla programmazione
 
@@ -15,7 +15,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/v-model.svg)
+![large](/images/dev/v-model.svg)
 # ⭐ Classificazione dei test
 
 - Tipi di test
@@ -76,7 +76,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/flow-chart.png)
+![large](/images/dev/flow-chart.png)
 # 🛠️ Diagramma di flusso
 
 ``` py
@@ -97,7 +97,7 @@ def f():
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/flow-graph.png)
+![large](/images/dev/flow-graph.png)
 # ⭐ Grafo di flusso
 
 - Da diagramma di flusso, piccola astrazione
@@ -118,7 +118,7 @@ def f():
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/black-box.svg)
+![large](/images/dev/black-box.svg)
 # ⭐ Black box testing
 
 - White-box testing:
@@ -298,7 +298,7 @@ class ParamBallTest(unittest.TestCase):
 
 ---
 
-![](http://fondinfo.github.io/images/oop/strawman.png)
+![](/images/oop/strawman.png)
 # 🧪 Oggetto fantoccio
 
 - *Unit test* : testare *un solo oggetto* alla volta

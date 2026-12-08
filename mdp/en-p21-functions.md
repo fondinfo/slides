@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/fun/juicer.svg)
+![](/images/fun/juicer.svg)
 # Functions
 ## Introduction to programming
 
 ---
 
-![](http://fondinfo.github.io/images/fun/function.png)
+![](/images/fun/function.png)
 # ⭐ Function Definition
 
 - *Operator*, applied to *operands*, to obtain a *result*
@@ -46,7 +46,7 @@ print("3rd side:", side3)
 
 ---
 
-![](http://fondinfo.github.io/images/fun/fun-hypotenuse.svg)
+![](/images/fun/fun-hypotenuse.svg)
 # 💡 Main Function
 
 - Preferable, to limit **global variables**
@@ -72,7 +72,7 @@ main()  # remove, if importing the module elsewhere
 
 ---
 
-![](http://fondinfo.github.io/images/fun/fun-inc.svg)
+![](/images/fun/fun-inc.svg)
 # ⭐ Function Parameters
 
 - **Formal parameters**: names used in the *definition*
@@ -94,7 +94,7 @@ main()
 
 ---
 
-![](http://fondinfo.github.io/images/oop/anim-right.png)
+![](/images/oop/anim-right.png)
 # ⭐ Animation
 
 ``` py
@@ -138,7 +138,7 @@ g2d.main_loop(tick)  # call tick 30 times/second
 
 ---
 
-![](http://fondinfo.github.io/images/hist/mcnulty.png) Kay McNulty <br> Subroutine for ENIAC
+![](/images/hist/mcnulty.png) Kay McNulty <br> Subroutine for ENIAC
 # 💡 Function Documentation
 
 - **Annotations**: useful for documenting the type of parameters and result
@@ -235,7 +235,7 @@ def exceeds(data: list[int], limit: int) -> bool:
 
 ---
 
-![](http://fondinfo.github.io/images/oop/anim-bounce.png)
+![](/images/oop/anim-bounce.png)
 # 🧪 Bounce Function
 
 - Functions provide limited abstraction
@@ -301,7 +301,7 @@ For example, with `x = 3` and `y = 4` the two results are `-2` and `4`
 
 ---
 
-![](http://fondinfo.github.io/images/fun/sin-cos-tan-1.svg) ![](http://fondinfo.github.io/images/fun/sin-cos-tan-2.svg)
+![](/images/fun/sin-cos-tan-1.svg) ![](/images/fun/sin-cos-tan-2.svg)
 # 🧪 Polar Coordinates
 
 - Given hypotenuse and angle of a right triangle
@@ -317,7 +317,7 @@ For example, with `x = 3` and `y = 4` the two results are `-2` and `4`
 
 ---
 
-![](http://fondinfo.github.io/images/fun/move-around.svg) Angles in *radians* <br> $\theta_{rad} = \theta_{deg} \cdot \frac{\pi}{180}$
+![](/images/fun/move-around.svg) Angles in *radians* <br> $\theta_{rad} = \theta_{deg} \cdot \frac{\pi}{180}$
 # 🧪 Rays on Canvas
 
 - Displacement `$(r, \theta)$` relative to `$(x_0, y_0)$`
@@ -341,7 +341,7 @@ def draw_rays(x0: int, y0: int, r: int):
 
 ---
 
-![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](/images/fun/move-around.svg)
 # Functions on Polar Coordinates
 
 - More general functions, better abstraction
@@ -373,7 +373,7 @@ def move_around(start: Point, length: float, angle: float) -> Point:
 
 ---
 
-![](http://fondinfo.github.io/images/misc/thermometer.png)
+![](/images/misc/thermometer.png)
 # Function, Fahrenheit
 
 - Define a function `cels_to_fahr`
@@ -392,7 +392,7 @@ Start from the formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](http://fondinfo.github.io/images/misc/ellipse.svg)
+![](/images/misc/ellipse.svg)
 # Area of an Ellipse
 
 - Define an *ellipse_area* function that:
@@ -405,7 +405,7 @@ Start from the formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](http://fondinfo.github.io/images/misc/triangle-notations.svg)
+![](/images/misc/triangle-notations.svg)
 # Perimeter of a Triangle
 
 - Define a *triangle_perimeter* function that:
@@ -431,7 +431,7 @@ Start from the formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](http://fondinfo.github.io/images/fun/comb-lock.svg)
+![](/images/fun/comb-lock.svg)
 # Three-Letter Words
 
 - Write a function with a `str` type parameter
@@ -443,7 +443,7 @@ Start from the formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](http://fondinfo.github.io/images/misc/perfect-squares.svg)
+![](/images/misc/perfect-squares.svg)
 # Perfect Square
 
 - Write a function `perfect_square`
@@ -473,7 +473,7 @@ Do not use `math.sqrt` and similar — Solve with iteration
 
 ---
 
-![](http://fondinfo.github.io/images/fun/polygon.svg) ![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
 # Drawing a Polygon
 
 - Define a function `draw_polygon`
@@ -483,7 +483,7 @@ Do not use `math.sqrt` and similar — Solve with iteration
 
 ---
 
-![](http://fondinfo.github.io/images/misc/classical-watch.jpg) ![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](/images/misc/classical-watch.jpg) ![](/images/fun/move-around.svg)
 # Classic Clock
 
 - Define a function `draw_clock`
@@ -496,7 +496,7 @@ Do not use `math.sqrt` and similar — Solve with iteration
 
 ---
 
-![](http://fondinfo.github.io/images/draw/random-circles.svg)
+![](/images/draw/random-circles.svg)
 # Circles on Click
 
 - Define a `tick` function
@@ -510,7 +510,7 @@ Do not use `math.sqrt` and similar — Solve with iteration
 
 ---
 
-![](http://fondinfo.github.io/images/misc/frogger.png)
+![](/images/misc/frogger.png)
 # Horizontal Vehicle
 
 - Show a turtle moving horizontally
@@ -531,7 +531,7 @@ g2d.draw_image("sprites.png", (x, y), (0, 20), (20, 20))
 
 ---
 
-![](http://fondinfo.github.io/images/misc/space-invaders-school.png)
+![](/images/misc/space-invaders-school.png)
 # Alien
 
 - Show an alien moving in a serpentine pattern
@@ -550,7 +550,7 @@ g2d.draw_image("sprites.png", (x, y), (20, 0), (20, 20))
 
 ---
 
-![](http://fondinfo.github.io/images/misc/bouncing-ball.jpg)
+![](/images/misc/bouncing-ball.jpg)
 # Bounces with Gravity
 
 - Using the `tick` function and global variables, show a ball moving and bouncing off the edges
@@ -560,7 +560,7 @@ g2d.draw_image("sprites.png", (x, y), (20, 0), (20, 20))
 
 ---
 
-![](http://fondinfo.github.io/images/misc/frogger.png)
+![](/images/misc/frogger.png)
 # Movement for 5 Frames
 
 - Show a ball moving vertically
@@ -576,7 +576,7 @@ Increment (or decrement) a counter at each call to `tick`
 
 ---
 
-![](http://fondinfo.github.io/images/fun/polygon.svg) ![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
 # Rotating Polygon
 
 - Asks the user for a number $n$
@@ -587,7 +587,7 @@ Increment (or decrement) a counter at each call to `tick`
 
 ---
 
-![](http://fondinfo.github.io/images/games/climbing.svg)
+![](/images/games/climbing.svg)
 # Free Climbing
 
 - Race between two climbers, in graphic form

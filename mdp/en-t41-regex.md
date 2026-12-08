@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/comp/attack.svg)
+![](/images/comp/attack.svg)
 # Regex
 ## Introduction to Computer Science <br> Michele Tomaiolo @ Ingegneria UniPR
 
 ---
 
-![](http://fondinfo.github.io/images/comp/tangible.jpg)
+![](/images/comp/tangible.jpg)
 # 💡️ Formal Languages
 
 - Present in all applications
@@ -37,7 +37,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/comp/roman-nums-clock.jpg) ![large](http://fondinfo.github.io/images/comp/roman-nums-table.png)
+![](/images/comp/roman-nums-clock.jpg) ![large](/images/comp/roman-nums-table.png)
 # 🧪 Roman Numerals
 
 - Alphabet
@@ -146,7 +146,7 @@
 
 # 💡️ Save the day with regex
 
-![large](http://fondinfo.github.io/images/comp/regex-xkcd.png)
+![large](/images/comp/regex-xkcd.png)
 
 ---
 
@@ -159,7 +159,7 @@
 - Repetitions (0+, 1+, 0-1): `goo*al`, `go+al`, `goo?al`
 - Subexpression: `(left right )*halt`
 
-![](http://fondinfo.github.io/images/comp/perl-problems.png)
+![](/images/comp/perl-problems.png)
 
 ---
 
@@ -211,7 +211,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/codice-fiscale.png)
+![large](/images/comp/codice-fiscale.png)
 # 🧪 Regex in HTML
 
 ``` html

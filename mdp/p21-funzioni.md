@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/fun/juicer.svg)
+![](/images/fun/juicer.svg)
 # Funzioni
 ## Introduzione alla programmazione
 
 ---
 
-![](http://fondinfo.github.io/images/fun/function.png)
+![](/images/fun/function.png)
 # ⭐ Definizione di funzione
 
 - *Operatore*, applicato a *operandi*, per ottenere un *risultato*
@@ -46,7 +46,7 @@ print("3rd side:", side3)
 
 ---
 
-![](http://fondinfo.github.io/images/fun/fun-hypotenuse.svg)
+![](/images/fun/fun-hypotenuse.svg)
 # 💡 Funzione principale
 
 - Preferibile, per limitare le **variabili globali**
@@ -72,7 +72,7 @@ main()  # remove, if importing the module elsewhere
 
 ---
 
-![](http://fondinfo.github.io/images/fun/fun-inc.svg)
+![](/images/fun/fun-inc.svg)
 # ⭐ Parametri di una funzione
 
 - **Parametri formali**: nomi usati nella *definizione*
@@ -94,7 +94,7 @@ main()
 
 ---
 
-![](http://fondinfo.github.io/images/oop/anim-right.png)
+![](/images/oop/anim-right.png)
 # ⭐ Animazione
 
 ``` py
@@ -138,7 +138,7 @@ g2d.main_loop(tick)  # call tick 30 times/second
 
 ---
 
-![](http://fondinfo.github.io/images/hist/mcnulty.png) Kay McNulty <br> Subroutine per ENIAC
+![](/images/hist/mcnulty.png) Kay McNulty <br> Subroutine per ENIAC
 # 💡 Documentazione di funzione
 
 - **Annotazioni**: utili per documentare il tipo di param. e risultato
@@ -181,7 +181,7 @@ if __name__ == "__main__":  # file executed directly, or imported?
 
 ---
 
-![](http://fondinfo.github.io/images/fun/triangle-inequality.svg)
+![](/images/fun/triangle-inequality.svg)
 # 💡 Condizioni d'errore
 
 - Precondizioni per attivazione non soddisfatte
@@ -236,7 +236,7 @@ def exceeds(data: list[int], limit: int) -> bool:
 
 ---
 
-![](http://fondinfo.github.io/images/oop/anim-bounce.png)
+![](/images/oop/anim-bounce.png)
 # 🧪 Funzione per rimbalzi
 
 - Le funzioni forniscono limitata astrazione
@@ -302,7 +302,7 @@ Ad esempio, con `x = 3` e `y = 4` i due risultati sono `-2` e `4`
 
 ---
 
-![](http://fondinfo.github.io/images/fun/sin-cos-tan-1.svg) ![](http://fondinfo.github.io/images/fun/sin-cos-tan-2.svg)
+![](/images/fun/sin-cos-tan-1.svg) ![](/images/fun/sin-cos-tan-2.svg)
 # 🧪 Coordinate polari
 
 - Noti ipotenusa e angolo di un triangolo rettangolo
@@ -318,7 +318,7 @@ Ad esempio, con `x = 3` e `y = 4` i due risultati sono `-2` e `4`
 
 ---
 
-![](http://fondinfo.github.io/images/fun/move-around.svg) Angoli in *radianti* <br> $\theta_{rad} = \theta_{deg} \cdot \frac{\pi}{180}$
+![](/images/fun/move-around.svg) Angoli in *radianti* <br> $\theta_{rad} = \theta_{deg} \cdot \frac{\pi}{180}$
 # 🧪 Raggi sul canvas
 
 - Spostamento `$(r, \theta)$` rispetto a `$(x_0, y_0)$`
@@ -342,7 +342,7 @@ def draw_rays(x0: int, y0: int, r: int):
 
 ---
 
-![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](/images/fun/move-around.svg)
 # Funzioni su coord polari
 
 - Funzioni più generali, astrazione migliore
@@ -374,7 +374,7 @@ def move_around(start: Point, length: float, angle: float) -> Point:
 
 ---
 
-![](http://fondinfo.github.io/images/misc/thermometer.png)
+![](/images/misc/thermometer.png)
 # Funzione, Fahrenheit
 
 - Definire una funzione `cels_to_fahr`
@@ -393,7 +393,7 @@ Partire dalla formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](http://fondinfo.github.io/images/misc/ellipse.svg)
+![](/images/misc/ellipse.svg)
 # Area di un'ellisse
 
 - Definire una *funzione* `ellipse_area` che:
@@ -406,7 +406,7 @@ Partire dalla formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](http://fondinfo.github.io/images/misc/triangle-notations.svg)
+![](/images/misc/triangle-notations.svg)
 # Perimetro di un triangolo
 
 - Definire una *funzione* `triangle_perimeter` che:
@@ -432,7 +432,7 @@ Partire dalla formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](http://fondinfo.github.io/images/fun/comb-lock.svg)
+![](/images/fun/comb-lock.svg)
 # Parole di tre lettere
 
 - Scrivere una funzione con un parametro di tipo `str`
@@ -444,7 +444,7 @@ Partire dalla formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](http://fondinfo.github.io/images/misc/perfect-squares.svg)
+![](/images/misc/perfect-squares.svg)
 # Quadrato perfetto
 
 - Scrivere una funzione `perfect_square`
@@ -474,7 +474,7 @@ Non usare `math.sqrt` e simili — Risolvere con una iterazione
 
 ---
 
-![](http://fondinfo.github.io/images/fun/polygon.svg) ![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
 # Disegno di un poligono
 
 - Definire una funzione `draw_polygon`
@@ -484,7 +484,7 @@ Non usare `math.sqrt` e simili — Risolvere con una iterazione
 
 ---
 
-![](http://fondinfo.github.io/images/misc/classical-watch.jpg) ![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](/images/misc/classical-watch.jpg) ![](/images/fun/move-around.svg)
 # Orologio classico
 
 - Definire una funzione `draw_clock`
@@ -497,7 +497,7 @@ Non usare `math.sqrt` e simili — Risolvere con una iterazione
 
 ---
 
-![](http://fondinfo.github.io/images/draw/random-circles.svg)
+![](/images/draw/random-circles.svg)
 # Cerchi al click
 
 - Definire una funzione `tick`
@@ -511,7 +511,7 @@ Non usare `math.sqrt` e simili — Risolvere con una iterazione
 
 ---
 
-![](http://fondinfo.github.io/images/misc/frogger.png)
+![](/images/misc/frogger.png)
 # Veicolo in orizzontale
 
 - Mostrare una tartaruga che si muove in orizzontale
@@ -532,7 +532,7 @@ g2d.draw_image("sprites.png", (x, y), (0, 20), (20, 20))
 
 ---
 
-![](http://fondinfo.github.io/images/misc/space-invaders-school.png)
+![](/images/misc/space-invaders-school.png)
 # Alieno
 
 - Mostrare un alieno che si muove a serpentina
@@ -551,7 +551,7 @@ g2d.draw_image("sprites.png", (x, y), (20, 0), (20, 20))
 
 ---
 
-![](http://fondinfo.github.io/images/misc/bouncing-ball.jpg)
+![](/images/misc/bouncing-ball.jpg)
 # Rimbalzi con gravità
 
 - Usando la funzione `tick` e variabili globali, mostrare una pallina che si muove e rimbalza sui bordi
@@ -561,7 +561,7 @@ g2d.draw_image("sprites.png", (x, y), (20, 0), (20, 20))
 
 ---
 
-![](http://fondinfo.github.io/images/misc/frogger.png)
+![](/images/misc/frogger.png)
 # Movimento per 5 fotogrammi
 
 - Mostrare una pallina che si muove in verticale
@@ -577,7 +577,7 @@ Incrementare (o decrementare) un contatore a ogni chiamata a `tick`
 
 ---
 
-![](http://fondinfo.github.io/images/fun/polygon.svg) ![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
 # Poligono in rotazione
 
 - Chiede all'utente un numero $n$
@@ -588,7 +588,7 @@ Incrementare (o decrementare) un contatore a ogni chiamata a `tick`
 
 ---
 
-![](http://fondinfo.github.io/images/games/climbing.svg)
+![](/images/games/climbing.svg)
 # Free climbing
 
 - Gara tra due arrampicatori, in forma grafica

@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/misc/tic-tac-toe.svg)
+![](/images/misc/tic-tac-toe.svg)
 # Backtracking
 ## Introduction to Programming
 
 ---
 
-![](http://fondinfo.github.io/images/fun/8-queens.svg)
+![](/images/fun/8-queens.svg)
 # Constraint Satisfaction Problem
 
 - *Constraint Satisfaction Problem* (CSP), characterized by:
@@ -17,7 +17,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/fun/generate-and-test.png)
+![](/images/fun/generate-and-test.png)
 # Generate & Test
 
 - Technique for solving constraint satisfaction problems
@@ -35,7 +35,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/fun/8-queens.svg) ![](http://fondinfo.github.io/images/fun/k-comb.svg)
+![](/images/fun/8-queens.svg) ![](/images/fun/k-comb.svg)
 # 8 Queens: G&T
 
 - *Generate*
@@ -54,7 +54,7 @@ Example of the more general `N` queens problem on an `N×N` chessboard
 
 ---
 
-![](http://fondinfo.github.io/images/fun/queens-sol.svg)
+![](/images/fun/queens-sol.svg)
 # 8 Queens: Reduced G&T
 
 - From the constraints, it is clear that *each row*
@@ -71,7 +71,7 @@ Example of the more general `N` queens problem on an `N×N` chessboard
 
 ---
 
-![large](http://fondinfo.github.io/images/fun/backtracking.png)
+![large](/images/fun/backtracking.png)
 # Standard Backtracking
 
 - Immediately discards assignments that do not satisfy the constraints
@@ -87,11 +87,11 @@ Example of the more general `N` queens problem on an `N×N` chessboard
 
 # N Queens, Backtracking
 
-![large](http://fondinfo.github.io/images/fun/queens.svg)
+![large](/images/fun/queens.svg)
 
 ---
 
-![](http://fondinfo.github.io/images/fun/queens-sol.svg)
+![](/images/fun/queens-sol.svg)
 # N Queens, Verification
 
 ``` py
@@ -137,7 +137,7 @@ def place_queens(board: list, y=0) -> bool:
 
 ---
 
-![](http://fondinfo.github.io/images/misc/artificial-intelligence.png)
+![](/images/misc/artificial-intelligence.png)
 # Games and AI
 
 ---
@@ -151,7 +151,7 @@ def place_queens(board: list, y=0) -> bool:
 
 ---
 
-![](http://fondinfo.github.io/images/comp/chess.jpg)
+![](/images/comp/chess.jpg)
 # Perfect Knowledge
 
 - For AI, games with the following two characteristics are interesting
@@ -192,7 +192,7 @@ def place_queens(board: list, y=0) -> bool:
 
 ---
 
-![](http://fondinfo.github.io/images/misc/tic-tac-toe.svg)
+![](/images/misc/tic-tac-toe.svg)
 # Tic-Tac-Toe Game
 
 - “*Tic-tac-toe*”, “*Noughts and crosses*”, “*Xs and Os*”
@@ -242,7 +242,7 @@ $$
 
 ---
 
-![small](http://fondinfo.github.io/images/comp/tictactoe-x.png) ![small](http://fondinfo.github.io/images/comp/tictactoe-o.png)
+![small](/images/comp/tictactoe-x.png) ![small](/images/comp/tictactoe-o.png)
 # Solution 2
 
 - **Decision rules**, with priority
@@ -265,7 +265,7 @@ For convenience of sum: 2 = empty, 3 = X, 5 = O
 
 ---
 
-![](http://fondinfo.github.io/images/comp/tictactoe-tree.png)
+![](/images/comp/tictactoe-tree.png)
 # Solution 3
 
 - **Exploration of the move tree**
@@ -298,7 +298,7 @@ class Position:
 
 ---
 
-![small](http://fondinfo.github.io/images/comp/tictactoe-x.png) ![small](http://fondinfo.github.io/images/comp/tictactoe-o.png)
+![small](/images/comp/tictactoe-x.png) ![small](/images/comp/tictactoe-o.png)
 # Evaluation Solution 2
 
 - *Advantages*
@@ -312,7 +312,7 @@ class Position:
 
 ---
 
-![](http://fondinfo.github.io/images/comp/tictactoe-tree.png)
+![](/images/comp/tictactoe-tree.png)
 # Evaluation Solution 3
 
 - *Advantages*
@@ -329,7 +329,7 @@ class Position:
 
 ---
 
-![](http://fondinfo.github.io/images/misc/cindy1.png) ![](http://fondinfo.github.io/images/misc/cindy2.png)
+![](/images/misc/cindy1.png) ![](/images/misc/cindy2.png)
 # Cindy's Puzzle
 
 - Game board: `2n+1` aligned cells
@@ -348,7 +348,7 @@ class Position:
 
 ---
 
-![](http://fondinfo.github.io/images/fun/queens-sol.svg)
+![](/images/fun/queens-sol.svg)
 # 8 Queens Solutions
 
 - Find all possible solutions using *backtracking*
@@ -364,7 +364,7 @@ class Position:
 
 ---
 
-![](http://fondinfo.github.io/images/fun/knights.svg)
+![](/images/fun/knights.svg)
 # Knight's Domination
 
 - Place knights on the chessboard

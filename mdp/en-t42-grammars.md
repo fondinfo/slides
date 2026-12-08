@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/comp/attack.svg)
+![](/images/comp/attack.svg)
 # Grammars
 ## Introduction to Computer Science <br> Michele Tomaiuolo @ Ingegneria UniPR
 
 ---
 
-![](http://fondinfo.github.io/images/hist/chomsky.png) Noam Chomsky in 2017
+![](/images/hist/chomsky.png) Noam Chomsky in 2017
 # 💡️ Chomsky Grammars
 
 - Grammar `$G := <V_t, V_n, P, S>$`
@@ -29,7 +29,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/grammar11.svg)
+![large](/images/comp/grammar11.svg)
 # ⭐ Parse Tree
 
 - The root of the tree is the *axiom*
@@ -42,7 +42,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/grammar12.svg)
+![large](/images/comp/grammar12.svg)
 # ⭐ Equivalent Grammar
 
 
@@ -87,7 +87,7 @@ We will see that $P_3$ makes the grammar type 0, RE
 
 ---
 
-![](http://fondinfo.github.io/images/comp/two-face.png)
+![](/images/comp/two-face.png)
 # 🧪 Parsing and Ambiguity
 
 - **Parsing**: finding the productions that generate a certain string
@@ -107,7 +107,7 @@ We will see that $P_3$ makes the grammar type 0, RE
     - `$E \to E + E | E * E | ( E ) | N$`
     - $N \to D N | D$ <br> $D \to 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9$
 
-![](http://fondinfo.github.io/images/comp/ambiguity.svg)
+![](/images/comp/ambiguity.svg)
 
 ---
 
@@ -128,7 +128,7 @@ We will see that $P_3$ makes the grammar type 0, RE
 
 ---
 
-![](http://fondinfo.github.io/images/comp/hierarchy.svg)
+![](/images/comp/hierarchy.svg)
 # ⭐ Chomsky Hierarchy
 
 - **Type 0**: **RE** grammars, *recursively enumerable*
@@ -221,7 +221,7 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 
 ---
 
-![](http://fondinfo.github.io/images/comp/pumping-lemma-3.svg)
+![](/images/comp/pumping-lemma-3.svg)
 # 🥷 Pumping Lemma REG
 
 - Formally, $\forall L$ regular...
@@ -238,7 +238,7 @@ Example with $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![](http://fondinfo.github.io/images/comp/pumping-lemma-2.svg)
+![](/images/comp/pumping-lemma-2.svg)
 # 🥷 Pumping Lemma CF
 
 - Formally, $\forall L$ context-free...
@@ -276,7 +276,7 @@ Example with $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/syntax-diagrams.png)
+![large](/images/dev/syntax-diagrams.png)
 # ⭐ Syntax
 
 - Set of formal rules for writing well-formed *phrases* (programs) in a certain language
@@ -315,7 +315,7 @@ Example with $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/compiler.svg)
+![large](/images/dev/compiler.svg)
 # ⭐ Compiler Architecture
 
 - Translator, often modular
@@ -330,7 +330,7 @@ Example with $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/ast-euclid.svg)
+![large](/images/dev/ast-euclid.svg)
 # 🧪 E.g. Syntax Tree
 
 - *Syntactic* analysis: grammatical derivation rules of the source
@@ -363,7 +363,7 @@ Euclidean algorithm for GCD
 - **Interpreted** programs: all 3 steps applied...
     - Sequentially, on each instruction; at runtime
 
-![](http://fondinfo.github.io/images/dev/build.svg)
+![](/images/dev/build.svg)
 
 ---
 
@@ -382,7 +382,7 @@ Euclidean algorithm for GCD
 
 ---
 
-![](http://fondinfo.github.io/images/dev/relocation.png)
+![](/images/dev/relocation.png)
 # 🥷 Loading
 
 - The **loader** loads a program into memory
@@ -409,7 +409,7 @@ Euclidean algorithm for GCD
 
 ---
 
-![](http://fondinfo.github.io/images/dev/garbage-truck.svg)
+![](/images/dev/garbage-truck.svg)
 # 🥷 Garbage Collection Systems
 
 - Automatic memory reclamation
@@ -447,7 +447,7 @@ Euclidean algorithm for GCD
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/assembly.png)
+![large](/images/dev/assembly.png)
 # 💡️ Low-Level Languages
 
 - More machine-oriented than problem-oriented
@@ -474,7 +474,7 @@ Euclidean algorithm for GCD
 
 # 💡️ History of Languages
 
-![large](http://fondinfo.github.io/images/dev/languages-timeline.svg)
+![large](/images/dev/languages-timeline.svg)
 
 >
 
@@ -488,10 +488,10 @@ Euclidean algorithm for GCD
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/lang-spectrum.png)
+![large](/images/dev/lang-spectrum.png)
 # 💡️ The Top 10
 
-![](http://fondinfo.github.io/images/dev/lang-rank.png)
+![](/images/dev/lang-rank.png)
 
 >
 

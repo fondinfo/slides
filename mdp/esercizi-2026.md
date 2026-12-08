@@ -1,4 +1,4 @@
-![](https://fondinfo.github.io/images/dev/geek-girl.svg)
+![](/images/dev/geek-girl.svg)
 # Esercizi 2026
 ## Introduzione alla programmazione
 
@@ -8,7 +8,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/oop/personal-data.png)
+![](/images/oop/personal-data.png)
 # 1.1 Sconto al cinema
 
 - Creare un programma Python che verifichi se un utente può acquistare un biglietto ridotto per il cinema
@@ -18,7 +18,7 @@
 
 ---
 
-![large](https://fondinfo.github.io/images/draw/three-circles.svg)
+![large](/images/draw/three-circles.svg)
 # 1.2 Raggi decrescenti
 
 - Scrivere un programma Python basato su `g2d`
@@ -31,7 +31,7 @@
 
 ---
 
-![large](https://fondinfo.github.io/images/draw/three-circles.svg)
+![large](/images/draw/three-circles.svg)
 # 1.3 Cerchi in loop
 
 - Scrivere un programma Python basato su `g2d`
@@ -43,7 +43,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/leap-centuries.svg)
+![](/images/misc/leap-centuries.svg)
 <br>
 Bisestili: 2000, 2004, 2008…
 <br>
@@ -65,7 +65,7 @@ Un anno è bisestile se è divisibile per 4, con l'eccezione degli anni secolari
 
 ---
 
-![large](http://fondinfo.github.io/images/misc/slope.svg)
+![large](/images/misc/slope.svg)
 # 1.5 Distanza tra due punti
 
 - Chiedere all'utente le coordinate di due punti sul piano cartesiano
@@ -76,7 +76,7 @@ Un anno è bisestile se è divisibile per 4, con l'eccezione degli anni secolari
 
 ---
 
-![](https://fondinfo.github.io/images/draw/random-circles.svg)
+![](/images/draw/random-circles.svg)
 # 1.6 Cerchi casuali
 
 - Chiedere all'utente un numero `n`
@@ -91,7 +91,7 @@ Cominciare a disegnare un solo cerchio, in posizione casuale
 
 ---
 
-![](https://fondinfo.github.io/images/draw/shadowed-circles.svg)
+![](/images/draw/shadowed-circles.svg)
 # 1.7 Cerchi con ombra
 
 - Chiedere all'utente un numero `n`
@@ -103,7 +103,7 @@ Cominciare a disegnare un solo cerchio, in posizione casuale
 
 ---
 
-![](https://fondinfo.github.io/images/draw/numbered-circles.svg)
+![](/images/draw/numbered-circles.svg)
 # 1.8 Cerchi numerati
 
 - Chiedere all'utente un numero `n`
@@ -119,7 +119,7 @@ Considerare la somma delle componenti *R, G, B*
 
 ---
 
-![](https://fondinfo.github.io/images/draw/random-radius.svg)
+![](/images/draw/random-radius.svg)
 # 1.9 Cerchi concentrici casuali
 
 - Disegnare un cerchio di raggio 200 e colore casuale
@@ -133,7 +133,7 @@ Considerare la somma delle componenti *R, G, B*
 
 ---
 
-![](https://fondinfo.github.io/images/misc/solids.png)
+![](/images/misc/solids.png)
 # 2.1 Funzione, volume del cilindro
 
 - Definire una funzione `cylinder_volume` per il calcolo del volume di un cilindro
@@ -165,7 +165,7 @@ Memorizzare in una variabile il risultato parziale; a ogni ciclo, moltiplicarla 
 
 ---
 
-![](https://fondinfo.github.io/images/misc/letters.png)
+![](/images/misc/letters.png)
 # 2.3 Gruppi di lettere
 
 - Definire una funzione `count_groups`
@@ -181,7 +181,7 @@ Memorizzare in una variabile il risultato parziale; a ogni ciclo, moltiplicarla 
 
 ---
 
-![](https://fondinfo.github.io/images/draw/n-points.svg)
+![](/images/draw/n-points.svg)
 # 2.4 Punti allineati
 
 - Chiedere all'utente il numero *n* di punti da visualizzare
@@ -192,7 +192,7 @@ Memorizzare in una variabile il risultato parziale; a ogni ciclo, moltiplicarla 
 
 ---
 
-![](https://fondinfo.github.io/images/draw/n-points.svg)
+![](/images/draw/n-points.svg)
 # 2.5 Punti colorati
 
 - Riprendere l'esercizio precedente
@@ -204,7 +204,7 @@ Memorizzare in una variabile il risultato parziale; a ogni ciclo, moltiplicarla 
 
 ---
 
-![](https://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # 2.6 Carattere Unicode
 
 - Chiedere all'utente un *numero*
@@ -217,7 +217,7 @@ Usare la funzione `chr` per convertire un codice nel carattere corrispondente
 
 ---
 
-![](https://fondinfo.github.io/images/misc/gold-price.svg)
+![](/images/misc/gold-price.svg)
 # 2.7 Valori sopra e sotto la media
 
 - Chiedere all'utente una sequenza di interi
@@ -232,7 +232,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](https://fondinfo.github.io/images/games/diff-angle.svg)
+![](/images/games/diff-angle.svg)
 # 2.8 Super Sprint, direzione [P1]
 
 - Partire dall'animazione della pallina vista a lezione
@@ -257,7 +257,7 @@ Poi, valutare la differenza rispetto all'angolo attuale
 
 ---
 
-![](https://fondinfo.github.io/images/games/super-sprint.png)
+![](/images/games/super-sprint.png)
 # 2.9 Super Sprint, sprite [P1]
 
 - Continuare l'esercizio 2.8
@@ -272,7 +272,7 @@ Poi, valutare la differenza rispetto all'angolo attuale
 
 ---
 
-![](https://fondinfo.github.io/images/misc/triangle-notations.svg)
+![](/images/misc/triangle-notations.svg)
 # 3.1 Classe triangolo
 
 - Creare una classe `Triangle`
@@ -291,7 +291,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](https://fondinfo.github.io/images/oop/ball-object.svg) ![](https://fondinfo.github.io/images/oop/ball-uml.svg) Class diagram UML
+![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
 # 3.2 Pallina al centro
 
 - Modificare la classe `Ball` presente negli esempi
@@ -305,7 +305,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](https://fondinfo.github.io/images/oop/ball-object.svg) ![](https://fondinfo.github.io/images/oop/ball-uml.svg) Class diagram UML
+![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
 # 3.3 Ritorno a casa
 
 - Riprendere l'esercizio precedente
@@ -351,7 +351,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](https://fondinfo.github.io/images/draw/blue-row.svg)
+![](/images/draw/blue-row.svg)
 # 3.6 Cerchi blu
 
 - Chiedere all'utente un numero $n$
@@ -365,7 +365,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](https://fondinfo.github.io/images/draw/n2-circles.svg)
+![](/images/draw/n2-circles.svg)
 # 3.7 Figure affiancate
 
 - Definire una funzione `draw_figure`
@@ -380,7 +380,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](https://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # 3.8 Codici pari e dispari
 
 - Per ogni riga di testo inserita dall'utente, stampare:
@@ -395,7 +395,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](https://fondinfo.github.io/images/games/super-sprint.png)
+![](/images/games/super-sprint.png)
 # 3.9 Super Sprint, classe Car [P1]
 
 - Creare una classe `Car`, partendo dall'esempio `Ball`
@@ -415,7 +415,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](https://fondinfo.github.io/images/comp/orders.svg)
+![](/images/comp/orders.svg)
 # 4.1 Modello esponenziale
 
 - Creare una classe delle curve esponenziali
@@ -436,7 +436,7 @@ from math import e, exp  # use either one of them
 
 ---
 
-![](https://fondinfo.github.io/images/misc/calendar-rows.png)
+![](/images/misc/calendar-rows.png)
 # 4.2 Calendario da tavolo
 
 - L'utente inserisce:
@@ -455,7 +455,7 @@ Partire con il caso più semplice: lunedì come primo giorno
 
 ---
 
-![](https://fondinfo.github.io/images/draw/xmas-triangle.svg)
+![](/images/draw/xmas-triangle.svg)
 # 4.3 Triangolo di cerchi colorati
 
 - Chiedere all'utente un numero `n`
@@ -466,7 +466,7 @@ Partire con il caso più semplice: lunedì come primo giorno
 
 ---
 
-![](https://fondinfo.github.io/images/draw/xmas-tree.svg)
+![](/images/draw/xmas-tree.svg)
 # 4.4 Albero di cerchi colorati
 
 - Chiedere all'utente un numero `n`
@@ -477,7 +477,7 @@ Partire con il caso più semplice: lunedì come primo giorno
 
 ---
 
-![](https://fondinfo.github.io/images/games/anim-bounce.svg)
+![](/images/games/anim-bounce.svg)
 # 4.5 Pallina che cresce
 
 - Modificare `Ball` nell'esempio `bounce` (con `Arena`)
@@ -494,7 +494,7 @@ Partire con il caso più semplice: lunedì come primo giorno
 
 ---
 
-![](http://fondinfo.github.io/images/fun/polygon.svg) ![](http://fondinfo.github.io/images/fun/move-around.svg)
+![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
 # 4.6 Poligono in rotazione
 
 - Definire una funzione `regular_poly`
@@ -508,7 +508,7 @@ Partire con il caso più semplice: lunedì come primo giorno
 
 ---
 
-![](https://fondinfo.github.io/images/games/super-sprint.png)
+![](/images/games/super-sprint.png)
 # 4.7 Super Sprint, guida [P1]
 
 - Rendere la classe `Car` un *actor*
@@ -556,7 +556,7 @@ diff_angle = coterminal(o_angle - self._angle * rot) # …
 
 ---
 
-![](https://fondinfo.github.io/images/misc/clamp.svg)
+![](/images/misc/clamp.svg)
 # 5.1 Clamp su lista
 
 - Definire una funzione con due parametri
@@ -610,7 +610,7 @@ diff_angle = coterminal(o_angle - self._angle * rot) # …
     - Chiedere all'utente i coefficienti per istanziare un unico oggetto
     - In un ciclo, valutare l'espressione per vari valori *x* inseriti dall'utente
 
-![large](https://fondinfo.github.io/images/misc/quadratic.svg)
+![large](/images/misc/quadratic.svg)
 
 ---
 
@@ -626,11 +626,11 @@ diff_angle = coterminal(o_angle - self._angle * rot) # …
     - Chiedere all'utente i coefficienti per istanziare un unico oggetto
     - In un ciclo, valutare l'espressione per vari valori *x* inseriti dall'utente
 
-![large](https://fondinfo.github.io/images/misc/polynomial.svg)
+![large](/images/misc/polynomial.svg)
 
 ---
 
-![](https://fondinfo.github.io/images/games/super-sprint.png)
+![](/images/games/super-sprint.png)
 # 5.6 Super Sprint - Checkpoint [P1]
 
 - Definire una sequenza di *checkpoint* lungo il circuito (traguardo compreso)
@@ -666,7 +666,7 @@ Un bordo può essere un *actor*, per sfruttare il controllo delle collisioni
 
 ---
 
-![](https://fondinfo.github.io/images/misc/censorship.jpg)
+![](/images/misc/censorship.jpg)
 # 6.1 Censura di testo
 
 - Chiedere all’utente una riga di testo
@@ -721,7 +721,7 @@ Usare lista di 26 contatori
 
 ---
 
-![](https://fondinfo.github.io/images/misc/dice.png)
+![](/images/misc/dice.png)
 # 6.4 Sequenze di dado
 
 - Simulare `n` lanci di un singolo dado
@@ -750,7 +750,7 @@ Memorizzare in una lista le posizioni dei cerchi
 
 ---
 
-![](https://fondinfo.github.io/images/games/super-sprint.png)
+![](/images/games/super-sprint.png)
 # 6.6 Super Sprint, gioco e GUI [P1]
 
 - Classe `SuperSprintGame`, per gestire il gioco
@@ -792,7 +792,7 @@ Memorizzare in una lista le posizioni dei cerchi
 
 ---
 
-![](https://fondinfo.github.io/images/games/nurikabe.svg)
+![](/images/games/nurikabe.svg)
 # 6.9 Nurikabe puzzle [P2]
 
 - Definire sottoclasse di `BoardGame`
@@ -826,7 +826,7 @@ Memorizzare in una lista le posizioni dei cerchi
 
 ---
 
-![](https://fondinfo.github.io/images/fun/matryoshka.png)
+![](/images/fun/matryoshka.png)
 # 7.1 Potenze con ricorsione
 
 - Definire una funzione ricorsiva `recursive_pow` per calcolare la potenza intera positiva di un numero
@@ -859,7 +859,7 @@ Saranno accettate solo le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # 7.3 Matrice casuale
 
 - Definire funzione `randchar`
@@ -893,7 +893,7 @@ t,r,e,f
 
 ---
 
-![](https://fondinfo.github.io/images/draw/palette-circles.svg)
+![](/images/draw/palette-circles.svg)
 # 7.5 Tavolozza di colori
 
 - Leggere da un file una sequenza di colori
@@ -959,7 +959,7 @@ $$[3, 4, 5, 6] \to 3 \cdot 10^0 + 4 \cdot 10^1 + 5 \cdot 10^2 + 6 \cdot 10^3$$
 
 ---
 
-![](https://fondinfo.github.io/images/games/nurikabe.svg)
+![](/images/games/nurikabe.svg)
 # 7.9 Nurikabe, quadrati neri [P2]
 
 - Aggiungere al gioco un metodo booleano `black_2x2`, senza parametri
@@ -976,7 +976,7 @@ Il metodo servirà poi per `finished`
 
 ---
 
-![](https://fondinfo.github.io/images/misc/handwriting.jpg)
+![](/images/misc/handwriting.jpg)
 # Progetti in bella copia [P1, P2]
 
 - **Codice leggibile**
@@ -995,7 +995,7 @@ Il metodo servirà poi per `finished`
 
 ---
 
-![](https://fondinfo.github.io/images/draw/rec-circles.svg)
+![](/images/draw/rec-circles.svg)
 # 8.1 Cerchi ricorsivi
 
 - Funzione *ricorsiva* `rec_circles`
@@ -1009,7 +1009,7 @@ Il metodo servirà poi per `finished`
 
 ---
 
-![](https://fondinfo.github.io/images/fun/matryoshka.png)
+![](/images/fun/matryoshka.png)
 # 8.2 Somma ricorsiva di cifre
 
 - Funzione *ricorsiva* `sum_digits`
@@ -1025,7 +1025,7 @@ Il metodo servirà poi per `finished`
 
 ---
 
-![](http://fondinfo.github.io/images/misc/numbers.png)
+![](/images/misc/numbers.png)
 # 8.3 Cifra di controllo
 
 - Funzione `is_valid(digits)`
@@ -1047,7 +1047,7 @@ Utile: `enumerate` e `reversed`, per avere a disposizione cifra e posizione
 
 ---
 
-![large](https://fondinfo.github.io/images/fun/sin-cos.png) ![](https://fondinfo.github.io/images/misc/interpolation.svg)
+![large](/images/fun/sin-cos.png) ![](/images/misc/interpolation.svg)
 # 8.4 Classe FastSin
 
 - Classe `FastSin`
@@ -1067,7 +1067,7 @@ Utile: `enumerate` e `reversed`, per avere a disposizione cifra e posizione
 
 ---
 
-![](https://fondinfo.github.io/images/games/minesweeper.svg)
+![](/images/games/minesweeper.svg)
 # 8.5 Mines
 
 - Chiedere all'utente numeri $w, h, n$
@@ -1100,7 +1100,7 @@ Saranno accettate solo le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/draw/rec-cross.svg)
+![](/images/draw/rec-cross.svg)
 # 8.7 Quadrati a croce
 
 - Funzione *ricorsiva* `rec_squares`
@@ -1124,7 +1124,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/games/nurikabe.svg)
+![](/images/games/nurikabe.svg)
 # 8.8 Nurikabe, regole [P2]
 
 - Metodo `finished`: vero solo se tutte e 4 le regole sono rispettate
@@ -1140,7 +1140,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/games/nurikabe.svg)
+![](/images/games/nurikabe.svg)
 # 8.9 Nurikabe, automatismi [P2]
 
 - *“Isola marcata”* : numero e marcature • adiacenti
@@ -1230,7 +1230,7 @@ Usare una lista semplice: cella $(x, y)$ in posizione $x + y \cdot w$
 
 ---
 
-![](https://fondinfo.github.io/images/fun/matryoshka.png)
+![](/images/fun/matryoshka.png)
 # 9.4 Liste annidate, più lunga
 
 - Definire una funzione *ricorsiva* `find_max`
@@ -1244,7 +1244,7 @@ Usare una lista semplice: cella $(x, y)$ in posizione $x + y \cdot w$
 
 ---
 
-![](https://fondinfo.github.io/images/repr/file-system.svg)
+![](/images/repr/file-system.svg)
 # 9.5 Profondità albero
 
 - Partire dall'albero di documenti e cartelle
@@ -1263,7 +1263,7 @@ Usare una lista semplice: cella $(x, y)$ in posizione $x + y \cdot w$
 
 ---
 
-![](https://fondinfo.github.io/images/draw/sierpinski-carpet.svg)
+![](/images/draw/sierpinski-carpet.svg)
 
 # 9.6 Tappeto di Sierpinski
 
@@ -1303,7 +1303,7 @@ Saranno accettate solo le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/misc/dead-end.jpg)
+![](/images/misc/dead-end.jpg)
 # 9.8 Nurikabe, vicolo cieco [P2]
 
 - Metodo booleano `wrong`, senza parametri
@@ -1323,7 +1323,7 @@ Saranno accettate solo le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/games/nurikabe.svg)
+![](/images/games/nurikabe.svg)
 # 9.9 Nurikabe, test [P2]
 
 - Creare degli *unit test* per il gioco Nurikabe
@@ -1349,7 +1349,7 @@ Saranno accettate solo le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/misc/catbus.png) Was it a car or a cat I saw?
+![](/images/misc/catbus.png) Was it a car or a cat I saw?
 
 # 10.1 Palindromo, con indice
 
@@ -1374,7 +1374,7 @@ Saranno accettate solo le soluzioni ricorsive
 
 ---
 
-![](https://fondinfo.github.io/images/draw/rot-squares.svg)
+![](/images/draw/rot-squares.svg)
 # 10.3 Quadrati inscritti
 
 - Funzione *ricorsiva* `inscribed`: lista $pts$ dei 4 vertici (tuple), livello $i$
@@ -1449,7 +1449,7 @@ Attenzione: la lista vuota è un risultato valido, da distinguere da `None`
 
 ---
 
-![](https://fondinfo.github.io/images/misc/artificial-intelligence.png)
+![](/images/misc/artificial-intelligence.png)
 # 10.7 Nurikabe, suggerimenti [P2]
 
 - Cercare automaticamente la prossima mossa

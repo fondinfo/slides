@@ -50,7 +50,7 @@ printf("%8.3f\n", 3.14159);      //    3.142
 
 ---
 
-![](http://fondinfo.github.io/images/fun/times-table.svg)
+![](/images/fun/times-table.svg)
 # 🧪 Tavola pitagorica
 
 ``` c
@@ -121,7 +121,7 @@ Risposta: tra poche slide
 
 ---
 
-![large](http://fondinfo.github.io/images/scipy/c-array-array.svg)
+![large](/images/scipy/c-array-array.svg)
 # ⭐ Matrici
 
 ``` c
@@ -145,7 +145,7 @@ for (int y = 0; y < ROWS; y++) {
 
 ---
 
-![large](http://fondinfo.github.io/images/sys/pointer.svg)
+![large](/images/sys/pointer.svg)
 # 💡 La memoria ha indirizzi
 
 - Memoria: sequenza di celle *numerate*
@@ -742,7 +742,7 @@ clean:
 
 ---
 
-![](http://fondinfo.github.io/images/fun/dynamic-array.svg)
+![](/images/fun/dynamic-array.svg)
 # 💡 Memoria dinamica (heap)
 
 - **Stack** (*memoria automatica*): variabili locali, create alla chiamata e liberate al `return`
@@ -834,7 +834,7 @@ list_free(&nums);
 
 ---
 
-![](http://fondinfo.github.io/images/misc/bingo-balls.png)
+![](/images/misc/bingo-balls.png)
 # Numero segreto
 
 - Generare un numero casuale tra 1 e 90
@@ -846,7 +846,7 @@ list_free(&nums);
 
 ---
 
-![](http://fondinfo.github.io/images/fun/times-table.svg)
+![](/images/fun/times-table.svg)
 # Tavola pitagorica allineata
 
 - Chiedere all'utente la dimensione $n$
@@ -857,7 +857,7 @@ list_free(&nums);
 
 ---
 
-![](http://fondinfo.github.io/images/algo/calc.svg)
+![](/images/algo/calc.svg)
 # Calcolatrice
 
 - Leggere un'operazione nella forma `a op b`
@@ -869,7 +869,7 @@ list_free(&nums);
 
 ---
 
-![](http://fondinfo.github.io/images/games/climbing.svg)
+![](/images/games/climbing.svg)
 # Free climbing
 
 - Gara tra due arrampicatori, in forma testuale

@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/sys/hatred-pc.png)
+![](/images/sys/hatred-pc.png)
 # Operating Systems
 ## Introduction to Computer Science
 
 ---
 
-![](http://fondinfo.github.io/images/sys/opsys.svg)
+![](/images/sys/opsys.svg)
 # Operating System
 
 - Automatically started on power-on
@@ -17,7 +17,7 @@
 
 # Onion Operating System
 
-![large](http://fondinfo.github.io/images/sys/onion.svg)
+![large](/images/sys/onion.svg)
 
 ---
 
@@ -35,7 +35,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/sys/process-lifecycle.svg)
+![large](/images/sys/process-lifecycle.svg)
 # Scheduling
 
 - Single CPU: no real parallelism (at any given moment, only one process in execution)
@@ -47,7 +47,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/sys/threads.svg)
+![](/images/sys/threads.svg)
 # Execution Threads
 
 - Smallest unit of instructions that can be scheduled by the OS
@@ -58,7 +58,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/sys/deadlock.svg) Deadlock
+![](/images/sys/deadlock.svg) Deadlock
 # Parallelism and Concurrency
 
 - Parallelism
@@ -77,7 +77,7 @@
     - Management of primary/secondary memory hierarchy
     - Frees program (and programmer) from physical memory size
 
-![large](http://fondinfo.github.io/images/sys/mem-architecture.svg)
+![large](/images/sys/mem-architecture.svg)
 
 ---
 
@@ -95,7 +95,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/sys/peripherals.svg)
+![](/images/sys/peripherals.svg)
 # Peripheral Management
 
 - High-level I/O procedures for interaction between programs and peripherals
@@ -109,7 +109,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/games/indexup.svg)
+![](/images/games/indexup.svg)
 # Interrupt
 
 - A mechanism is needed to:
@@ -123,7 +123,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/repr/file-system.svg)
+![](/images/repr/file-system.svg)
 # Other functionalities
 
 - **File system**: logical organization of data into tree structures

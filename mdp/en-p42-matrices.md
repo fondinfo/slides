@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/misc/tic-tac-toe.svg)
+![](/images/misc/tic-tac-toe.svg)
 # Matrices
 ## Introduction to Programming
 
 ---
 
-![large](http://fondinfo.github.io/images/repr/matrix.svg)
+![large](/images/repr/matrix.svg)
 # ⭐ Matrix in a single list
 
 - Rows concatenated into a single list
@@ -208,7 +208,7 @@ def console_play(game: BoardGame):
 
 ---
 
-![](http://fondinfo.github.io/images/qt/fifteen-puzzle.jpg)
+![](/images/qt/fifteen-puzzle.jpg)
 # 🧪 Fifteen - Constructor
 
 ``` py
@@ -279,7 +279,7 @@ class Fifteen(BoardGame):
 
 ---
 
-![](http://fondinfo.github.io/images/fun/cassette-tape.png)
+![](/images/fun/cassette-tape.png)
 # 💡️ Stream
 
 - Abstraction for information flows
@@ -297,7 +297,7 @@ class Fifteen(BoardGame):
 
 ---
 
-![](http://fondinfo.github.io/images/hist/typewriter.png)
+![](/images/hist/typewriter.png)
 # ⭐ Writing to file
 
 - Function **`open`** to access a (text) file
@@ -315,7 +315,7 @@ with open("squares.txt", "w") as squares:
 
 ---
 
-![](http://fondinfo.github.io/images/fun/shopping-list.png)
+![](/images/fun/shopping-list.png)
 # ⭐ File reading loop
 
 - Open file for reading with **`open`**
@@ -430,7 +430,7 @@ print("The square is", x ** 2)
 
 ---
 
-![](http://fondinfo.github.io/images/fun/tape-pencil.png)
+![](/images/fun/tape-pencil.png)
 # 🥷 File errors
 
 - For a `try`, various `except` blocks are possible
@@ -522,7 +522,7 @@ In each position, calculate the character to display: `x * ROWS + y`...
 
 ---
 
-![](http://fondinfo.github.io/images/repr/neighborhood4.svg)
+![](/images/repr/neighborhood4.svg)
 # Smooth function
 
 - Write a `smooth` function
@@ -541,7 +541,7 @@ In each position, calculate the character to display: `x * ROWS + y`...
 
 ---
 
-![](http://fondinfo.github.io/images/repr/matrix-spiral.svg)
+![](/images/repr/matrix-spiral.svg)
 # Spiral
 
 - Write a function to fill a square (or rectangular) matrix with increasing numbers
@@ -562,7 +562,7 @@ In general: `(x', y') = (x⋅cos(θ) - y⋅sin(θ), x⋅sin(θ) + y⋅cos(θ))`
 
 ---
 
-![](http://fondinfo.github.io/images/games/lightsout.svg)
+![](/images/games/lightsout.svg)
 # Lights out
 
 - Game based on a grid of lights
@@ -579,7 +579,7 @@ In general: `(x', y') = (x⋅cos(θ) - y⋅sin(θ), x⋅sin(θ) + y⋅cos(θ))`
 
 ---
 
-![](http://fondinfo.github.io/images/games/ogre.svg)
+![](/images/games/ogre.svg)
 # The monster's room
 
 - `BoardGame` game on a $w×h$ matrix
@@ -609,7 +609,7 @@ Bishops move any number of steps diagonally
 
 ---
 
-![](http://fondinfo.github.io/images/misc/resistors.png) $$R_{ser} = \sum_i R_i$$ $$\frac{1}{R_{par}} = \sum_i \frac{1}{R_i}$$
+![](/images/misc/resistors.png) $$R_{ser} = \sum_i R_i$$ $$\frac{1}{R_{par}} = \sum_i \frac{1}{R_i}$$
 # Resistors from file
 
 - Read a sequence of electrical resistance values from a file
@@ -618,7 +618,7 @@ Bishops move any number of steps diagonally
 
 ---
 
-![](http://fondinfo.github.io/images/misc/histogram.svg)
+![](/images/misc/histogram.svg)
 # Sequence of values
 
 - Ask the user for a file name
@@ -628,7 +628,7 @@ Bishops move any number of steps diagonally
 
 ---
 
-![](http://fondinfo.github.io/images/misc/merge-sign.png)
+![](/images/misc/merge-sign.png)
 # Merge
 
 - Two text files contain sequences of numbers
@@ -666,7 +666,7 @@ Do not extract a new value from a stream, if the previous one has not yet been w
 
 ---
 
-![](http://fondinfo.github.io/images/misc/pac-man.png)
+![](/images/misc/pac-man.png)
 # Maps for Pac-Man
 
 - `PacMan` class from `Turtle` of `bounce` example

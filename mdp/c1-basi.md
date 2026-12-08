@@ -7,7 +7,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/hist/thompson-ritchie.jpg)
+![](/images/hist/thompson-ritchie.jpg)
 # 💡 Python e C a confronto
 
 | | Python | C |
@@ -23,7 +23,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/algo/helloworld.png)
+![](/images/algo/helloworld.png)
 # 🧪 Il primo programma
 
 ``` c
@@ -68,7 +68,7 @@ gcc -S hello.c    # up to assembly
 gcc -c hello.c    # up to hello.o
 ```
 
-![](http://fondinfo.github.io/images/dev/build.svg)
+![](/images/dev/build.svg)
 
 ---
 
@@ -121,7 +121,7 @@ hello.c:5:5: error: expected ';' before 'return'
 
 ---
 
-![](http://fondinfo.github.io/images/algo/pizza-boxes.svg)
+![](/images/algo/pizza-boxes.svg)
 # ⭐ Tipi di dato
 
 - **`int`**: interi (tipicamente 32 bit)
@@ -142,7 +142,7 @@ char c = 'A';
 
 ---
 
-![](http://fondinfo.github.io/images/repr/twos-compl.svg)
+![](/images/repr/twos-compl.svg)
 # ⚠️ Gli interi non sono infiniti
 
 ``` c
@@ -240,7 +240,7 @@ printf("%f\n", 42);     // ???
 
 ---
 
-![](http://fondinfo.github.io/images/misc/perfect-squares.svg)
+![](/images/misc/perfect-squares.svg)
 # ⭐ scanf
 
 ``` c
@@ -290,7 +290,7 @@ printf("Sum: %d\n", total);
 
 ---
 
-![](http://fondinfo.github.io/images/misc/dice.png)
+![](/images/misc/dice.png)
 # ⭐ Numeri casuali
 
 ``` c
@@ -317,7 +317,7 @@ int main(void) {
 
 ---
 
-![](http://fondinfo.github.io/images/algo/words.svg)
+![](/images/algo/words.svg)
 # ⭐ if / else
 
 ``` c
@@ -364,7 +364,7 @@ if (0 <= x <= 10) { }           // always true!
 
 ---
 
-![](http://fondinfo.github.io/images/algo/count.svg)
+![](/images/algo/count.svg)
 # ⭐ Cicli for e while
 
 ``` c
@@ -384,7 +384,7 @@ while (count <= n) {
 
 ---
 
-![](http://fondinfo.github.io/images/fun/juicer.svg)
+![](/images/fun/juicer.svg)
 # ⭐ Definire una funzione
 
 ``` c

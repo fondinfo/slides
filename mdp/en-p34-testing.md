@@ -1,4 +1,4 @@
-![](http://fondinfo.github.io/images/dev/bug-feature.png)
+![](/images/dev/bug-feature.png)
 # Software Development
 ## Introduction to Programming
 
@@ -15,7 +15,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/v-model.svg)
+![large](/images/dev/v-model.svg)
 # ⭐ Test Classification
 
 - Types of tests
@@ -75,7 +75,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/flow-chart.png)
+![large](/images/dev/flow-chart.png)
 # 🛠️ Flow Diagram
 
 ``` py
@@ -96,7 +96,7 @@ def f():
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/flow-graph.png)
+![large](/images/dev/flow-graph.png)
 # ⭐ Flow Graph
 
 - From flow diagram, small abstraction
@@ -116,7 +116,7 @@ def f():
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/black-box.svg)
+![large](/images/dev/black-box.svg)
 # ⭐ Black box testing
 
 - White-box testing:
@@ -295,7 +295,7 @@ class ParamBallTest(unittest.TestCase):
 
 ---
 
-![](http://fondinfo.github.io/images/oop/strawman.png)
+![](/images/oop/strawman.png)
 # 🧪 Mock Object
 
 - *Unit test*: test *only one object* at a time

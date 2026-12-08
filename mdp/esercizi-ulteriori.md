@@ -3,7 +3,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/misc/perfect-squares.svg)
+![](/images/misc/perfect-squares.svg)
 # Quadrato perfetto
 
 - Chiedere all'utente un numero intero
@@ -17,7 +17,7 @@ Naturalmente, senza usare `math.sqrt`
 
 ---
 
-![](http://fondinfo.github.io/images/draw/green-col.svg)
+![](/images/draw/green-col.svg)
 # Quadrati in colonna
 
 - Chiedere all'utente un numero `n`
@@ -32,7 +32,7 @@ Naturalmente, senza usare `math.sqrt`
 ---
 
 
-![](http://fondinfo.github.io/images/draw/spiral-circles.svg)
+![](/images/draw/spiral-circles.svg)
 # 🥷 Percorso a spirale
 
 - Mostrare un cerchio in movimento

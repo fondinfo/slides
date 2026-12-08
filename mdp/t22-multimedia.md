@@ -1,16 +1,16 @@
 
-![](http://fondinfo.github.io/images/repr/binary-hacker.jpg)
+![](/images/repr/binary-hacker.jpg)
 # Multimedia
 ## Introduzione all'informatica <br> Michele Tomaiuolo @ Ingegneria UniPR
 
 ---
 
-![](http://fondinfo.github.io/images/repr/guybrush.png)
+![](/images/repr/guybrush.png)
 # Immagini
 
 ---
 
-![](http://fondinfo.github.io/images/repr/rgb-raster.png)
+![](/images/repr/rgb-raster.png)
 # ⭐ Immagini raster
 
 - *Digitalizzazione* : da immagine a sequenza binaria
@@ -27,7 +27,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/repr/spectral-sensitivity.svg) ![](http://fondinfo.github.io/images/repr/additive-color.svg) Rosso, verde, blu + <br> Ciano, magenta, giallo
+![](/images/repr/spectral-sensitivity.svg) ![](/images/repr/additive-color.svg) Rosso, verde, blu + <br> Ciano, magenta, giallo
 # 🔬 Modelli di colore
 
 - Occhio sensibile a variaz. luminosità
@@ -66,7 +66,7 @@
 
 ---
 
-![small](http://fondinfo.github.io/images/repr/bmp-header.jpg)
+![small](/images/repr/bmp-header.jpg)
 # 🧪 Formato BMP
 
 ``` text
@@ -89,16 +89,16 @@ Palette (RGBQUAD)
 
 ---
 
-![small](http://fondinfo.github.io/images/repr/redbrick-grid.png)
+![small](/images/repr/redbrick-grid.png)
 [http://fondinfo.github.io/ <br> data/redbrick.bmp](http://fondinfo.github.io/data/redbrick.bmp)
 # 🧪 Es. Redbrick.BMP
 
-![](http://fondinfo.github.io/images/repr/redbrick-dump.svg)
+![](/images/repr/redbrick-dump.svg)
 
 ---
 
-![small](http://fondinfo.github.io/images/repr/redbrick-grid.png)
-![small](http://fondinfo.github.io/images/repr/redbrick-palette.svg)
+![small](/images/repr/redbrick-grid.png)
+![small](/images/repr/redbrick-palette.svg)
 # ⭐ Dimensione dei BMP
 
 ```
@@ -169,7 +169,7 @@ for y, row in enumerate(reversed(image)):
 
 ---
 
-![](http://fondinfo.github.io/images/repr/vector-example.svg)
+![](/images/repr/vector-example.svg)
 # 💡️ Grafica vettoriale
 
 - Immagine: insieme di primitive geometriche
@@ -201,7 +201,7 @@ for y, row in enumerate(reversed(image)):
 
 ---
 
-![](http://fondinfo.github.io/images/repr/svg-example.svg)
+![](/images/repr/svg-example.svg)
 # 🧪 Esempio di file SVG
 
 ``` svg
@@ -228,12 +228,12 @@ for y, row in enumerate(reversed(image)):
 ---
 
 
-![](http://fondinfo.github.io/images/repr/multimedia.png)
+![](/images/repr/multimedia.png)
 # Audio digitale
 
 ---
 
-![](http://fondinfo.github.io/images/repr/sampled-signal.svg) ![](http://fondinfo.github.io/images/repr/digital-signal.svg)
+![](/images/repr/sampled-signal.svg) ![](/images/repr/digital-signal.svg)
 # ⭐ Audio digitale
 
 - Suono: onde di compressione e rarefazione dell'aria
@@ -275,18 +275,18 @@ $$44 + duration \cdot ByteRate$$
 
 # 🧪 Formato WAV
 
-![large](http://fondinfo.github.io/images/repr/wav-format.png)
+![large](/images/repr/wav-format.png)
 
 ---
 
 # 🧪 Esempio di file WAV
 
-![large](http://fondinfo.github.io/images/repr/wav-bytes.svg)
+![large](/images/repr/wav-bytes.svg)
 
 ---
 
 
-![](http://fondinfo.github.io/images/repr/document-struct.png)
+![](/images/repr/document-struct.png)
 # Documenti strutturati
 
 ---
@@ -316,7 +316,7 @@ $$44 + duration \cdot ByteRate$$
 
 ---
 
-![](http://fondinfo.github.io/images/repr/w3c-keys.jpg)
+![](/images/repr/w3c-keys.jpg)
 # ⭐ HyperText Markup Language
 
 - Documenti *strutturati* *ipertestuali*
@@ -341,7 +341,7 @@ $$44 + duration \cdot ByteRate$$
 
 # ⭐ Anatomia di una pagina
 
-![large](http://fondinfo.github.io/images/repr/html-page.svg)
+![large](/images/repr/html-page.svg)
 
 ---
 
@@ -370,7 +370,7 @@ $$44 + duration \cdot ByteRate$$
 
 ---
 
-![](http://fondinfo.github.io/images/repr/html5-logo.svg)
+![](/images/repr/html5-logo.svg)
 # 🧪 Html 5
 
 - Nuovi elementi di struttura di Html 5
@@ -390,7 +390,7 @@ $$44 + duration \cdot ByteRate$$
 
 ---
 
-![large](http://fondinfo.github.io/images/sys/globe.jpg)
+![large](/images/sys/globe.jpg)
 # 🔬 The World Wide Web
 
 - *WWW* ≈ HTML + URL + HTTP
@@ -400,4 +400,4 @@ $$44 + duration \cdot ByteRate$$
     - Riferimento a una risorsa in rete
     - Per HTTP, include: host; porta (80); percorso; query (dopo `?`); *id* frammento (dopo `#`)
 
-![](http://fondinfo.github.io/images/repr/uri-diagram.svg)
+![](/images/repr/uri-diagram.svg)

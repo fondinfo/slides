@@ -1,11 +1,11 @@
 
-![](http://fondinfo.github.io/images/comp/attack.svg)
+![](/images/comp/attack.svg)
 # Grammatiche
 ## Introduzione all'informatica <br> Michele Tomaiuolo @ Ingegneria UniPR
 
 ---
 
-![](http://fondinfo.github.io/images/hist/chomsky.png) Noam Chomsky nel 2017
+![](/images/hist/chomsky.png) Noam Chomsky nel 2017
 # 💡️ Grammatiche di Chomsky
 
 - Grammatica `$G := <V_t, V_n, P, S>$`
@@ -30,7 +30,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/grammar11.svg)
+![large](/images/comp/grammar11.svg)
 # ⭐ Albero delle frasi
 
 - La radice dell'albero è l'*assioma*
@@ -43,7 +43,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/grammar12.svg)
+![large](/images/comp/grammar12.svg)
 # ⭐ Grammatica equivalente
 
 
@@ -88,7 +88,7 @@ Vedremo che $P_3$ rende la grammatica di tipo 0, RE
 
 ---
 
-![](http://fondinfo.github.io/images/comp/two-face.png)
+![](/images/comp/two-face.png)
 # 🧪 Parsing e ambiguità
 
 - **Parsing**: trovare le produzioni che generano una certa stringa
@@ -108,7 +108,7 @@ Vedremo che $P_3$ rende la grammatica di tipo 0, RE
     - `$E \to E + E | E * E | ( E ) | N$`
     - $N \to D N | D$ <br> $D \to 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9$
 
-![](http://fondinfo.github.io/images/comp/ambiguity.svg)
+![](/images/comp/ambiguity.svg)
 
 ---
 
@@ -129,7 +129,7 @@ Vedremo che $P_3$ rende la grammatica di tipo 0, RE
 
 ---
 
-![](http://fondinfo.github.io/images/comp/hierarchy.svg)
+![](/images/comp/hierarchy.svg)
 # ⭐ Classificazione di Chomsky
 
 - **Tipo 0**: grammatiche **RE**, *ricorsivam. enumerabili*
@@ -222,7 +222,7 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 
 ---
 
-![](http://fondinfo.github.io/images/comp/pumping-lemma-3.svg)
+![](/images/comp/pumping-lemma-3.svg)
 # 🥷 Pumping lemma REG
 
 - Formalmente, $\forall L$ regolare...
@@ -239,7 +239,7 @@ Esempio con $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![](http://fondinfo.github.io/images/comp/pumping-lemma-2.svg)
+![](/images/comp/pumping-lemma-2.svg)
 # 🥷 Pumping lemma CF
 
 - Formalmente, $\forall L$ non contestuale...
@@ -277,7 +277,7 @@ Esempio con $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/syntax-diagrams.png)
+![large](/images/dev/syntax-diagrams.png)
 # ⭐ Sintassi
 
 - Insieme di regole formali per scrivere *frasi* ben formate (programmi) in un certo linguaggio
@@ -316,7 +316,7 @@ Esempio con $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/compiler.svg)
+![large](/images/dev/compiler.svg)
 # ⭐ Architettura compilatore
 
 - Traduttore, spesso modulare
@@ -331,7 +331,7 @@ Esempio con $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/ast-euclid.svg)
+![large](/images/dev/ast-euclid.svg)
 # 🧪 Es. albero sintattico
 
 - Analisi *sintattica*: regole grammaticali di derivazione del sorgente
@@ -364,7 +364,7 @@ Algoritmo di Euclide per MCD
 - Programmi **interpretati**: applicati i 3 passi...
     - In sequenza, su ogni istruzione; a tempo di esecuzione
 
-![](http://fondinfo.github.io/images/dev/build.svg)
+![](/images/dev/build.svg)
 
 ---
 
@@ -383,7 +383,7 @@ Algoritmo di Euclide per MCD
 
 ---
 
-![](http://fondinfo.github.io/images/dev/relocation.png)
+![](/images/dev/relocation.png)
 # 🥷 Caricamento
 
 - Il **loader** carica in memoria un programma
@@ -410,7 +410,7 @@ Algoritmo di Euclide per MCD
 
 ---
 
-![](http://fondinfo.github.io/images/dev/garbage-truck.svg)
+![](/images/dev/garbage-truck.svg)
 # 🥷 Sistemi di garbage collection
 
 - Restituzione automatica della memoria
@@ -448,7 +448,7 @@ Algoritmo di Euclide per MCD
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/assembly.png)
+![large](/images/dev/assembly.png)
 # 💡️ Linguaggi di basso livello
 
 - Più orientati alla macchina che ai problemi da trattare
@@ -475,7 +475,7 @@ Algoritmo di Euclide per MCD
 
 # 💡️ Storia dei linguaggi
 
-![large](http://fondinfo.github.io/images/dev/languages-timeline.svg)
+![large](/images/dev/languages-timeline.svg)
 
 >
 
@@ -489,10 +489,10 @@ Algoritmo di Euclide per MCD
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/lang-spectrum.png)
+![large](/images/dev/lang-spectrum.png)
 # 💡️ The Top 10
 
-![](http://fondinfo.github.io/images/dev/lang-rank.png)
+![](/images/dev/lang-rank.png)
 
 >
 

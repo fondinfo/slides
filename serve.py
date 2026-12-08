@@ -3,9 +3,19 @@ import os, sys, webbrowser, http.server as hs, socketserver as ss
 
 class SimpleHTTPRequestHandler(hs.SimpleHTTPRequestHandler):
 
+    def translate_path(self, path):
+        local = super().translate_path(path)
+        clean = path.split("?", 1)[0]
+        if not os.path.exists(local) and clean.startswith("/images/"):
+            alt = os.path.abspath(os.path.join("..", clean.lstrip("/")))
+            if os.path.exists(alt):
+                return alt
+        return local
+
     def do_GET(self):
-        if not os.path.exists("." + os.sep + self.path):
-            self.path = '404.html'
+        clean = self.path.split("?", 1)[0]
+        if not os.path.exists(self.translate_path(clean)):
+            self.path = "/404.html"
         super().do_GET()
             
 # open tmp.html in the default browser

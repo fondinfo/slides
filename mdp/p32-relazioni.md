@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/oop/lego-blocks.png)
+![](/images/oop/lego-blocks.png)
 # Relazioni
 ## Introduzione alla programmazione
 
 ---
 
-![](http://fondinfo.github.io/images/oop/ball-arena.svg)
+![](/images/oop/ball-arena.svg)
 # 💡️ Composizione
 
 - Associazione **has-a**, **part-of** tra oggetti
@@ -28,7 +28,7 @@ arena.tick()
 
 ---
 
-![large](http://fondinfo.github.io/images/oop/carnivora.png)
+![large](/images/oop/carnivora.png)
 # 💡️ Relazione is-a
 
 - **Classificazione**, es. in biologia
@@ -43,7 +43,7 @@ arena.tick()
 
 ---
 
-![large](http://fondinfo.github.io/images/oop/animals.png)
+![large](/images/oop/animals.png)
 # 🧪 Fattoria parlante
 
 - Noi definiremo una *classe base* come **interfaccia astratta**
@@ -63,7 +63,7 @@ class Animal:
 
 ---
 
-![large](http://fondinfo.github.io/images/oop/farm.svg)
+![large](/images/oop/farm.svg)
 # 🧪 Classi concrete
 
 ``` py
@@ -84,7 +84,7 @@ class Cat(Animal):
 
 ---
 
-![large](http://fondinfo.github.io/images/oop/peppa.png)
+![large](/images/oop/peppa.png)
 # 🧪 Lista di oggetti
 
 ``` py
@@ -108,7 +108,7 @@ I am George Pig. I say: OINK!
 
 ---
 
-![](http://fondinfo.github.io/images/oop/actor.svg)
+![](/images/oop/actor.svg)
 # ⭐ Interfaccia dei personaggi
 
 - `Actor`: *interfaccia astratta*
@@ -176,7 +176,7 @@ class Ghost(Actor):  # ...
 
 ---
 
-![](http://fondinfo.github.io/images/oop/actors.svg)
+![](/images/oop/actors.svg)
 # 💡️ Sostituzione
 
 ``` py
@@ -202,7 +202,7 @@ https://en.wikipedia.org/wiki/Liskov_substitution_principle
 
 ---
 
-![](http://fondinfo.github.io/images/oop/bounce.png)
+![](/images/oop/bounce.png)
 # 🧪 Animazione dei rimbalzi
 
 ``` py
@@ -244,7 +244,7 @@ class Turtle(Actor): # ...
 
 ---
 
-![](http://fondinfo.github.io/images/oop/collision.svg) ![](http://fondinfo.github.io/images/oop/reflection.png)
+![](/images/oop/collision.svg) ![](/images/oop/reflection.png)
 # 🧪 Collisioni
 
 - Molti algoritmi di *collision detection*
@@ -275,7 +275,7 @@ class Turtle(Actor):
 
 ---
 
-![](http://fondinfo.github.io/images/oop/bounce.png)
+![](/images/oop/bounce.png)
 # Bounce, gioco e GUI
 
 - `BounceGame` : sottoclasse di `Arena` per gestire il gioco *Bounce*
@@ -309,7 +309,7 @@ class Turtle(Actor):
 
 ---
 
-![](http://fondinfo.github.io/images/misc/triangle-notations.svg)
+![](/images/misc/triangle-notations.svg)
 # Classificazione dei triangoli
 
 - Usare e arricchire classi `Point` e `LineSegment` di es. precedente
@@ -322,7 +322,7 @@ class Turtle(Actor):
 
 ---
 
-![](http://fondinfo.github.io/images/misc/frogger.png)
+![](/images/misc/frogger.png)
 # Rana nell'arena
 
 - Rendere la classe `Vehicle` un `Actor`
@@ -338,7 +338,7 @@ class Turtle(Actor):
 ---
 
 
-![](http://fondinfo.github.io/images/misc/frogger.png)
+![](/images/misc/frogger.png)
 # Rana nell'arena
 
 - Rendere la classe `Vehicle` un `Actor` (✶)
@@ -356,7 +356,7 @@ class Turtle(Actor):
 
 ---
 
-![](http://fondinfo.github.io/images/games/anim-raft.svg)
+![](/images/games/anim-raft.svg)
 # Rana sui tronchi
 
 - Rana deve attraversare fiume percorso da tronchi
@@ -369,7 +369,7 @@ class Turtle(Actor):
 
 ---
 
-![](http://fondinfo.github.io/images/games/pacman.svg)
+![](/images/games/pacman.svg)
 # Pac-Man
 
 - Muri sempre in posizioni multiple di $8$
@@ -383,7 +383,7 @@ class Turtle(Actor):
 
 ---
 
-![](http://fondinfo.github.io/images/misc/super-mario.jpg)
+![](/images/misc/super-mario.jpg)
 # Super Mario
 
 - Classe `Mario` da `Turtle` dell'es. “*bounce*”
@@ -397,7 +397,7 @@ class Turtle(Actor):
 
 ---
 
-![](http://fondinfo.github.io/images/games/viewport.svg)
+![](/images/games/viewport.svg)
 # Scroll della vista
 
 - Arena con palline prese da esempio “*bounce*”
@@ -410,7 +410,7 @@ class Turtle(Actor):
 
 ---
 
-![](http://fondinfo.github.io/images/games/climbing.svg)
+![](/images/games/climbing.svg)
 # Free climbing
 
 - Continuare esercizi su free climbing da capitoli precedenti

@@ -1,15 +1,15 @@
-![](http://fondinfo.github.io/images/fun/hanoi-tower.png)
+![](/images/fun/hanoi-tower.png)
 # Mathematical Logic
 ## Introduction to Computer Science <br> Michele Tomaiolo @ Engineering UniPR
 
 ---
 
-![](http://fondinfo.github.io/images/repr/hair-logic.svg)
+![](/images/repr/hair-logic.svg)
 # Boolean Algebra
 
 ---
 
-![](http://fondinfo.github.io/images/hist/boole.jpg) George Boole, 1815-1864
+![](/images/hist/boole.jpg) George Boole, 1815-1864
 # 💡️ Boolean Algebra
 
 - Boolean algebra is a formalism that operates on variables (called *Boolean variables*)
@@ -249,7 +249,7 @@ big_enough = radius > 50  # rhs expression holds the value, already
 
 ---
 
-![](http://fondinfo.github.io/images/repr/logical-problem.png)
+![](/images/repr/logical-problem.png)
 # 💡️ Logical Connectives
 
 - In logic, Boolean operators to *link* propositions into a more complex form
@@ -489,7 +489,7 @@ $P$ | $Q$ | $P \implies Q$ | $\lnot Q$ | $\lnot P$ | $\lnot Q \implies \lnot P$
 
 ---
 
-![](http://fondinfo.github.io/images/hist/plato-aristotle.jpg) Plato and Aristotle <br> ~350 BC
+![](/images/hist/plato-aristotle.jpg) Plato and Aristotle <br> ~350 BC
 # 🧪 Aristotelian Syllogisms
 
 - Modus ponens with quantifiers
@@ -533,7 +533,7 @@ De Morgan   | $(A \cap B)' = A' \cup B'$ | $\lnot (P \land Q) \equiv \lnot P \lo
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/domino.svg)
+![large](/images/comp/domino.svg)
 # ⭐ Principle of Induction
 
 - Let $P(n)$ be a predicate defined on $ℕ$, such that:
@@ -565,7 +565,7 @@ Some predicates are defined starting from a given $k$, rather than from 1
 
 ---
 
-![large](http://fondinfo.github.io/images/fun/hanoi.svg)
+![large](/images/fun/hanoi.svg)
 # 🧪 Example, Tower of Hanoi
 
 - *Rule 1*: Move only one disk at a time
@@ -583,7 +583,7 @@ Some predicates are defined starting from a given $k$, rather than from 1
 
 ---
 
-![](http://fondinfo.github.io/images/repr/homer-genius.png)
+![](/images/repr/homer-genius.png)
 # ⚠️ Incorrect Syllogisms and Quiz
 
 - *Major premise*: “All geniuses are absent-minded”

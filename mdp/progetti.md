@@ -1,10 +1,10 @@
-![](https://fondinfo.github.io/images/dev/theory-practice.png)
+![](/images/dev/theory-practice.png)
 # Esempi di progetti
 ## Informatica e lab di programmazione<br> Michele Tomaiuolo @ Ingegneria UniPR
 
 ---
 
-![](https://fondinfo.github.io/images/games/ghosts-goblins.png)
+![](/images/games/ghosts-goblins.png)
 # Ghosts 'N Goblins
 
 - **Arthur** : Salta sulle *piattaforme* e sulle *lapidi* ; si arrampica sulle *scale* ; lancia *fiaccole*
@@ -19,7 +19,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/games/bomberman.png)
+![](/images/games/bomberman.png)
 # Bomberman
 
 - **Ballom**
@@ -42,7 +42,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/pengo.png)
+![](/images/misc/pengo.png)
 # Pengo
 
 - **SnoBee** si muovono casualmente
@@ -60,7 +60,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/pac-man.png)
+![](/images/misc/pac-man.png)
 # Pac-Man
 
 - **Pac-Man**
@@ -77,7 +77,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/super-mario.jpg)
+![](/images/misc/super-mario.jpg)
 # Super Mario
 
 - **Mario**: guidato dal giocatore
@@ -94,7 +94,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/bubble-bobble.png)
+![](/images/misc/bubble-bobble.png)
 # Bubble Bobble
 
 - **Draghetto**: guidato dal giocatore
@@ -111,7 +111,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/moon-patrol.png)
+![](/images/misc/moon-patrol.png)
 # Moon Patrol
 
 - Animazione in *parallasse* degli sfondi
@@ -122,7 +122,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/frogger.png)
+![](/images/misc/frogger.png)
 # Frogger
 
 - **Rana** guidata dall'utente, salta in 4 direzioni: ↕ ↔
@@ -139,7 +139,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/invaders.png)
+![](/images/misc/invaders.png)
 # Space invaders
 
 - **Cannone**: l'utente lo sposta in orizzontale; spara verso l'alto, contro gli alieni
@@ -148,7 +148,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/donkey-kong.png)
+![](/images/misc/donkey-kong.png)
 # Donkey Kong
 
 - **Mario** : guidato dall'utente, cade se non è su una piattaforma
@@ -158,7 +158,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/snake.png)
+![](/images/misc/snake.png)
 # Snake
 
 - **Serpente**: guidato dal giocatore
@@ -172,7 +172,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/pong.png)
+![](/images/misc/pong.png)
 # Pong
 
 - Campo rettangolare
@@ -182,7 +182,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/minesweeper.png)
+![](/images/misc/minesweeper.png)
 # Campo minato
 
 - N **mine nascoste** a caso in tabella rettangolare
@@ -193,7 +193,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/connect4.svg)
+![](/images/misc/connect4.svg)
 # Forza 4
 
 - Due giocatori, a turno
@@ -204,7 +204,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/othello.png)
+![](/images/misc/othello.png)
 # Othello
 
 - In due, bianco e nero
@@ -216,7 +216,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/slitherlink-solved.png)
+![](/images/misc/slitherlink-solved.png)
 # Slitherlink
 
 - Regole
@@ -232,7 +232,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/hitori.svg) ![](https://fondinfo.github.io/images/misc/hitori-completed.svg)
+![](/images/misc/hitori.svg) ![](/images/misc/hitori-completed.svg)
 # Hitori
 
 - Regole
@@ -249,7 +249,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/akari.svg)
+![](/images/misc/akari.svg)
 # Akari - Light up
 
 - Scopo: *illuminare* tutte le celle bianche
@@ -263,7 +263,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/games/tents.png)
+![](/images/games/tents.png)
 # Tents puzzle
 
 - Posizionare tende sulla griglia, in modo che ogni albero sia *assegnato* a una tenda
@@ -279,7 +279,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/skyscrapers.jpg)
+![](/images/misc/skyscrapers.jpg)
 # Sudoku Skyscrapers
 
 - Celle tutte piene
@@ -293,7 +293,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/misc/3inarow.svg)
+![](/images/misc/3inarow.svg)
 # 3-in-a-row
 
 - Regole

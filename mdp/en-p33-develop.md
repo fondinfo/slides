@@ -1,10 +1,10 @@
-![](http://fondinfo.github.io/images/dev/bug-feature.png)
+![](/images/dev/bug-feature.png)
 # Software Development
 ## Introduction to Programming
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/waterfall-model.svg) Waterfall model
+![large](/images/dev/waterfall-model.svg) Waterfall model
 # 🌱 Waterfall Life Cycle
 
 - **Analysis**
@@ -24,7 +24,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/rup-cycle.png)
+![large](/images/dev/rup-cycle.png)
 # 🌱 Software Evolution
 
 - Ineliminable evolution for many systems
@@ -37,7 +37,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/programmer.svg)
+![large](/images/dev/programmer.svg)
 # 🌱 Software Quality
 
 - The qualities on which a software system is evaluated can be:
@@ -71,7 +71,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/dev/gearwheel.png)
+![](/images/dev/gearwheel.png)
 # 🌱 Specifications
 
 - Against what do we evaluate the **correctness** or **reliability** of a program?
@@ -130,7 +130,7 @@ def sqrt(x: float) -> float
 
 ---
 
-![](http://fondinfo.github.io/images/qt/fifteen-puzzle.jpg)
+![](/images/qt/fifteen-puzzle.jpg)
 # 🛠️ Class Invariant
 
 - Constraint on the internal state of an object
@@ -148,7 +148,7 @@ def sqrt(x: float) -> float
 
 # ⭐ Inheritance and Contracts
 
-![](http://fondinfo.github.io/images/dev/contract-inherit.svg)
+![](/images/dev/contract-inherit.svg)
 
 - ❓ *What is the relationship between the assertions of a class and those of its descendants?*
 
@@ -269,7 +269,7 @@ except ZeroDivisionError:
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/v-model.svg)
+![large](/images/dev/v-model.svg)
 # 🌱 Verification and Validation
 
 - Show that the system...
@@ -283,7 +283,7 @@ except ZeroDivisionError:
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/first-bug.jpg) Report of the first "bug" <br> Grace Hopper's group
+![large](/images/dev/first-bug.jpg) Report of the first "bug" <br> Grace Hopper's group
 # 🌱 Cost of Bugs
 
 - Finding bugs, difficult and frustrating 😫

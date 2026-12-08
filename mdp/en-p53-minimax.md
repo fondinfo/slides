@@ -1,4 +1,4 @@
-![](http://fondinfo.github.io/images/misc/tic-tac-toe.svg)
+![](/images/misc/tic-tac-toe.svg)
 # Minimax
 ## Introduction to Programming
 
@@ -26,7 +26,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/fun/tictactoe-minimax.png)
+![large](/images/fun/tictactoe-minimax.png)
 # Full Exploration
 
 - Each node is labeled with *+1* or *-1*
@@ -39,7 +39,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/minimax1.png)
+![large](/images/comp/minimax1.png)
 # Min and Max Strategies
 
 - The *Minimax* algorithm traverses the complete game tree
@@ -52,7 +52,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/minimax3.png)
+![large](/images/comp/minimax3.png)
 # Non-Binary Utility
 
 - In some cases, the result is not binary
@@ -63,7 +63,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/minimax4.png)
+![large](/images/comp/minimax4.png)
 # Recursion
 
 - The *Minimax* algorithm calculates the optimal choice for a given game state
@@ -289,7 +289,7 @@ function negamax(node, depth, color) is
 
 ---
 
-![large](http://fondinfo.github.io/images/comp/alphabeta-prune.png)
+![large](/images/comp/alphabeta-prune.png)
 # Nodes Not Actually Useful
 
 - Consider a node $n$ in the tree
@@ -381,25 +381,25 @@ function negamax(node, depth, color) is
 
 # Search with Pruning 1/4
 
-![large](http://fondinfo.github.io/images/comp/alphabeta1.png)
+![large](/images/comp/alphabeta1.png)
 
 ---
 
 # Search with Pruning 2/4
 
-![large](http://fondinfo.github.io/images/comp/alphabeta2.png)
+![large](/images/comp/alphabeta2.png)
 
 ---
 
 # Search with Pruning 3/4
 
-![large](http://fondinfo.github.io/images/comp/alphabeta3.png)
+![large](/images/comp/alphabeta3.png)
 
 ---
 
 # Search with Pruning 4/4
 
-![large](http://fondinfo.github.io/images/comp/alphabeta4.png)
+![large](/images/comp/alphabeta4.png)
 
 ---
 

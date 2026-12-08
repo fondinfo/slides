@@ -1,4 +1,4 @@
-![](https://fondinfo.github.io/images/comp/c3po.png)
+![](/images/comp/c3po.png)
 # Paradigms and languages
 
 ---
@@ -13,7 +13,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/comp/attack.svg)
+![](/images/comp/attack.svg)
 # ① Formal languages
 
 - Regular expressions
@@ -22,7 +22,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/fun/functional-xkcd.png)
+![](/images/fun/functional-xkcd.png)
 # ② Programming paradigms
 
 - Functional programming
@@ -68,7 +68,7 @@
 
 ---
 
-![](https://fondinfo.github.io/images/dev/lang-pypl.png)
+![](/images/dev/lang-pypl.png)
 # Why so many languages?
 
 - Programmers use so many different languages…
@@ -83,7 +83,7 @@
 
 # Language popularity
 
-![large](https://fondinfo.github.io/images/dev/lang-github.png)
+![large](/images/dev/lang-github.png)
 
 >
 
@@ -98,7 +98,7 @@
 
 # Efficiency
 
-![large](https://fondinfo.github.io/images/dev/lang-time.svg)
+![large](/images/dev/lang-time.svg)
 
 >
 
@@ -108,7 +108,7 @@
 
 # Energy consumption
 
-![large](https://fondinfo.github.io/images/dev/lang-energy.svg)
+![large](/images/dev/lang-energy.svg)
 
 >
 
@@ -116,7 +116,7 @@
 
 ---
 
-![large](https://fondinfo.github.io/images/dev/assembly.png)
+![large](/images/dev/assembly.png)
 # Low-level languages
 
 - Closer to the machine architecture, than the problem model
@@ -126,7 +126,7 @@
 
 ---
 
-![small](https://fondinfo.github.io/images/hist/1961-hopper.jpg) Grace Hopper
+![small](/images/hist/1961-hopper.jpg) Grace Hopper
 # High-level languages
 
 - Invented to ease writing programs
@@ -141,7 +141,7 @@
 
 # History of languages
 
-![large](https://fondinfo.github.io/images/dev/languages-timeline.svg)
+![large](/images/dev/languages-timeline.svg)
 
 >
 
@@ -155,7 +155,7 @@
 
 ---
 
-![large](https://fondinfo.github.io/images/dev/languages-timeline.svg) ![](https://fondinfo.github.io/images/hist/algol-committee.png) [Algol committee](http://www-formal.stanford.edu/jmc/pictures.html)
+![large](/images/dev/languages-timeline.svg) ![](/images/hist/algol-committee.png) [Algol committee](http://www-formal.stanford.edu/jmc/pictures.html)
 # 1950s - Early languages
 
 - First languages are task specific - First compilers
@@ -166,7 +166,7 @@
 
 ---
 
-![large](https://fondinfo.github.io/images/dev/languages-timeline.svg) ![](https://fondinfo.github.io/images/hist/thompson-ritchie.png) Dennis Ritchie, Ken Thompson
+![large](/images/dev/languages-timeline.svg) ![](/images/hist/thompson-ritchie.png) Dennis Ritchie, Ken Thompson
 # System languages
 
 - 1970s: Intel 4004, first microprocessor
@@ -180,7 +180,7 @@
 
 ---
 
-![large](https://fondinfo.github.io/images/dev/languages-timeline.svg)
+![large](/images/dev/languages-timeline.svg)
 # Internet and cloud languages
 
 - 1990s: the Internet and the Web
@@ -198,7 +198,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 ---
 
-![large](https://fondinfo.github.io/images/dev/lang-graph.png) <https://griffsgraphs.wordpress.com/?s=lang>
+![large](/images/dev/lang-graph.png) <https://griffsgraphs.wordpress.com/?s=lang>
 # Influence of languages
 
 - Arcs represent influence among languages
@@ -211,7 +211,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 # Python influence graph
 
-![](https://fondinfo.github.io/images/dev/python-graph.svg)
+![](/images/dev/python-graph.svg)
 
 >
 
@@ -221,7 +221,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 # Haskell influence graph
 
-![](https://fondinfo.github.io/images/dev/haskell-graph.svg)
+![](/images/dev/haskell-graph.svg)
 
 >
 
@@ -231,7 +231,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 # Rust influence graph
 
-![](https://fondinfo.github.io/images/dev/rust-graph.svg)
+![](/images/dev/rust-graph.svg)
 
 >
 
@@ -254,11 +254,11 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
     - Languages with the same paradigm are conceptually similar
     - They may draw tracts from different paradigms
 
-![](https://fondinfo.github.io/images/dev/paradigms.svg)
+![](/images/dev/paradigms.svg)
 
 ---
 
-![large](https://fondinfo.github.io/images/dev/paradigm-graph.png) <https://griffsgraphs.wordpress.com/?s=lang>
+![large](/images/dev/paradigm-graph.png) <https://griffsgraphs.wordpress.com/?s=lang>
 # Languages and paradigms
 
 - **Imperative / procedural**
@@ -275,7 +275,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 ---
 
-![](https://fondinfo.github.io/images/dev/imperative.svg)
+![](/images/dev/imperative.svg)
 # Imperative programming
 
 - Prescriptive style
@@ -289,7 +289,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 ---
 
-![](https://fondinfo.github.io/images/dev/imperative.svg)
+![](/images/dev/imperative.svg)
 # Structured programming
 
 - Program composed by simple blocks
@@ -299,11 +299,11 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 - Many common languages are imperative and structured
     - *Pascal, Basic, Fortran, C, Cobol*
 
-![](https://fondinfo.github.io/images/algo/structures.svg)
+![](/images/algo/structures.svg)
 
 ---
 
-![](https://fondinfo.github.io/images/dev/imperative.svg) ![](https://fondinfo.github.io/images/hist/mcnulty.png) Kay McNulty
+![](/images/dev/imperative.svg) ![](/images/hist/mcnulty.png) Kay McNulty
 # Procedural programming
 
 - Based on the concept of *subroutine*
@@ -315,7 +315,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 ---
 
-![](https://fondinfo.github.io/images/dev/imperative.svg)
+![](/images/dev/imperative.svg)
 # Object-oriented programming
 
 - Objects incapsulate both state and behaviour
@@ -330,7 +330,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 ---
 
-![large](https://fondinfo.github.io/images/dev/paradigms.svg)
+![large](/images/dev/paradigms.svg)
 # Declarative programming
 
 - Programming: stating *properties of the result*
@@ -415,7 +415,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 # Jungle of paradigms
 
-![](https://fondinfo.github.io/images/dev/vanroy-jungle.svg)
+![](/images/dev/vanroy-jungle.svg)
 
 - Fewer than languages, but still many paradigms
     - Van Roy lists 27 paradigms
@@ -429,14 +429,14 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 # Languages, paradigms, concepts
 
-![](https://fondinfo.github.io/images/dev/vanroy-concepts.svg)
+![](/images/dev/vanroy-concepts.svg)
 
 - Fortunately, paradigms are connected
     - They share common concepts
 
 ---
 
-![small](https://fondinfo.github.io/images/dev/vanroy-fun-oop.svg)
+![small](/images/dev/vanroy-fun-oop.svg)
 # Concepts
 
 - Paradigm
@@ -454,13 +454,13 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 # Taxonomy of paradigms
 
-![large](https://fondinfo.github.io/images/dev/wiki-paradigms.svg)
+![large](/images/dev/wiki-paradigms.svg)
 
 ---
 
 # Concepts and languages
 
-![large](https://fondinfo.github.io/images/dev/vanroy-languages.svg)
+![large](/images/dev/vanroy-languages.svg)
 
 ---
 
@@ -504,7 +504,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 # Language adoption
 
-![large](https://fondinfo.github.io/images/dev/lang-adoption.svg)
+![large](/images/dev/lang-adoption.svg)
 
 >
 
@@ -531,7 +531,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 ---
 
-![](https://fondinfo.github.io/images/dev/lang-learn.svg) Speed of language acquisition <br> 1679 users of Slashdot
+![](/images/dev/lang-learn.svg) Speed of language acquisition <br> 1679 users of Slashdot
 # Intrinsics, simplicity
 
 - Simple definition vs. simple effective use
@@ -593,7 +593,7 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 ---
 
-![large](https://fondinfo.github.io/images/dev/lang-features.svg)
+![large](/images/dev/lang-features.svg)
 # Feature preferences
 
 - Libraries

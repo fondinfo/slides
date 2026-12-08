@@ -1,15 +1,15 @@
-![](http://fondinfo.github.io/images/repr/binary-hacker.jpg)
+![](/images/repr/binary-hacker.jpg)
 # Multimedia
 ## Introduction to Computer Science <br> Michele Tomaiuolo @ Ingegneria UniPR
 
 ---
 
-![](http://fondinfo.github.io/images/repr/guybrush.png)
+![](/images/repr/guybrush.png)
 # Images
 
 ---
 
-![](http://fondinfo.github.io/images/repr/rgb-raster.png)
+![](/images/repr/rgb-raster.png)
 # ⭐ Raster Images
 
 - *Digitalization*: from image to binary sequence
@@ -26,7 +26,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/repr/spectral-sensitivity.svg) ![](http://fondinfo.github.io/images/repr/additive-color.svg) Red, green, blue + <br> Cyan, magenta, yellow
+![](/images/repr/spectral-sensitivity.svg) ![](/images/repr/additive-color.svg) Red, green, blue + <br> Cyan, magenta, yellow
 # 🔬 Color Models
 
 - Eye sensitive to brightness variations
@@ -65,7 +65,7 @@
 
 ---
 
-![small](http://fondinfo.github.io/images/repr/bmp-header.jpg)
+![small](/images/repr/bmp-header.jpg)
 # 🧪 BMP Format
 
 ``` text
@@ -88,16 +88,16 @@ Palette (RGBQUAD)
 
 ---
 
-![small](http://fondinfo.github.io/images/repr/redbrick-grid.png)
+![small](/images/repr/redbrick-grid.png)
 [http://fondinfo.github.io/ <br> data/redbrick.bmp](http://fondinfo.github.io/data/redbrick.bmp)
 # 🧪 Ex. Redbrick.BMP
 
-![](http://fondinfo.github.io/images/repr/redbrick-dump.svg)
+![](/images/repr/redbrick-dump.svg)
 
 ---
 
-![small](http://fondinfo.github.io/images/repr/redbrick-grid.png)
-![small](http://fondinfo.github.io/images/repr/redbrick-palette.svg)
+![small](/images/repr/redbrick-grid.png)
+![small](/images/repr/redbrick-palette.svg)
 # ⭐ BMP Size
 
 ```
@@ -168,7 +168,7 @@ for y, row in enumerate(reversed(image)):
 
 ---
 
-![](http://fondinfo.github.io/images/repr/vector-example.svg)
+![](/images/repr/vector-example.svg)
 # 💡️ Vector Graphics
 
 - Image: set of geometric primitives
@@ -200,7 +200,7 @@ for y, row in enumerate(reversed(image)):
 
 ---
 
-![](http://fondinfo.github.io/images/repr/svg-example.svg)
+![](/images/repr/svg-example.svg)
 # 🧪 SVG File Example
 
 ``` svg
@@ -225,12 +225,12 @@ for y, row in enumerate(reversed(image)):
 ---
 
 
-![](http://fondinfo.github.io/images/repr/multimedia.png)
+![](/images/repr/multimedia.png)
 # Digital Audio
 
 ---
 
-![](http://fondinfo.github.io/images/repr/sampled-signal.svg) ![](http://fondinfo.github.io/images/repr/digital-signal.svg)
+![](/images/repr/sampled-signal.svg) ![](/images/repr/digital-signal.svg)
 # ⭐ Digital Audio
 
 - Sound: waves of compression and rarefaction of air
@@ -271,18 +271,18 @@ $$44 + duration \cdot ByteRate$$
 
 # 🧪 WAV Format
 
-![large](http://fondinfo.github.io/images/repr/wav-format.png)
+![large](/images/repr/wav-format.png)
 
 ---
 
 # 🧪 WAV File Example
 
-![large](http://fondinfo.github.io/images/repr/wav-bytes.svg)
+![large](/images/repr/wav-bytes.svg)
 
 ---
 
 
-![](http://fondinfo.github.io/images/repr/document-struct.png)
+![](/images/repr/document-struct.png)
 # Structured Documents
 
 ---
@@ -312,7 +312,7 @@ $$44 + duration \cdot ByteRate$$
 
 ---
 
-![](http://fondinfo.github.io/images/repr/w3c-keys.jpg)
+![](/images/repr/w3c-keys.jpg)
 # ⭐ HyperText Markup Language
 
 - *Structured* *hypertext* documents
@@ -337,7 +337,7 @@ $$44 + duration \cdot ByteRate$$
 
 # ⭐ Anatomy of a Page
 
-![large](http://fondinfo.github.io/images/repr/html-page.svg)
+![large](/images/repr/html-page.svg)
 
 ---
 
@@ -366,7 +366,7 @@ $$44 + duration \cdot ByteRate$$
 
 ---
 
-![](http://fondinfo.github.io/images/repr/html5-logo.svg)
+![](/images/repr/html5-logo.svg)
 # 🧪 Html 5
 
 - New HTML 5 structural elements
@@ -386,7 +386,7 @@ $$44 + duration \cdot ByteRate$$
 
 ---
 
-![large](http://fondinfo.github.io/images/sys/globe.jpg)
+![large](/images/sys/globe.jpg)
 # 🔬 The World Wide Web
 
 - *WWW* ≈ HTML + URL + HTTP
@@ -396,4 +396,4 @@ $$44 + duration \cdot ByteRate$$
     - Reference to a resource on the network
     - For HTTP, includes: host; port (80); path; query (after `?`); fragment *id* (after `#`)
 
-![](http://fondinfo.github.io/images/repr/uri-diagram.svg)
+![](/images/repr/uri-diagram.svg)

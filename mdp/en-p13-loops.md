@@ -1,4 +1,4 @@
-![](http://fondinfo.github.io/images/draw/red-squares.svg)
+![](/images/draw/red-squares.svg)
 # Loops
 ## Introduction to Programming
 
@@ -34,11 +34,11 @@ True
 
 # ASCII Table
 
-![large](http://fondinfo.github.io/images/repr/ascii-large.svg)
+![large](/images/repr/ascii-large.svg)
 
 ---
 
-![](http://fondinfo.github.io/images/misc/characters.png)
+![](/images/misc/characters.png)
 # Loops on Strings
 
 - The `for` loop iterates over the values of any *sequence*
@@ -66,7 +66,7 @@ for c in line:
 
 ---
 
-![](http://fondinfo.github.io/images/algo/words.svg)
+![](/images/algo/words.svg)
 # 🧪 Order between two strings
 
 - The user provides two strings → 3 alternatives
@@ -88,7 +88,7 @@ else:
 
 ---
 
-![](http://fondinfo.github.io/images/algo/words.svg)
+![](/images/algo/words.svg)
 # 🧪 Without elif
 
 - If the first string does not precede the second...
@@ -111,7 +111,7 @@ else:
 
 ---
 
-![](http://fondinfo.github.io/images/algo/calc.svg)
+![](/images/algo/calc.svg)
 # 🧪 Arithmetic Operations
 
 ``` py
@@ -205,7 +205,7 @@ print(msg)
 
 ---
 
-![](http://fondinfo.github.io/images/algo/linearity.svg)
+![](/images/algo/linearity.svg)
 # 💡 Linearity
 
 - In a `for i in range(n)…` loop
@@ -226,7 +226,7 @@ $$v = m \cdot i + q$$
 
 ---
 
-![](http://fondinfo.github.io/images/draw/n-squares.svg)
+![](/images/draw/n-squares.svg)
 # 🧪 Sequence of n Squares
 
 - Draw a sequence of $n$ squares
@@ -250,7 +250,7 @@ for i in range(n):
 
 ---
 
-![](http://fondinfo.github.io/images/fun/times-table.svg)
+![](/images/fun/times-table.svg)
 # Loops and Nesting
 
 - Print the multiplication table
@@ -278,7 +278,7 @@ for y in range(1, 11):
 
 ---
 
-![](http://fondinfo.github.io/images/draw/color-grid.svg) ![](http://fondinfo.github.io/images/repr/raster-tile.svg)
+![](/images/draw/color-grid.svg) ![](/images/repr/raster-tile.svg)
 # Color Grid
 
 - Show a `rows×cols` grid of rectangles
@@ -306,7 +306,7 @@ for y in range(rows):
 
 ---
 
-![](http://fondinfo.github.io/images/misc/rock-cubes.png)
+![](/images/misc/rock-cubes.png)
 # Sentinel
 
 - Acquire input values, in a loop
@@ -366,7 +366,7 @@ print("Number of processed values:", count)
 
 ---
 
-![](http://fondinfo.github.io/images/algo/sentinel.svg)
+![](/images/algo/sentinel.svg)
 # Partial Sum
 
 - Sum all input values, up to sentinel
@@ -391,7 +391,7 @@ print("Sum of all values:", total)
 
 ---
 
-![](http://fondinfo.github.io/images/algo/sum1n.svg)
+![](/images/algo/sum1n.svg)
 # 🧪 Gauss Sum
 
 - Sum all natural numbers from $1$ to $n$, given
@@ -477,7 +477,7 @@ Prefer `for` or `while`?
 
 ---
 
-![](http://fondinfo.github.io/images/draw/blue-row.svg)
+![](/images/draw/blue-row.svg)
 # Circles in a Row
 
 - Ask the user for a number $n$
@@ -490,7 +490,7 @@ Prefer `for` or `while`?
 
 ---
 
-![](http://fondinfo.github.io/images/draw/red-circles.svg)
+![](/images/draw/red-circles.svg)
 # Concentric Circles
 
 - Ask the user for a number $n$
@@ -501,7 +501,7 @@ Prefer `for` or `while`?
 
 ---
 
-![](http://fondinfo.github.io/images/draw/red-squares.svg)
+![](/images/draw/red-squares.svg)
 # Diagonal Squares
 
 - Ask the user for a number `n`
@@ -544,7 +544,7 @@ Manhattan distance: how many cells to move horizontally and vertically, $|\Delta
 
 ---
 
-![](http://fondinfo.github.io/images/misc/resistors.png)
+![](/images/misc/resistors.png)
 $R_s = \Sigma R_i$ <br>
 $\frac{1}{R_p} = \Sigma \frac{1}{R_i}$
 
@@ -556,7 +556,7 @@ $\frac{1}{R_p} = \Sigma \frac{1}{R_i}$
 
 ---
 
-![](http://fondinfo.github.io/images/misc/bingo-balls.png)
+![](/images/misc/bingo-balls.png)
 # Secret Number
 
 - Generate a random "secret" number between 1 and 90 at the beginning of the program
@@ -565,7 +565,7 @@ $\frac{1}{R_p} = \Sigma \frac{1}{R_i}$
 
 ---
 
-![](http://fondinfo.github.io/images/misc/monster.png)
+![](/images/misc/monster.png)
 # The Monster's Room
 
 - The player moves on a 5x5 grid, starting from a corner
@@ -585,7 +585,7 @@ No graphics required
 
 ---
 
-![](http://fondinfo.github.io/images/games/climbing.svg)
+![](/images/games/climbing.svg)
 # Free Climbing
 
 - Competition between two climbers, in text format

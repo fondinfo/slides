@@ -1,9 +1,9 @@
-![](http://fondinfo.github.io/images/dev/rust.svg)
+![](/images/dev/rust.svg)
 # Rust
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/rust-safety-control.svg)
+![large](/images/dev/rust-safety-control.svg)
 # Why Rust
 
 - Performance
@@ -25,7 +25,7 @@
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/rust-genealogy.png) ![large](http://fondinfo.github.io/images/dev/rust-graph.svg)
+![large](/images/dev/rust-genealogy.png) ![large](/images/dev/rust-graph.svg)
 # Origins
 
 - History
@@ -49,7 +49,7 @@
 
 # Loved and wanted, in SO survey
 
-![](http://fondinfo.github.io/images/dev/lang-rank.png)
+![](/images/dev/lang-rank.png)
 
 >
 
@@ -77,7 +77,7 @@ fn main() {
 
 ---
 
-![](http://fondinfo.github.io/images/dev/get-started.svg)
+![](/images/dev/get-started.svg)
 # Getting started
 
 - <https://www.rust-lang.org/learn/get-started>
@@ -372,7 +372,7 @@ println!("{}", value10);
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/trpl04-06.svg)
+![large](/images/dev/trpl04-06.svg)
 # Slice
 
 - A `String` or `Vec` owns its elements, allocated in the heap
@@ -630,7 +630,7 @@ fn read_username_from_file() -> Result<String, io::Error> {
 
 ---
 
-![large](http://fondinfo.github.io/images/fun/records.svg)
+![large](/images/fun/records.svg)
 # Stack / heap
 
 - *Code*
@@ -649,7 +649,7 @@ fn read_username_from_file() -> Result<String, io::Error> {
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/trpl04-01.svg)
+![large](/images/dev/trpl04-01.svg)
 # Variable scope
 
 - Objects occupying space unknown at compile time: in the heap
@@ -672,11 +672,11 @@ fn main() {
 - Set of rules enforced at compile time
 - No cost at runtime
 
-![large](http://fondinfo.github.io/images/dev/rust-owner.svg)
+![large](/images/dev/rust-owner.svg)
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/trpl04-02.svg)
+![large](/images/dev/trpl04-02.svg)
 # Move semantics
 
 - Two variables cannot own the same object
@@ -741,7 +741,7 @@ fn concat2(s1: String, s2: String) -> (String, String, String) {
 
 ---
 
-![large](http://fondinfo.github.io/images/dev/trpl04-05.svg)
+![large](/images/dev/trpl04-05.svg)
 # Borrowing
 
 - A *reference* allows *borrowing* some value
@@ -1029,7 +1029,7 @@ fn main() {
 
 ---
 
-![](http://fondinfo.github.io/images/oop/animals.png)
+![](/images/oop/animals.png)
 # Trait
 
 - A `trait` defines an abstract interface
@@ -1048,7 +1048,7 @@ pub trait Animal {
 
 ---
 
-![](http://fondinfo.github.io/images/oop/farm.svg)
+![](/images/oop/farm.svg)
 # Trait implementation
 
 ``` rs
@@ -1106,7 +1106,7 @@ fn main() {
 
 ---
 
-![](http://fondinfo.github.io/images/oop/peppa.png)
+![](/images/oop/peppa.png)
 # Boxed trait objects
 
 - Trait objects perform **dynamic dispatch**
@@ -1189,7 +1189,7 @@ rand = "0.8.5"
 
 ---
 
-![](http://fondinfo.github.io/images/dev/wasm.svg)
+![](/images/dev/wasm.svg)
 # Wasm
 
 - *WebAssembly* (Wasm)

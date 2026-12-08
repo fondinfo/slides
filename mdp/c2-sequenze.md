@@ -7,7 +7,7 @@
 
 ---
 
-![](http://fondinfo.github.io/images/misc/number-train.png)
+![](/images/misc/number-train.png)
 # 💡 Array: dimensione fissa
 
 - Python `list`: dinamica, elementi di tipi diversi
@@ -107,7 +107,7 @@ printf("%d\n", largest(w, 5));
 
 ---
 
-![](http://fondinfo.github.io/images/misc/letters.png)
+![](/images/misc/letters.png)
 # 💡 Stringhe in C
 
 - Nessun tipo `str`
@@ -245,8 +245,8 @@ int read_line(char s[], int cap) {
 
 ---
 
-![](http://fondinfo.github.io/images/repr/audio-cassette.png)
-![](http://fondinfo.github.io/images/sys/peripherals.svg)
+![](/images/repr/audio-cassette.png)
+![](/images/sys/peripherals.svg)
 # ⭐ I tre stream standard
 
 - **Stream**: sequenza di caratteri, letta o scritta *in ordine*
@@ -407,7 +407,7 @@ gcc -Wall hello.c -o hello && ./hello
 
 ---
 
-![](http://fondinfo.github.io/images/oop/modules.png)
+![](/images/oop/modules.png)
 # 💡 Dividere in moduli
 
 - Programmi grandi: *molti file*, ciascuno con il suo compito
@@ -517,7 +517,7 @@ gcc main.o mylib.o -o prog    # linking
 - **Linker**: unisce i `.o` (e le librerie) in un eseguibile
 - Cambia solo `mylib.c`? Si ricompila solo quello
 
-![](http://fondinfo.github.io/images/dev/build.svg)
+![](/images/dev/build.svg)
 
 ---
 
@@ -778,7 +778,7 @@ with subprocess.Popen(
 
 ---
 
-![](http://fondinfo.github.io/images/hist/caesar-cipher.jpg)
+![](/images/hist/caesar-cipher.jpg)
 # Cifrario di Cesare
 
 - Leggere una frase e un intero $k$
