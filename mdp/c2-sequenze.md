@@ -674,11 +674,9 @@ Libreria che esporta il disegno in un file SVG: [g2d_svg.h](https://github.com/f
 
 int main(void) {
     Point size = {400, 400};
-    g2d_init_canvas(size, "out.svg");
-    Color blue = {40, 80, 220};
-    Point center = {200, 200};
-    g2d_set_color(blue, 0);  // or: (Color){40, 80, 220}
-    g2d_draw_circle(center, 120);  // or: (Point){200, 200}
+    g2d_init_canvas(size, "out.svg");  // or: (Point){400, 400}
+    g2d_set_color((Color){40, 80, 220}, 0);
+    g2d_draw_circle((Point){200, 200}, 120);
     g2d_close_canvas();
     return 0;
 }
