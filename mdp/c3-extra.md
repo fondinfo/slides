@@ -260,6 +260,10 @@ translate(&pos, 5, -3);
 - **`p->x`**: accesso indiretto a un campo tramite puntatore
 - Utile anche per evitare di copiare `struct` grandi
 
+>
+
+[pointers.c](https://github.com/fondinfo/fondc/blob/main/c3_extra/pointers.c)
+
 ---
 
 # 💡 Array e puntatori
@@ -452,11 +456,21 @@ int split(char s[], char sep, char *parts[], int max_parts) {
 - Sostituisce `sep` con `'\0'` *sul posto* e salva gli inizi in `parts`
 - Stesso tipo di `argv` (`char *[]`); restituisce il numero di parti
 
+>
+
+[split.c](https://github.com/fondinfo/fondc/blob/main/c3_extra/split.c)
+
 ---
 
 # File di testo
 
 ---
+
+| Modo | Significato | Il file... |
+|---|---|---|
+| `"r"` | lettura | deve esistere |
+| `"w"` | scrittura | viene creato, o *svuotato* |
+| `"a"` | aggiunta in fondo | viene creato se manca |
 
 # ⭐ fopen e fclose
 
@@ -471,7 +485,9 @@ fclose(f);
 ```
 
 - `fopen`: apre il file, restituisce un `FILE *`
-- `NULL` se l'apertura fallisce
+    - `NULL` se l'apertura fallisce
+- Stesse *modalità di apertura* di Python
+    - ⚠️ `"w"` cancella il contenuto precedente
 - `fclose`: *sempre*, a fine uso
 
 ---
@@ -490,19 +506,6 @@ if (f == NULL) {
 - `perror`: messaggio dettagliato, su `stderr`
 - Python: eccezione `FileNotFoundError`
 - C: nessuna eccezione, solo `NULL`... *da controllare*
-
----
-
-# ⭐ Modalità di apertura
-
-| Modo | Significato | Se il file... |
-|---|---|---|
-| `"r"` | lettura | deve esistere |
-| `"w"` | scrittura | viene creato, o *svuotato* |
-| `"a"` | aggiunta in fondo | viene creato se manca |
-
-- Gli stessi modi di Python
-- ⚠️ `"w"` cancella il contenuto precedente
 
 ---
 
@@ -589,6 +592,10 @@ int main(int argc, char *argv[]) {
 }
 ```
 
+>
+
+[copy.c](https://github.com/fondinfo/fondc/blob/main/c3_extra/copy.c)
+
 ---
 
 # 🧪 Matrice di interi da CSV
@@ -612,6 +619,10 @@ int read_csv(FILE *f, int m[ROWS][COLS], int *w, int *h) {
 
 - `fscanf` legge il numero e si ferma sul separatore (`','`, `'\n'`, `EOF`)
 - `ROWS` e `COLS` proteggono dall'overflow della matrice
+
+>
+
+[csv_grid.c](https://github.com/fondinfo/fondc/blob/main/c2_sequenze/csv_grid.c)
 
 ---
 
@@ -796,6 +807,10 @@ list_free(&nums);
 ```
 
 - Azzerare `data`, `len` e `cap` rende sicuro riusare o liberare di nuovo `nums`
+
+>
+
+[int_list.c](https://github.com/fondinfo/fondc/blob/main/c3_extra/int_list.c)
 
 ---
 

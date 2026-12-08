@@ -177,6 +177,10 @@ for (int i = 0; s[i] != '\0'; i++) {
 - In alternativa, `<ctype.h>`: `isdigit`, `isalpha`, `isupper`, `tolower`, `toupper`
 - Python: `c in "aeiou"`
 
+>
+
+[vowels.c](https://github.com/fondinfo/fondc/blob/main/c2_sequenze/vowels.c)
+
 ---
 
 # ⚠️ Confronto tra stringhe
@@ -301,6 +305,10 @@ while ((c = getchar()) != EOF) {
 - Python: `for line in sys.stdin`
 - ❓ Perché `int c`, e non `char c`?
 
+>
+
+[upper.c](https://github.com/fondinfo/fondc/blob/main/c2_sequenze/upper.c)
+
 ---
 
 # ⚠️ EOF e tipo int
@@ -387,6 +395,10 @@ int main(int argc, char *argv[]) {
 ``` c
 printf("Hello, %s!\n", (argc > 1) ? argv[1] : "world");
 ```
+
+>
+
+[greet.c](https://github.com/fondinfo/fondc/blob/main/c2_sequenze/greet.c)
 
 ---
 
@@ -502,6 +514,10 @@ gcc -std=c11 -Wall -Wextra -pedantic main.c mylib.c -o prog
 - Tutti i `.c` sulla stessa riga
 - Un solo `main` in tutto il progetto
 - I `.h` *non* si compilano: sono inclusi dal preprocessore
+
+>
+
+[mylib/](https://github.com/fondinfo/fondc/tree/main/c2_sequenze/mylib)
 
 ---
 
@@ -648,6 +664,10 @@ void g2d_close_canvas(void);
 
 - Piccola libreria in C che esporta il disegno in un file `.svg`
 
+>
+
+[g2d_svg.h](https://github.com/fondinfo/fondc/blob/main/g2d_svg/g2d_svg.h)
+
 ---
 
 # 🧪 Disegnare con g2d_svg
@@ -673,6 +693,10 @@ gcc -std=c11 -Wall -Wextra main.c g2d_svg.c -o draw -lm
 
 - Esempio completo di progetto multi-file: `#include`, `struct` e linker (`-lm`)
 
+>
+
+[esempio.c](https://github.com/fondinfo/fondc/blob/main/g2d_svg/esempio.c)
+
 ---
 
 # Dialogo tra Python e C
@@ -689,7 +713,7 @@ gcc -std=c11 -Wall -Wextra main.c g2d_svg.c -o draw -lm
 
 >
 
-Codice completo ed esempio di gioco da tavolo: nel repository del corso
+Codice completo ed esempio di gioco da tavolo: [fifteen/](https://github.com/fondinfo/fondc/tree/main/fifteen)
 
 ---
 
@@ -730,6 +754,10 @@ with subprocess.Popen(
 ```
 
 - Lo stesso schema si usa per un intero motore di gioco (stato + comandi a ogni mossa)
+
+>
+
+[pipe_sum/](https://github.com/fondinfo/fondc/tree/main/c2_sequenze/pipe_sum)
 
 ---
 

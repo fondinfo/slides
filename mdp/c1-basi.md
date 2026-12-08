@@ -38,6 +38,10 @@ int main(void) {
 - Python: `print("Hello, world!")`
 - ❓ Cosa ci sembra inutile? Cosa manca?
 
+>
+
+[hello.c](https://github.com/fondinfo/fondc/blob/main/c1_basi/hello.c)
+
 ---
 
 # ⭐ Compilare ed eseguire
@@ -288,6 +292,10 @@ printf("Sum: %d\n", total);
     - I numeri possono stare sulla stessa riga o su righe diverse
 - Anche da file: `./sum < numbers.txt`
 
+>
+
+[sentinel.c](https://github.com/fondinfo/fondc/blob/main/c1_basi/sentinel.c)
+
 ---
 
 ![](/images/misc/dice.png)
@@ -310,6 +318,10 @@ int main(void) {
 - **`srand`: una sola volta**, all'inizio del programma
 - `rand() % n` → da `0` a `n-1`
 - Python: `random.randint(a, b)`
+
+>
+
+[dice.c](https://github.com/fondinfo/fondc/blob/main/c1_basi/dice.c)
 
 ---
 
@@ -437,6 +449,10 @@ float circle_area(float r) {
 - In C non esistono le eccezioni (`raise ValueError`)
 - `assert(cond)`: se `cond` è falsa, il programma si ferma indicando file e riga
 - Utile per verificare le *precondizioni* sugli argomenti
+
+>
+
+[functions.c](https://github.com/fondinfo/fondc/blob/main/c1_basi/functions.c)
 
 ---
 
