@@ -246,7 +246,7 @@ printf("%f\n", 42);     // ???
 
 ---
 
-![](/images/misc/perfect-squares.svg)
+![](/images/repr/keypad.svg)
 # ⭐ scanf
 
 ``` c

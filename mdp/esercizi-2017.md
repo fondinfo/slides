@@ -125,7 +125,7 @@ Da sinistra a destra, quanti “tetti” si vedono? (Nell'esempio: 6)
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 2.1 Percentuale di cifre
 
 - Chiedere una riga di testo all'utente
@@ -165,7 +165,7 @@ Formule utili: `V = (4/3)πR³ ; ρ = m/V`
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 2.4 Conteggio di singole cifre
 
 - Chiedere una riga di testo all'utente

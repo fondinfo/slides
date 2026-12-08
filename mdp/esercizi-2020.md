@@ -268,7 +268,7 @@ Poi racchiudere tutto in un ciclo for esterno
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 3.1 Conteggio cifre
 
 - Chiedere una riga di testo all'utente
@@ -307,7 +307,7 @@ I caratteri si possono confrontare con `<=`
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 3.4 Conteggio cifre distinte
 
 - Chiedere una riga di testo all'utente

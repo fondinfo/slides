@@ -139,7 +139,7 @@ monster_y = randrange(5)  # something between 0 and 4
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 2.1 Conteggio di cifre
 
 - Chiedere una riga di testo all'utente
@@ -151,7 +151,7 @@ Usare un ciclo `for` sulla stringa
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 2.2 Conteggio di singole cifre
 
 - Chiedere una riga di testo all'utente

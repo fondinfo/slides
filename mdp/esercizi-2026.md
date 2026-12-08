@@ -1025,7 +1025,7 @@ Il metodo servirà poi per `finished`
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 8.3 Cifra di controllo
 
 - Funzione `is_valid(digits)`
@@ -1491,7 +1491,7 @@ Se invece un'ipotesi non risulta `wrong`, non è detto che sia giusta; non si po
 - Ricordarsi…
     - Inizializzare la partita da uno dei *file* forniti (parametro)
     - Preparare vari *unit test*, per le principali funzionalità
-    
+
 <https://elly2026.didattica.unipr.it/mod/resource/view.php?id=69111>
 <br>
 <https://www.syndicatedpuzzles.com/Nurikabe_Sample_Pack.pdf>

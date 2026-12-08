@@ -668,7 +668,7 @@ Se ho studiato 180h, in proporzione mi aspetto circa 24
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 6.2 Conteggio di valori
 
 - Chiedere all'utente un valore minimo e un valore massimo

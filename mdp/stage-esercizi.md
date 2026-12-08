@@ -144,7 +144,7 @@ Non è richiesto di utilizzare la grafica
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 2.1 Conteggio cifre
 
 - Chiedere una riga di testo all'utente

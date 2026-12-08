@@ -286,7 +286,7 @@ for c in text:
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 🧪 Lista di contatori
 
 - Contare separatamente le cifre in un testo

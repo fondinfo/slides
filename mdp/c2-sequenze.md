@@ -109,7 +109,7 @@ printf("%d\n", largest(w, 5));
 
 ---
 
-![](/images/misc/letters.png)
+![](/images/repr/wood-letters.jpg)
 # 💡 Stringhe in C
 
 - Nessun tipo `str`

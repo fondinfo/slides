@@ -127,7 +127,7 @@ All'inizio del programma: `import random`
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 2.1 Stringhe, cifre
 
 - Leggere una riga di testo

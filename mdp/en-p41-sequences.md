@@ -286,7 +286,7 @@ for c in text:
 
 ---
 
-![](/images/misc/numbers.png)
+![](/images/repr/wood-letters.jpg)
 # 🧪 List of counters
 
 - Count digits separately in a text
