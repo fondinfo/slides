@@ -607,7 +607,7 @@ Senza `Actor` e senza `Arena`
 
 ---
 
-![](https://raw.githubusercontent.com/fondinfo/fondinfo/master/sprites.png)
+![](https://raw.githubusercontent.com/fondinfo/fondpy/main/sprites.png)
 # 5.4 Tartaruga con gravità
 
 - Modificare l'esempio `bounce`

@@ -163,7 +163,7 @@
 - **Thonny**: <https://www.thonny.org/>
     - Semplice IDE (*Integrated Development Environment*)
     - Open source, multi-piattaforma, *battery included*
-    - ⬇️ Salvare nella cartella di lavoro il file [`g2d.py`](https://github.com/fondinfo/fondinfo/blob/master/g2d.py)
+    - ⬇️ Salvare nella cartella di lavoro il file [`g2d.py`](https://github.com/fondinfo/fondpy/blob/main/g2d.py)
 
 - Opzionalmente
     - [*Termux*](https://fondinfo.github.io/termux/) su Android

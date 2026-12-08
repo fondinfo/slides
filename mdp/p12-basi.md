@@ -261,8 +261,8 @@ print("The sum is", total)
     - Definisce funzioni di disegno
 - Nel [playground](https://fondinfo.github.io/play/?c02_draw.py), versione integrata
 - *Esecuzione locale*
-    - ⬇️ Salvare nella cartella di lavoro <br> il file [`g2d.py`](https://github.com/fondinfo/fondinfo/blob/master/g2d.py)
-- [**Documentazione g2d**](https://github.com/fondinfo/fondinfo#g2d)
+    - ⬇️ Salvare nella cartella di lavoro <br> il file [`g2d.py`](https://github.com/fondinfo/fondpy/blob/main/g2d.py)
+- [**Documentazione g2d**](https://github.com/fondinfo/fondpy#g2d)
 
 ---
 
@@ -347,7 +347,7 @@ g2d.alert("Hello, " + name + "!")
 g2d.main_loop()
 ```
 
-- [**Documentazione g2d**](https://github.com/fondinfo/fondinfo#g2d)
+- [**Documentazione g2d**](https://github.com/fondinfo/fondpy#g2d)
 
 ---
 

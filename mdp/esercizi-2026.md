@@ -263,7 +263,7 @@ Poi, valutare la differenza rispetto all'angolo attuale
 - Continuare l'esercizio 2.8
 - Disegnare un'automobile anzichè una pallina
     - Ritagliare l'immagine da [`super-sprint.png`](https://fondinfo.github.io/sprites/super-sprint.png)
-    - [`g2d.draw_image`](https://github.com/fondinfo/fondinfo#images-and-sounds)
+    - [`g2d.draw_image`](https://github.com/fondinfo/fondpy#images-and-sounds)
 - Scegliere l'immagine in base al valore attuale di `angle`
 
 ---

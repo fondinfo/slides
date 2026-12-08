@@ -396,7 +396,7 @@ balls.append(Ball(120, 120))
 
 ---
 
-![](https://raw.githubusercontent.com/fondinfo/fondinfo/master/sprites.png)
+![](https://raw.githubusercontent.com/fondinfo/fondpy/main/sprites.png)
 # Personaggio Ghost
 
 - Ogni tanto sparisce o ricompare (cambiando *sprite*)
@@ -543,7 +543,7 @@ Partire dall'esempio di modello lineare
 
 ---
 
-![](https://raw.githubusercontent.com/fondinfo/fondinfo/master/sprites.png)
+![](https://raw.githubusercontent.com/fondinfo/fondpy/main/sprites.png)
 # Fantasma con conteggio
 
 - Partire dalla classe `Ghost` vista a lezione

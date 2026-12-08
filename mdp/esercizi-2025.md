@@ -243,13 +243,13 @@ Conteggio alla rovescia, da 30 a 0
 
 ---
 
-![](https://raw.githubusercontent.com/fondinfo/fondinfo/master/sprites.png)
+![](https://raw.githubusercontent.com/fondinfo/fondpy/main/sprites.png)
 # 2.8 Scelta sprite
 
 - Continuare l'esercizio 2.7
 - Disegnare un fantasma anzichè una pallina
     - Ritagliare l'immagine da `sprites.png`
-    - [`g2d.draw_image`](https://github.com/fondinfo/fondinfo#images-and-sounds)
+    - [`g2d.draw_image`](https://github.com/fondinfo/fondpy#images-and-sounds)
 - Casualmente, il fantasma cambia sprite
     - Solo in posizioni `x` multiple di 20
     - Probabilità ⅓ di cambiare stato
@@ -405,7 +405,7 @@ Determinare automaticamente le variazioni migliori per lato e colore, prima di i
 
 ---
 
-![](https://raw.githubusercontent.com/fondinfo/fondinfo/master/sprites.png)
+![](https://raw.githubusercontent.com/fondinfo/fondpy/main/sprites.png)
 # 3.9 Oscillazione e sprite
 
 - Riprendere gli esercizi 2.7 e 2.8

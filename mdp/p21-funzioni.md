@@ -134,7 +134,7 @@ g2d.main_loop(tick)  # call tick 30 times/second
 
 >
 
-[**Documentazione g2d**](https://github.com/fondinfo/fondinfo#g2d)
+[**Documentazione g2d**](https://github.com/fondinfo/fondpy#g2d)
 
 ---
 
@@ -528,7 +528,7 @@ g2d.draw_image("sprites.png", (x, y), (0, 20), (20, 20))
 
 >
 
-<https://github.com/fondinfo/fondinfo#images-and-sounds>
+<https://github.com/fondinfo/fondpy#images-and-sounds>
 
 ---
 
