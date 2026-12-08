@@ -158,7 +158,7 @@ int main() {
 
 >
 
-[Funzioni in Python](p21-funzioni.html#/3)
+[Funzioni in Python](p21-funzioni.html#/1)
 
 ---
 
@@ -202,7 +202,7 @@ if (a < b) {
 
 >
 
-[Selezioni in Python](p12-basi.html#/31)
+[Selezioni in Python](p12-basi.html#/21)
 <br>
 [Strutture di controllo in C++](https://cppguide.readthedocs.io/en/latest/cpp/control.html)
 
@@ -226,7 +226,7 @@ if (count > 0) {
 
 >
 
-[Iterazioni in Python](p13-cicli.html#/5)
+[Iterazioni in Python](p12-basi.html#/24)
 <br>
 [Strutture di controllo in C++](https://cppguide.readthedocs.io/en/latest/cpp/control.html)
 
@@ -269,7 +269,7 @@ struct Color { int r, g, b; };
 - Compilare un programma `g2d`
     - *Linux*: `g++ -pthread anim.cpp -o anim`
     - *Windows*: `g++ -O1 -o anim anim.cpp -lws2_32 -lwsock32`
-    - [Compilare un programma g2d](https://github.com/tomamic/fondinfo/blob/master/cpp/README.md)
+    - [Compilare un programma g2d](https://github.com/tomamic/fondcpp/)
     - [Clang in browser](http://www.ce.unipr.it/cib)
 
 
@@ -345,7 +345,7 @@ groceries.pop_back();  // remove last elem
 
 >
 
-[Liste in Python](p13-cicli.html#/12)
+[Liste in Python](p41-sequenze.html#/2)
 
 ---
 
@@ -370,7 +370,7 @@ for (auto c : text)  {  // for each char in text
 
 >
 
-[Cicli su liste in Python](p13-cicli.html#/13)
+[Cicli su liste in Python](p41-sequenze.html#/3)
 
 ---
 
@@ -393,7 +393,7 @@ for (auto x = 0; x < cols; ++x) {
 
 >
 
-[Pseudo-matrice in Python](p42-matrici.html#/3)
+[Pseudo-matrice in Python](p42-matrici.html#/1)
 
 ---
 

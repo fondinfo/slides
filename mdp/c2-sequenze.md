@@ -115,7 +115,7 @@ printf("%d\n", largest(w, 5));
     - Il carattere di codice `0`
 
 ``` c
-char s[] = "Hi";   // 'H', 'i', '\0'
+char s[] = "Hi";   // ['H', 'i', '\0']
 ```
 
 - ❓ Quanti byte occupa `"Hello"`?
@@ -246,19 +246,11 @@ int read_line(char s[], int cap) {
 ---
 
 ![](http://fondinfo.github.io/images/repr/audio-cassette.png)
-# 💡 Stream
-
-- **Stream**: sequenza di caratteri, letta o scritta *in ordine*
-    - Come un nastro 📼: si va avanti, un carattere dopo l'altro
-- Tastiera, schermo, file: tutti *stream*
-- Python: `input()`, `print()`, `open()`
-- C: tipo **`FILE *`**, in `<stdio.h>`
-
----
-
 ![](http://fondinfo.github.io/images/sys/peripherals.svg)
 # ⭐ I tre stream standard
 
+- **Stream**: sequenza di caratteri, letta o scritta *in ordine*
+    - Come un nastro 📼: si va avanti, un carattere dopo l'altro
 - **`stdin`**: input (di solito, la tastiera)
 - **`stdout`**: output (di solito, lo schermo)
 - **`stderr`**: *errori* (di solito, lo schermo)
@@ -382,15 +374,19 @@ $ ./args one two
 int main(int argc, char *argv[]) {
     if (argc != 2) {
         fprintf(stderr, "Usage: %s name\n", argv[0]);
-        return 1;
+        return 1;  // error exit code
     }
     printf("Hello, %s!\n", argv[1]);
     return 0;
 }
 ```
 
-- `return 1`: *codice di uscita* di errore
-- `stderr`: canale separato per gli errori
+- Argomento opzionale con operatore ternario: `c ? a : b`
+    - (*Python*: `a if cond else b`)
+
+``` c
+printf("Hello, %s!\n", (argc > 1) ? argv[1] : "world");
+```
 
 ---
 

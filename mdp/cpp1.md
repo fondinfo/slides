@@ -595,7 +595,7 @@ groceries.erase(begin(groceries) + 1);  // remove elem at index
 
 >
 
-<http://tomamic.github.io/fondinfo/p3-composizione.html#/4>
+[Inserimento e rimozione in Python](p41-sequenze.html#/6)
 
 ---
 
@@ -617,6 +617,6 @@ for (int i = 0; i < 5; ++i) {
 
 >
 
-<http://tomamic.github.io/fondinfo/p3-composizione.html#/8>
+[Cicli su liste in Python](p41-sequenze.html#/3)
 
 
