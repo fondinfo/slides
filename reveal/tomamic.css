@@ -294,21 +294,28 @@ section.has-dark-background, section.has-dark-background h1, section.has-dark-ba
   color: midnightblue;
 }
 
-.reveal section > p:first-child {
+.reveal section > :not(aside):has(~ h1) {
   position: relative;
+  float: right;
+  clear: right;
+  margin: 0 0 10px 16px;
+  z-index: 200;
+  width: auto;
+  max-width: 420px;
+  font-size: 80%;
+}
+
+.reveal section > p:has(~ h1) {
   font-family: inherit;
   text-transform: inherit;
   text-align: center;
-  font-weight: inherit;
-  /*font-style: italic;*/
-  float: right;
-  margin: 0 0 10px 10px;
-  z-index: 200;
-  padding: 0px;
-  max-width: 400px;
+  padding: 0;
+  color: green;
+  font-style: italic;
+  font-weight: normal;
 }
 
-.reveal section > p:first-child img {
+.reveal section > :not(aside):has(~ h1) img {
   display: block;
   margin-left: auto;
   margin-right: auto;
@@ -320,30 +327,30 @@ section.has-dark-background, section.has-dark-background h1, section.has-dark-ba
   border-radius: 6px;
 }
 
-.reveal section.title-slide > p:first-child img {
+.reveal section.title-slide > :not(aside):has(~ h1) img {
   background: #ffffff00;
   width: 400px;
 }
 
-.reveal section > p:first-child img[alt*=large] {
+.reveal section > :not(aside):has(~ h1) img[alt*=large] {
   width: 400px;
 }
 
-.reveal section > p:first-child img[alt*=small] {
+.reveal section > :not(aside):has(~ h1) img[alt*=small] {
   width: 160px;
 }
 
-.reveal section > p:not(:first-child) img {
+.reveal section > h1 ~ p img {
     max-height: 425px;
     width: auto;
     max-width: 60%;
 }
 
-.reveal section > p:not(:first-child) img[alt*=small] {
+.reveal section > h1 ~ p img[alt*=small] {
     max-width: 40%;
 }
 
-.reveal section > p:not(:first-child) img[alt*=large] {
+.reveal section > h1 ~ p img[alt*=large] {
     max-height: 475px;
     max-width: 80%;
 }
@@ -362,11 +369,33 @@ section.has-dark-background, section.has-dark-background h1, section.has-dark-ba
     font-style: italic;
 }
 
-.reveal section > p:first-child, pre + p, blockquote + p {
+.reveal section > h1 ~ p {
+    text-align: center;
+}
+
+.reveal section > pre + p, .reveal section > blockquote + p, .reveal pre + p, .reveal blockquote + p, .reveal .note {
+    text-align: left;
     font-size: 80%;
     color: green;
     font-style: italic;
     font-weight: normal;
+}
+
+.reveal blockquote:empty {
+    display: none;
+}
+
+.reveal blockquote + p, .reveal .note {
+    margin-top: 24px;
+}
+
+.reveal blockquote + p::before, .reveal .note::before {
+    content: "";
+    display: block;
+    width: 220px;
+    height: 1px;
+    margin-bottom: 10px;
+    background: linear-gradient(to right, silver, transparent);
 }
 
 .reveal section blockquote {
@@ -498,9 +527,10 @@ code:before {
   text-shadow: 0 0 5px lightgrey;
 }
 
-.reveal section.title-slide {
+.reveal .slides section.title-slide {
   background: LightSteelBlue;
   color: white;
+  border-radius: 20px;
 }
 
 .reveal section.title-slide h1 {
@@ -611,3 +641,14 @@ table td, table th { padding: 2px; }
 .reveal .MathJax { color: black; }
 .reveal strong .MathJax { color: red; }
 .reveal em .MathJax { color: green; }
+
+.reveal .columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 32px;
+  align-items: start;
+}
+
+.reveal .columns pre {
+  width: 100%;
+}

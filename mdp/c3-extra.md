@@ -121,7 +121,6 @@ Risposta: tra poche slide
 
 ---
 
-![large](/images/scipy/c-array-array.svg)
 # ⭐ Matrici
 
 ``` c
@@ -139,6 +138,10 @@ for (int y = 0; y < ROWS; y++) {
     printf("\n");
 }
 ```
+
+***
+
+![large](/images/scipy/c-array-array.svg)
 
 - Righe consecutive in memoria
 - Come parametro: `int m[][COLS]`
@@ -466,13 +469,11 @@ int split(char s[], char sep, char *parts[], int max_parts) {
 
 ---
 
-| Modo | Significato | Il file... |
-|---|---|---|
-| `"r"` | lettura | deve esistere |
-| `"w"` | scrittura | viene creato, o *svuotato* |
-| `"a"` | aggiunta in fondo | viene creato se manca |
-
 # ⭐ fopen e fclose
+
+- `fopen`: apre il file, restituisce un `FILE *`
+    - `NULL` se l'apertura fallisce
+- `fclose`: *sempre*, a fine uso
 
 ``` c
 FILE *f = fopen("data.txt", "r");
@@ -484,11 +485,16 @@ if (f == NULL) {
 fclose(f);
 ```
 
-- `fopen`: apre il file, restituisce un `FILE *`
-    - `NULL` se l'apertura fallisce
+***
+
 - Stesse *modalità di apertura* di Python
     - ⚠️ `"w"` cancella il contenuto precedente
-- `fclose`: *sempre*, a fine uso
+
+| Modo | Significato | Il file... |
+|---|---|---|
+| `"r"` | lettura | deve esistere |
+| `"w"` | scrittura | viene creato, o *svuotato* |
+| `"a"` | aggiunta in fondo | viene creato se manca |
 
 ---
 

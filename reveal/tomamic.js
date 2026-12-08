@@ -53,6 +53,28 @@
                 elem.setAttribute('data-lang', lang);
             }
         }
+        for (var sec of document.querySelectorAll('.reveal .slides section:has(> hr)')) {
+            var cols = document.createElement('div');
+            cols.className = 'columns';
+            var col = document.createElement('div');
+            col.className = 'col';
+            cols.appendChild(col);
+            var h1 = sec.querySelector('h1');
+            var node = h1 ? h1.nextSibling : sec.firstChild;
+            while (node) {
+                var next = node.nextSibling;
+                if (node.tagName === 'HR') {
+                    node.remove();
+                    col = document.createElement('div');
+                    col.className = 'col';
+                    cols.appendChild(col);
+                } else {
+                    col.appendChild(node);
+                }
+                node = next;
+            }
+            sec.appendChild(cols);
+        }
         var fondinfo = document.querySelector('.reveal > .fondinfo');
         if (Reveal.isPrintView()) {
             var addFooterToPdf = () => {

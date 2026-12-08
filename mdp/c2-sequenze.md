@@ -250,7 +250,7 @@ int read_line(char s[], int cap) {
 ---
 
 ![](/images/repr/audio-cassette.png)
-![](/images/sys/peripherals.svg)
+![](/images/comp/desktop-computer.svg)
 # ⭐ I tre stream standard
 
 - **Stream**: sequenza di caratteri, letta o scritta *in ordine*
@@ -589,17 +589,17 @@ multiple definition of `square'
 
 # ⚠️ Librerie da collegare
 
-``` sh
-gcc main.c -o prog -lm
-```
-
 ``` txt
 undefined reference to `pow'
 ```
 
+- Anche questo è un errore del *linker*
 - Alcune librerie standard (`<math.h>`) vanno *collegate*
 - Opzione **`-lm`**, dopo i file sorgente
-- Anche questo è un errore del *linker*
+
+``` sh
+gcc main.c -o prog -lm
+```
 
 ---
 
@@ -647,26 +647,23 @@ Point midpoint(Point a, Point b) {
 ``` c
 #ifndef G2D_SVG_H
 #define G2D_SVG_H
-
 typedef struct { float x, y; } Point;
 typedef struct { int r, g, b; } Color;
 
-void g2d_init_canvas(int w, int h, const char *filename);
+void g2d_init_canvas(Point size, const char *filename);
 void g2d_set_color(Color c, int width);
 void g2d_draw_line(Point p1, Point p2);
 void g2d_draw_rect(Point pos, Point size);
 void g2d_draw_circle(Point center, float radius);
 void g2d_draw_polygon(const Point pts[], int n);
+void g2d_draw_text(const char *text, Point center, float size);
 void g2d_close_canvas(void);
-
 #endif
 ```
 
-- Piccola libreria in C che esporta il disegno in un file `.svg`
-
 >
 
-[g2d_svg.h](https://github.com/fondinfo/fondc/blob/main/g2d_svg/g2d_svg.h)
+Libreria che esporta il disegno in un file SVG: [g2d_svg.h](https://github.com/fondinfo/fondc/blob/main/g2d_svg/g2d_svg.h)
 
 ---
 
@@ -676,11 +673,12 @@ void g2d_close_canvas(void);
 #include "g2d_svg.h"
 
 int main(void) {
-    g2d_init_canvas(400, 400, "out.svg");
+    Point size = {400, 400};
+    g2d_init_canvas(size, "out.svg");
     Color blue = {40, 80, 220};
     Point center = {200, 200};
-    g2d_set_color(blue, 0);
-    g2d_draw_circle(center, 120);
+    g2d_set_color(blue, 0);  // or: (Color){40, 80, 220}
+    g2d_draw_circle(center, 120);  // or: (Point){200, 200}
     g2d_close_canvas();
     return 0;
 }
@@ -691,11 +689,9 @@ gcc -std=c11 -Wall -Wextra main.c g2d_svg.c -o draw -lm
 ./draw
 ```
 
-- Esempio completo di progetto multi-file: `#include`, `struct` e linker (`-lm`)
-
 >
 
-[esempio.c](https://github.com/fondinfo/fondc/blob/main/g2d_svg/esempio.c)
+Esempio completo di progetto multi-file: [esempio.c](https://github.com/fondinfo/fondc/blob/main/g2d_svg/esempio.c)
 
 ---
 

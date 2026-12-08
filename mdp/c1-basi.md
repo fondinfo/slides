@@ -161,14 +161,6 @@ x = x + 1;        // ???
 
 ---
 
-| Python | C |
-|---|---|
-| `a // b` | `a / b` (tra interi) |
-| `a ** b` | `pow(a, b)` (`<math.h>`) |
-| `and`, `or`, `not` | `&&`, `\|\|`, `!` |
-| `i += 1` | `i++`, `i += 1` |
-| `x = y = 0` | idem |
-
 # 💡 Operatori: da Python a C
 
 ``` c
@@ -181,6 +173,16 @@ printf("%d\n", -7 % 3);    // -1
 - Per avere un reale: almeno un operando `float`
 - Cast: `(float) a / b`
 - `%` con negativi: *diverso da Python*
+
+***
+
+| Python | C |
+|---|---|
+| `a // b` | `a / b` (tra interi) |
+| `a ** b` | `pow(a, b)` (`<math.h>`) |
+| `and`, `or`, `not` | `&&`, `\|\|`, `!` |
+| `i += 1` | `i++`, `i += 1` |
+| `x = y = 0` | idem |
 
 ---
 
@@ -524,15 +526,21 @@ Python non ha questo problema: perché?
 
 ---
 
+``` txt
+0 1 2 3
+1 2 3 4
+2 3 4 5
+```
+
+``` txt
+2 3 4 5
+1 2 3 4
+0 1 2 3
+```
+
 # Distanza dagli angoli
 
 - Chiedere due interi $w$ e $h$
 - Stampare due tabelle con la distanza di Manhattan
     1. Dall'angolo in alto a sinistra
     2. Dall'angolo in basso a sinistra
-
-``` txt
-0 1 2 3
-1 2 3 4
-2 3 4 5
-```
