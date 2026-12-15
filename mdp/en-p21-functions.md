@@ -75,8 +75,8 @@ main()  # remove, if importing the module elsewhere
 ![](/images/fun/fun-inc.svg)
 # ⭐ Function Parameters
 
-- **Formal parameters**: names used in the *definition*
-- **Actual parameters**: values passed at the *call*
+- **Parameters** (*formal parameters*): names used in the *definition*
+- **Arguments** (*actual parameters*): values passed at the *call*
 - Parameters passed “*by object*”
     - External variables: not reassigned
     - Actions on mutable objects: permanent
@@ -90,6 +90,28 @@ def main():
     inc(x)  # what's `x` now? print it
 
 main()
+```
+
+---
+
+# 💡 Local and Global Variables
+
+- **Local** variables and **parameters**: defined inside a function
+    - Not visible outside their function
+- **Global** variables (e.g. constants): defined outside all functions
+    - Accessible for *reading* from any function
+- To *modify* them (`=`, `+=`, …), declare **`global`**
+    - Without `global`, Python treats the name as local → `UnboundLocalError`
+
+``` py
+k = 10  # global variable
+
+def show(x):
+    print(x + k)  # ok: reading a global
+
+def inc(x):
+    global k      # required to modify k!
+    k += x        # without `global k`: UnboundLocalError
 ```
 
 ---

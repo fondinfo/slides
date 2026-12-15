@@ -221,7 +221,7 @@ b1.multiple_move(2)
     - Generati durante l'elaborazione del metodo
     - Nomi cancellati dopo l'uscita dal metodo
 - *Variabili globali*: definite fuori da tutte le funzioni
-    - Usare sono se strettamente necessario
+    - Usare solo se strettamente necessario
     - Meglio avere qualche parametro in più, per le funzioni
 
 ---
