@@ -1,5 +1,3 @@
-## [Home](/)
-
 ## Programming
 
 - [Problem solving](/slides/en-p11-probsolv.html) - [Basics](/slides/en-p12-basics.html) - [Loops](/slides/en-p13-loops.html)
