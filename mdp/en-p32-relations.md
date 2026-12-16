@@ -291,6 +291,46 @@ class Turtle(Actor):
 
 ---
 
+![](/images/oop/strawman.png)
+# 🧪 Mock Object
+
+- *Unit test*: test *only one object* at a time
+- If another object is needed, a **mock** is created
+- Mock: methods with predefined responses
+
+``` py
+class TurtleTest(TestCase):
+    def test_collide_ball(self):
+        arena = Mock()  # from unittest.mock
+        ball = Mock(spec=Ball)  # to fool isinstance
+        arena.size.return_value = (480, 360)
+        arena.current_keys.return_value = []
+        arena.collisions.return_value = [ball]
+        turtle = TurtleHero((230, 170))
+        turtle.move(arena)  # hit
+        turtle.move(arena)  # no effect
+        self.assertEqual(turtle.lives(), 2)
+```
+
+>
+
+<https://fondinfo.github.io/play/?c21_bouncetest.py>
+
+---
+
+# Further Testing Topics
+
+- Additional `unittest` features
+    - *Fixtures* (`setUp` / `tearDown`)
+    - *Exceptions* (`assertRaises`)
+    - *Test suite* and *test discovery* (`python -m unittest`)
+    - *Skipping* (`@unittest.skip`)
+    - Advanced mocks, `patch`, call verification
+    - [Official documentation](https://docs.python.org/3/library/unittest.html)
+- Another widely used external module: `pytest`
+
+---
+
 # 🏊 Exercises
 
 ---

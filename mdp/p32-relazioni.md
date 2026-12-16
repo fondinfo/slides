@@ -291,6 +291,46 @@ class Turtle(Actor):
 
 ---
 
+![](/images/oop/strawman.png)
+# 🧪 Test con oggetti fantoccio
+
+- *Unit test* : testare *un solo oggetto* alla volta
+- Se serve qualche altro oggetto, si crea un **mock**
+- Fantoccio: metodi con risposte predefinite
+
+``` py
+class TurtleTest(TestCase):
+    def test_collide_ball(self):
+        arena = Mock()  # from unittest.mock
+        ball = Mock(spec=Ball)  # to fool isinstance
+        arena.size.return_value = (480, 360)
+        arena.current_keys.return_value = []
+        arena.collisions.return_value = [ball]
+        turtle = TurtleHero((230, 170))
+        turtle.move(arena)  # hit
+        turtle.move(arena)  # no effect
+        self.assertEqual(turtle.lives(), 2)
+```
+
+>
+
+<https://fondinfo.github.io/play/?c21_bouncetest.py>
+
+---
+
+# Approfondimento sui test
+
+- Ulteriori funzionalità di `unittest`
+    - *Fixture* (`setUp` / `tearDown`)
+    - *Eccezioni* (`assertRaises`)
+    - *Test suite* e *test discovery* (`python -m unittest`)
+    - *Skipping* (`@unittest.skip`)
+    - Mock avanzati, patch, verifica delle chiamate
+    - [Documentazione ufficiale](https://docs.python.org/3/library/unittest.html)
+- Altro modulo, esterno ma molto diffuso: `pytest`
+
+---
+
 # 🏊 Esercizi
 
 ---

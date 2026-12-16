@@ -336,3 +336,183 @@ except ZeroDivisionError:
     - Loop infiniti
     - Letture di porzioni di memoria non allocata
     - Rilascio improprio della memoria
+
+---
+
+# Testing
+
+---
+
+# ⭐ Testing
+
+> Le operazioni di testing possono individuare la presenza di errori nel software ma non ne possono dimostrare la correttezza. *(E. Dijkstra)*
+
+> Eseguire un programma con l'intento di trovare errori. *(Glen Myers, The art of Software Testing)*
+
+- Verificare sistema in un insieme abbastanza ampio di casi...
+- → plausibile comportamento analogo anche nelle restanti situazioni
+
+---
+
+![large](/images/dev/v-model.svg)
+# ⭐ Classificazione dei test
+
+- Tipi di test
+    - **White box** (*in the small*)
+    - **Black box** (*in the large*)
+- Livelli di test
+    - *Unit test*
+    - *Integration test*
+    - *System test*
+- Ripetizione di test
+    - *Regression test*
+
+>
+
+<http://people.cs.aau.dk/~normark/oop-csharp/html/notes/test-book.html>
+
+---
+
+# ⭐ Testabilità
+
+- *Qualità* software che facilitano rilevazione errori
+    - **Osservabilità** – Disponibili i risultati dei test
+    - **Controllabilità** – Possibilità di impostare ingressi e stato del programma prima di eseguire un test
+    - **Decomponibilità** – Programma diviso in parti che possono essere testate individualmente
+    - **Comprensibilità** – Si capisce il comportamento corretto (desiderato) del programma
+- → Sviluppo per testabilità
+    - Si possono scrivere i test prima ancora del programma
+    - *Test driven development, TDD*
+
+---
+
+
+# White-box testing
+
+---
+
+# ⭐ White-box testing
+
+- Test basati sulla conoscenza della struttura interna del codice
+- Un errore non può essere scoperto se la parte di codice che lo contiene non viene mai eseguita
+- **Statement test**
+    - Insieme di test T tali che, eseguendo su tutti i casi di T il programma P, ogni istruzione di P venga eseguita almeno una volta (test utopia?)
+    - **Branch test** (copertura delle decisioni)
+    - **Branch & condition test** (… condizioni)
+
+---
+
+# ⭐ Basic path testing
+
+- Obiettivo: coprire tutte le istruzioni e condizioni (*white box*)
+- Scegliere insieme minimo di percorsi per copertura
+    - Tracciare diagramma di flusso
+    - Astrarre il diagramma in un grafo di flusso
+    - Complessità ciclomatica `n` = metrica di test
+    - Trovare `n` casi di test che seguono ciascun cammino indipendente
+- *Cammino*: sequenza di comandi, da inizio a fine
+- *Cammino indipendente*: aggiunge almeno una nuova istruzione rispetto ai cammini già identificati
+
+---
+
+![large](/images/dev/flow-chart.png)
+# 🛠️ Diagramma di flusso
+
+``` py
+def f():
+    # entry
+    while a:
+        x()
+        if b:
+            if c: y()
+            else: z()
+            # p
+        else:
+             v()
+             w()
+        # q
+    # exit: r
+```
+
+---
+
+![large](/images/dev/flow-graph.png)
+# ⭐ Grafo di flusso
+
+- Da diagramma di flusso, piccola astrazione
+- **Complessità ciclomatica**
+    - Numero di possibili cammini indipendenti
+- Dalla teoria dei grafi
+    - Numero di nodi predicato + 1, o...
+    - Numero di regioni del grafo di flusso <br>&nbsp;
+- `A, r`
+- `A, X, B, C, Y, p, q… A, r`
+- `A, X, B, C, Z, p, q… A, r`
+- `A, X, B, V, W, q… A, r`
+
+---
+
+
+# Black box testing
+
+---
+
+![large](/images/dev/black-box.svg)
+# ⭐ Black box testing
+
+- White-box testing:
+    - Impossibile per grandi sistemi
+- ⇒ Sistema = scatola nera
+    - Test case da specifiche dei requisiti
+    - Verifica di corrispondenze tra input e output
+- Desiderata: trovare errori...
+    - *Funzionali* : risultati corretti, per dati input di un metodo?
+    - *Interfaccia* : dati passati correttamente tra i metodi?
+    - *Efficienza* : il metodo è abbastanza veloce?
+
+---
+
+# ⭐ Partizioni d’equivalenza
+
+- Partizionamento ingressi in **classi di equivalenza**
+    - Irrealistico testare tutti i possibili ingressi (es. `sqrt`)
+    - Ipotesi: sufficiente testare un solo caso per classe
+    - Si includono casi limite e valori non validi
+    - Precondizioni: riducono il numero di casi di test
+
+``` py
+def swap_elements(v: list, i: int, j: int):
+    '''
+    Exchange element i and j in list v
+    v: empty, one element, more elements
+    i, j: one or both indexes out of range...
+          or both in range: i < j, i > j, i = j
+    '''
+    # ...
+```
+
+---
+
+# 🧪 Testare Ball
+
+- Classi di equivalenza per il movimento
+    - Dentro l'arena
+    - Contro ciascuno dei bordi
+    - Contro ciascuno degli angoli
+    - Oltre ciascuno dei bordi
+- Test degli urti
+    - Contro fantasma
+    - Contro tartaruga
+    - Contro altra pallina
+    - Per ogni personaggio, considerare la posizione rispetto alla pallina <br> alto / basso / destra / sinistra
+
+---
+
+# ⭐ Regression testing
+
+- Scopo: trovare errori di regressione
+    - Errori in un programma che prima era corretto, ed è stato modificato di recente
+    - Un errore di regressione è un errore che prima non c’era
+- Dopo la modifica di una parte `P` nel programma `Q`
+    - Testare che la parte `P` funzioni correttamente
+    - Testare che l’intero programma `Q` non sia stato danneggiato dalla modifica

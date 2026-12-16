@@ -18,7 +18,7 @@
 
 ## Approfondimento
 
-- [Sviluppo](/slides/p33-sviluppo.html) - [Collaudo](p34-collaudo.html)
+- [Sviluppo](/slides/p33-sviluppo.html)
 - [Analisi dei dati in Python](/slides/scipy.html)
 - [Backtracking](/slides/p52-backtrack.html) - [Minimax](/slides/p53-minimax.html)
 - Linguaggio C: [Basi](/slides/c1-basi.html) - [Sequenze](/slides/c2-sequenze.html) - [Extra](/slides/c3-extra.html)

@@ -18,8 +18,8 @@
 
 ## Further Topics
 
-- [Development](/slides/en-p33-develop.html) - [Testing](en-p34-testing.html)
-- [Data Analisys in Python](/slides/scipy.html)
+- [Development](/slides/en-p33-develop.html)
+- [Data Analysis in Python](/slides/scipy.html)
 - [Backtracking](/slides/en-p52-backtrack.html) - [Minimax](/slides/en-p53-minimax.html)
 
 *(CTRL+P to save slides as PDF files)*

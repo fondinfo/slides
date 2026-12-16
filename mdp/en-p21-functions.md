@@ -166,6 +166,7 @@ g2d.main_loop(tick)  # call tick 30 times/second
 - **Annotations**: useful for documenting the type of parameters and result
     - But no verification!
 - **Docstring**: textual description of a function
+- **Contract**: *preconditions* (required inputs) and *postconditions* (guaranteed result)
 - **`help`**: function to display documentation
 
 ``` py
@@ -175,6 +176,7 @@ def hypotenuse(leg1: float, leg2: float) -> float:
     given both its legs (catheti).
     '''
     return sqrt(leg1 ** 2 + leg2 ** 2)
+```
 
 ---
 

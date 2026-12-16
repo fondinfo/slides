@@ -463,6 +463,89 @@ def tick():
 
 ---
 
+# Test di un oggetto
+
+---
+
+# 🧪 Come collaudare il codice?
+
+- Usare un *debugger* per valutare espressioni in fase di esecuzione
+    - Si può decidere cosa valutare a seconda del flusso di esecuzione e dei valori generati, senza ricompilare
+- Istruzioni di *stampa* all'interno del programma
+    - Valore di espressioni scritto a console o su file di log
+- Entrambi gli stili, scarsamente *automatizzati*
+    - Necessità di intervento attivo durante i test
+    - Giudizio dei risultati da parte dell'utente
+    - Quali valori analizzare? Sono coerenti?
+- Scarsamente *componibili*
+    - Difficile controllare molte espressioni nel debugger
+    - “*Scroll blindness*”: troppe istruzioni di stampa ⇒ codice poco leggibile
+
+---
+
+# 🧪 Libreria unittest
+
+- I test `unittest` non richiedono continuo intervento o giudizio da parte dell'utente
+- Facile eseguire molti test assieme, su un certo progetto
+- Come definire un test?
+    - Creare una sottoclasse di `unittest.TestCase`
+    - Scrivere metodi di test, denominati con prefisso `test`
+    - Per controllare la validità di una espressione, usare `assertTrue(bool)`
+
+---
+
+# 🧪 Esempio di test
+
+- Controllare che una pallina rimbalzi correttamente all'angolo
+
+``` py
+import unittest
+from c06_ball import Ball, ARENA_W, ARENA_H, BALL_W, BALL_H
+
+MAX_X, MAX_Y = ARENA_W - BALL_W, ARENA_H - BALL_H
+
+class SimpleTest(unittest.TestCase):
+
+    def test_corner(self):
+        b = Ball(MAX_X, MAX_Y)  # dx = 4, dy = 4
+        b.move()
+        self.assertTrue(b.pos() == (MAX_X - 4, MAX_Y - 4))
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+>
+
+<https://fondinfo.github.io/play/?c21_simpletest.py>
+
+---
+
+# 🧪 Test parametrizzato
+
+- Ogni sottotest in contesto `with`
+    - Eseguiti tutti, anche se uno fallisce
+
+``` py
+class ParamBallTest(unittest.TestCase):
+
+    def test_move(self):
+        test_values = [ (40, 80, 44, 84),
+                        (40, MAX_Y - 4, 44, MAX_Y),
+                        (40, MAX_Y, 44, MAX_Y - 4),
+                        (MAX_X - 4, 80, MAX_X, 84),
+                        (MAX_X, 80, MAX_X - 4, 84) ]
+
+        for param in test_values:
+            with self.subTest(param=param):  # sub-test context
+                x0, y0, x1, y1 = param
+                b = Ball(x0, y0)
+                b.move()
+                self.assertTrue(b.pos() == (x1, y1))
+```
+
+---
+
 # 🏊 Esercizi
 
 ---

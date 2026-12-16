@@ -465,6 +465,89 @@ def tick():
 
 ---
 
+# Testing an Object
+
+---
+
+# 🧪 How to Test Code?
+
+- Use a *debugger* to evaluate expressions at runtime
+    - You can decide what to evaluate depending on the execution flow and generated values, without recompiling
+- *Print* statements within the program
+    - Expression value written to console or log file
+- Both styles are poorly *automated*
+    - Requires active intervention during tests
+    - User judgment of results
+    - Which values to analyze? Are they consistent?
+- Poorly *composable*
+    - Difficult to control many expressions in the debugger
+    - “*Scroll blindness*”: too many print statements ⇒ less readable code
+
+---
+
+# 🧪 Unittest Library
+
+- `unittest` tests do not require continuous user intervention or judgment
+- Easy to run many tests together on a given project
+- How to define a test?
+    - Create a subclass of `unittest.TestCase`
+    - Write test methods, named with the `test` prefix
+    - To check the validity of an expression, use `assertTrue(bool)`
+
+---
+
+# 🧪 Test Example
+
+- Check that a ball bounces correctly at the corner
+
+``` py
+import unittest
+from c06_ball import Ball, ARENA_W, ARENA_H, BALL_W, BALL_H
+
+MAX_X, MAX_Y = ARENA_W - BALL_W, ARENA_H - BALL_H
+
+class SimpleTest(unittest.TestCase):
+
+    def test_corner(self):
+        b = Ball(MAX_X, MAX_Y)  # dx = 4, dy = 4
+        b.move()
+        self.assertTrue(b.pos() == (MAX_X - 4, MAX_Y - 4))
+
+if __name__ == "__main__":
+    unittest.main()
+```
+
+>
+
+<https://fondinfo.github.io/play/?c21_simpletest.py>
+
+---
+
+# 🧪 Parameterized Test
+
+- Each subtest in a `with` context
+    - All executed, even if one fails
+
+``` py
+class ParamBallTest(unittest.TestCase):
+
+    def test_move(self):
+        test_values = [ (40, 80, 44, 84),
+                        (40, MAX_Y - 4, 44, MAX_Y),
+                        (40, MAX_Y, 44, MAX_Y - 4),
+                        (MAX_X - 4, 80, MAX_X, 84),
+                        (MAX_X, 80, MAX_X - 4, 84) ]
+
+        for param in test_values:
+            with self.subTest(param=param):  # sub-test context
+                x0, y0, x1, y1 = param
+                b = Ball(x0, y0)
+                b.move()
+                self.assertTrue(b.pos() == (x1, y1))
+```
+
+---
+
 # 🏊 Exercises
 
 ---

@@ -336,3 +336,177 @@ except ZeroDivisionError:
     - Infinite loops
     - Reads from unallocated memory portions
     - Improper memory release
+
+---
+
+# ⭐ Testing
+
+> Testing operations can detect the presence of errors in software but cannot prove its correctness. *(E. Dijkstra)*
+
+> Executing a program with the intent of finding errors. *(Glen Myers, The Art of Software Testing)*
+
+- Verify the system in a sufficiently large set of cases...
+- → plausible similar behavior in remaining situations as well
+
+---
+
+![large](/images/dev/v-model.svg)
+# ⭐ Test Classification
+
+- Types of tests
+    - **White box** (*in the small*)
+    - **Black box** (*in the large*)
+- Levels of tests
+    - *Unit test*
+    - *Integration test*
+    - *System test*
+- Test repetition
+    - *Regression test*
+
+>
+
+<http://people.cs.aau.dk/~normark/oop-csharp/html/notes/test-book.html>
+
+---
+
+# ⭐ Testability
+
+- Software *quality* that facilitates error detection
+    - **Observability** – Test results are available
+    - **Controllability** – Possibility to set program inputs and state before running a test
+    - **Decomposability** – Program divided into parts that can be tested individually
+    - **Understandability** – The correct (desired) behavior of the program is understood
+- → Development for testability
+    - Tests can be written even before the program
+    - *Test driven development, TDD*
+
+---
+
+# White-box testing
+
+---
+
+# ⭐ White-box testing
+
+- Tests based on knowledge of the internal code structure
+- An error cannot be discovered if the code part containing it is never executed
+- **Statement test**
+    - A set of tests T such that, by executing program P on all cases of T, every instruction of P is executed at least once (utopian test?)
+    - **Branch test** (decision coverage)
+    - **Branch & condition test** (… conditions)
+
+---
+
+# ⭐ Basic path testing
+
+- Objective: cover all instructions and conditions (*white box*)
+- Choose minimum set of paths for coverage
+    - Draw flow diagram
+    - Abstract the diagram into a flow graph
+    - Cyclomatic complexity `n` = test metric
+    - Find `n` test cases that follow each independent path
+- *Path*: sequence of commands, from beginning to end
+- *Independent path*: adds at least one new instruction compared to already identified paths
+
+---
+
+![large](/images/dev/flow-chart.png)
+# 🛠️ Flow Diagram
+
+``` py
+def f():
+    # entry
+    while a:
+        x()
+        if b:
+            if c: y()
+            else: z()
+            # p
+        else:
+             v()
+             w()
+        # q
+    # exit: r
+```
+
+---
+
+![large](/images/dev/flow-graph.png)
+# ⭐ Flow Graph
+
+- From flow diagram, small abstraction
+- **Cyclomatic complexity**
+    - Number of possible independent paths
+- From graph theory
+    - Number of predicate nodes + 1, or...
+    - Number of regions of the flow graph
+- `A, r`
+- `A, X, B, C, Y, p, q… A, r`
+- `A, X, B, C, Z, p, q… A, r`
+- `A, X, B, V, W, q… A, r`
+
+---
+
+# Black box testing
+
+---
+
+![large](/images/dev/black-box.svg)
+# ⭐ Black box testing
+
+- White-box testing:
+    - Impossible for large systems
+- ⇒ System = black box
+    - Test cases from requirements specifications
+    - Verification of correspondences between input and output
+- Desired: find errors...
+    - *Functional*: correct results for given method inputs?
+    - *Interface*: data correctly passed between methods?
+    - *Efficiency*: is the method fast enough?
+
+---
+
+# ⭐ Equivalence Partitions
+
+- Partitioning inputs into **equivalence classes**
+    - Unrealistic to test all possible inputs (e.g., `sqrt`)
+    - Hypothesis: sufficient to test only one case per class
+    - Includes boundary cases and invalid values
+    - Preconditions: reduce the number of test cases
+
+``` py
+def swap_elements(v: list, i: int, j: int):
+    '''
+    Exchange element i and j in list v
+    v: empty, one element, more elements
+    i, j: one or both indexes out of range...
+          or both in range: i < j, i > j, i = j
+    '''
+    # ...
+```
+
+---
+
+# 🧪 Testing Ball
+
+- Equivalence classes for movement
+    - Inside the arena
+    - Against each of the edges
+    - Against each of the corners
+    - Beyond each of the edges
+- Collision tests
+    - Against ghost
+    - Against turtle
+    - Against another ball
+    - For each character, consider its position relative to the ball <br> top / bottom / right / left
+
+---
+
+# ⭐ Regression testing
+
+- Purpose: find regression errors
+    - Errors in a program that was previously correct and has been recently modified
+    - A regression error is an error that was not there before
+- After modifying part `P` in program `Q`
+    - Test that part `P` functions correctly
+    - Test that the entire program `Q` has not been damaged by the modification
