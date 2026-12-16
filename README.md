@@ -1,4 +1,6 @@
-## Programmazione
+## Slide
+
+### Programmazione
 
 - [Problem solving](/slides/p11-probsolv.html) - [Basi](/slides/p12-basi.html) - [Iterazioni](/slides/p13-cicli.html)
 - [Funzioni](/slides/p21-funzioni.html)
@@ -6,7 +8,7 @@
 - [Sequenze](/slides/p41-sequenze.html) - [Matrici](/slides/p42-matrici.html)
 - [Ricorsione](/slides/p51-ricorsione.html)
 
-## Teoria
+### Teoria
 
 - [Logica](/slides/t11-logica.html)
 - [Codifica](/slides/t21-codifica.html) - [Multimedia](/slides/t22-multimedia.html)
@@ -14,7 +16,7 @@
 - [Regex](/slides/t41-regex.html) - [Grammatiche](/slides/t42-grammatiche.html) - [Automi](/slides/t43-automi.html)
 - [Complessità](/slides/t51-complessita.html)
 
-## Approfondimento
+### Approfondimento
 
 - [Sviluppo](/slides/p33-sviluppo.html)
 - [Analisi dei dati in Python](/slides/scipy.html)
