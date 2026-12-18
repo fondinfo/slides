@@ -121,7 +121,7 @@ class ParamBallTest(unittest.TestCase):
 
 ---
 
-![](/images/oop/strawman.png)
+![](/images/dev/strawman.png)
 # 🧪 Oggetto fantoccio
 
 - *Unit test* : testare *un solo oggetto* alla volta

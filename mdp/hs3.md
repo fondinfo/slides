@@ -585,7 +585,7 @@ False
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # Folders
 
 ``` hs
@@ -1428,7 +1428,7 @@ instance Functor (Either a) where
 
 ---
 
-![](/images/oop/actors.svg)
+![](/images/games/actors.svg)
 # Ex.: Actor typeclass
 
 - Define a `Actor` typeclass, for things that can be moved
@@ -1536,7 +1536,7 @@ ghci> take 5 $ randoms (mkStdGen 11) :: [Bool]
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # Random in a range
 
 - `randomR`: single random value within a defined range

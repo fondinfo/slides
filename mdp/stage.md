@@ -1,4 +1,4 @@
-![](/images/misc/videogames.png)
+![](/images/games/videogames.png)
 # Creare un videogioco in Python
 ## Stage formativo — 08-12 giugno 2026 <br> Ingegneria dell'Informazione
 

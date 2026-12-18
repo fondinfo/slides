@@ -249,7 +249,7 @@ big_enough = radius > 50  # rhs expression holds the value, already
 
 ---
 
-![](/images/repr/logical-problem.png)
+![](/images/math/treasure-chests.svg)
 # 💡️ Logical Connectives
 
 - In logic, Boolean operators to *link* propositions into a more complex form

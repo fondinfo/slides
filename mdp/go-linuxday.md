@@ -89,7 +89,7 @@ myBlue := Color{10, 10, 200}  // each component in 0..255
 
 ---
 
-![large](/images/oop/raster-coord.png)
+![large](/images/games/raster-coord.png)
 # Disegno nel browser
 
 ``` go
@@ -177,7 +177,7 @@ for i := 0; i < 5; i++ {
 
 ---
 
-![](/images/draw/color-grid.svg) ![](/images/oop/raster-tile.png)
+![](/images/draw/color-grid.svg) ![](/images/repr/raster-tile.svg)
 # ⏩ Griglia di colori
 
 ``` go
@@ -255,7 +255,7 @@ func main() {
 
 ---
 
-![](/images/oop/anim-bounce.png)
+![](/images/games/anim-bounce.svg)
 # ⏩ Funzione per rimbalzi
 
 - Le funzioni forniscono limitata astrazione
@@ -305,7 +305,7 @@ Come in *C*, ma *senza* “aritmetica”
 
 ---
 
-![](/images/oop/basic-object.svg)
+![](/images/dev/basic-object.svg)
 # Oggetto
 
 - Rappresenta un *oggetto fisico* o un *concetto* del dominio
@@ -316,7 +316,7 @@ Come in *C*, ma *senza* “aritmetica”
 
 ---
 
-![](/images/oop/cookie-cutter.png)
+![](/images/dev/cookie-cutter.png)
 # Tipi e oggetti
 
 - Ogni *oggetto* ha un tipo *`struct`* di origine, ~ *classe*
@@ -327,7 +327,7 @@ Come in *C*, ma *senza* “aritmetica”
 
 ---
 
-![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
+![](/images/dev/ball-object.svg) ![](/images/dev/ball-uml.svg) Class diagram UML
 # Definizione del tipo
 
 - **Incapsulamento** dei dati
@@ -349,7 +349,7 @@ func NewBall(pos Point) *Ball {
 
 ---
 
-![](/images/oop/bob-builder.jpg)
+![](/images/dev/bob-builder.jpg)
 # Costruzione oggetti
 
 - **`NewBall`**: funzione *costruttore*
@@ -461,7 +461,7 @@ Println(groceries)                      // guess!
 
 ---
 
-![](/images/fun/shopping-list.jpg)
+![](/images/fun/shopping-list.png)
 # Range loop su liste
 
 ``` go
@@ -525,7 +525,7 @@ Funzioni `strings.Join` e `strings.Split`
 
 ---
 
-![](/images/oop/ball-arena.svg)
+![](/images/games/ball-arena.svg)
 # Composizione
 
 - Associazione **has-a**, **part-of** tra oggetti
@@ -552,7 +552,7 @@ func main() {
 
 ---
 
-![large](/images/oop/carnivora.png)
+![large](/images/dev/carnivora.png)
 # 🌱️ Relazione is-a
 
 - **Classificazione**, es. in biologia
@@ -568,7 +568,7 @@ func main() {
 
 ---
 
-![](/images/oop/animals.png)
+![](/images/dev/animals.png)
 # Fattoria parlante
 
 - Noi definiremo una **interfaccia** come astrazione di base
@@ -584,7 +584,7 @@ type Animal interface {
 
 ---
 
-![](/images/oop/polymorphism.png)
+![](/images/dev/polymorphism.png)
 # Duck typing
 
 - Basta che i *tipi concreti* implementino i metodi dell'interfaccia!
@@ -605,7 +605,7 @@ func (c *Cat) Say() {
 
 ---
 
-![](/images/oop/peppa.png)
+![](/images/dev/peppa.png)
 # Lista di oggetti
 
 ``` py
@@ -632,7 +632,7 @@ I am George Pig. I say: OINK!
 
 ---
 
-![](/images/oop/actors.svg)
+![](/images/games/actors.svg)
 # Interfaccia dei personaggi
 
 - `Actor`: *interfaccia*
@@ -687,7 +687,7 @@ func (g *Ghost) Move() {
 
 ---
 
-![](/images/oop/actor.svg)
+![](/images/games/actor.svg)
 # ⏩ Sostituzione
 
 ``` go
@@ -733,7 +733,7 @@ func (g *Ghost) Move() {
 
 ---
 
-![](/images/oop/collision.svg) ![](/images/oop/reflection.png)
+![](/images/games/collision.svg) ![](/images/games/reflection.png)
 # Collisioni
 
 - Molti algoritmi di *collision detection*
@@ -802,7 +802,7 @@ func main() {
 
 ---
 
-![](/images/oop/bounce.png)
+![](/images/games/bounce.png)
 # Controllo da tastiera
 
 ``` go

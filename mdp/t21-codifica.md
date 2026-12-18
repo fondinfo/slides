@@ -471,7 +471,7 @@ math.isclose(x, y) → True
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # Caratteri e testo
 
 ---

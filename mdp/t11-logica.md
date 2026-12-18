@@ -249,7 +249,7 @@ big_enough = radius > 50  # rhs expression holds the value, already
 
 ---
 
-![](/images/repr/logical-problem.png)
+![](/images/math/treasure-chests.svg)
 # 💡️ Connettivi logici
 
 - In logica, operatori booleani per *legare* proposizioni in forma più complessa

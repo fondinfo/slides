@@ -212,32 +212,7 @@ days = "mon|wed|fri".split("|")  # ["mon", "wed", "fri"]
 
 ---
 
-![large](/images/fun/list-monster.svg)
-# 🧪 Unpacking
-
-- Unpacking for any sequence
-    - *Corresponding number* of variables
-
-``` py
-a, b, c = [1, 2, 3]  # try also: "123"
-```
-
-- *Starred* assignment
-    - Capturing a subsequence into a list
-
-``` py
-head, *tail = [1, 2, 3, 4, 5]  # most common
-# head = 1; tail = [2, 3, 4, 5]
-
-*init, last = [1, 2, 3, 4, 5]  # or, range(1, 6)…
-# init = [1, 2, 3, 4]; last = 5
-
-fst, snd, *middle, lst = [1, 2, 3, 4, 5]  # guess…
-```
-
----
-
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 🧪 Loops on strings
 
 - The `for` loop iterates over the values of any sequence
@@ -260,7 +235,7 @@ for c in line:
 
 ---
 
-![](/images/fun/brackets.svg)
+![](/images/comp/brackets.svg)
 # 🧪 Text between markers
 
 - From a text, transcribe only parts enclosed between `<` and `>`
@@ -330,6 +305,31 @@ a, b = b, a
 
 ---
 
+![large](/images/fun/list-monster.svg)
+# 🧪 Unpacking
+
+- Unpacking for any sequence
+    - *Corresponding number* of variables
+
+``` py
+a, b, c = [1, 2, 3]  # try also: "123"
+```
+
+- *Starred* assignment
+    - Capturing a subsequence into a list
+
+``` py
+head, *tail = [1, 2, 3, 4, 5]  # most common
+# head = 1; tail = [2, 3, 4, 5]
+
+*init, last = [1, 2, 3, 4, 5]  # or, range(1, 6)…
+# init = [1, 2, 3, 4]; last = 5
+
+fst, snd, *middle, lst = [1, 2, 3, 4, 5]  # guess…
+```
+
+---
+
 ![](/images/fun/rollinz.jpg)
 # ⭐ Set
 
@@ -393,7 +393,7 @@ See: [get](https://docs.python.org/3/library/stdtypes.html#dict.get),
 
 ``` py
 values = {(0, 0): 5, (1, 1): 8,
-          (2, 2): 3, (1, 3): 6}  # dict[(int, int), int]
+          (2, 2): 3, (1, 3): 6}  # dict[tuple[int, int], int]
 
 x = int(input("Col? "))
 y = int(input("Row? "))
@@ -472,7 +472,7 @@ for i, val in enumerate(groceries):  # ~ zip(range(4), groceries)
 # 0 spam § 1 egg § 2 bacon § 3 sausage §
 
 e = list(enumerate(groceries))  # if you *really* need a list
-[(0, "spam"), (1, "egg"), (2, "bacon"), (3, "sausage")]
+# [(0, "spam"), (1, "egg"), (2, "bacon"), (3, "sausage")]
 ```
 
 ---
@@ -516,7 +516,7 @@ vals = sorted([2, 4, -2, -1, -5], key=abs)  # [-1, 2, -2, 4, -5]
 ``` py
 from operator import itemgetter
 records = [("Joe", 150), ("Rob", 310), ("Alb", 600), ("Din", 250)]
-r1  = sorted(records, key=itemgetter(0))
+r1 = sorted(records, key=itemgetter(0))
 # [("Alb", 600), ("Din", 250), ("Joe", 150), ("Rob", 310)]
 r2 = sorted(records, key=itemgetter(1), reverse=True)
 # [("Alb", 600), ("Rob", 310), ("Din", 250), ("Joe", 150)]
@@ -524,50 +524,7 @@ r2 = sorted(records, key=itemgetter(1), reverse=True)
 
 ---
 
-![](/images/fun/legomap.png)
-# 🥷 Map
-
-- Parameters: function `f`, sequence `l`
-    - *(Higher-order function)*
-- `f` applied to each value in `l`
-- Result: *lazy* sequence of results
-
-``` py
-vals = [-2, -1, 0, 1, 2]  # or, range(-2, 3)
-for v in map(abs, vals):
-    print(v, end="\t")
-# 2    1    0    1    2
-```
-
-``` py
-vals = [1, 2]
-vals += map(int, "3,4,5".split(","))  # [1, 2, 3, 4, 5]
-```
-
->
-
-Multiple sequences, if needed as parameters for `f`
-
----
-
-# 🥷 Filter
-
-- Parameters: *predicate* `p` (boolean function), sequence `l`
-- Result: *lazy* sequence with only values that satisfy `p`
-
-``` py
-def odd(x): return x % 2 == 1
-def pos(x): return x > 0
-
-vals = [4, 5, -6, 0, -7, 8]
-for v in filter(odd, vals):
-    print(v, end="\t")  # 5  -7
-for v in filter(pos, vals):
-    print(v, end="\t")  # 4  5  8
-```
-
----
-
+![](/images/algo/walrus.svg)
 # 💡 Instructions and expressions
 
 - **Expression**: code whose evaluation produces a value
@@ -622,15 +579,13 @@ while v := input("val? "):  # sentinel, "" is falsy
     - **`any`** : logical *OR* on all *truthiness* values
 - Numerical operations
     - **`sum`, `max`, `min`, `len`**
-    - **count** method on sequence: number of occurrences of a value
+    - **`count`** method on sequence: number of occurrences of a value
 
 ``` py
->>> all((2, 1, 0, -1, ""))  # 0 and "" are falsy
-False
->>> any([2, 1, 0, -1, ""])  # 2, 1 and -1 are truthy
-True
->>> "abracadabra".count("a")
-5
+all((2, 1, 0, -1, ""))         # False — 0 and "" are falsy
+any([2, 1, 0, -1, ""])         # True  — 2, 1 and -1 are truthy
+sum(x ** 2 for x in range(5))  # 30    — generator expression (lazy)
+"abracadabra".count("a")       # 5
 ```
 
 ---
@@ -667,7 +622,7 @@ True
 
 ---
 
-![](/images/misc/histogram-rot.svg)
+![](/images/math/histogram-rot.svg)
 # Histogram with horizontal bars
 
 - Ask the user for a list of positive values
@@ -678,7 +633,7 @@ True
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # Random results
 
 - Simulate `n` rolls of a pair of dice
@@ -712,7 +667,7 @@ To count the various results, use a list of (at least) 11 values
 
 ---
 
-![](/images/misc/merge-sign.png) ![](/images/comp/merge.svg)
+![](/images/algo/merge-sign.png) ![](/images/comp/merge.svg)
 # Merge
 
 - Define a `merge` function
@@ -729,7 +684,7 @@ To count the various results, use a list of (at least) 11 values
 
 ---
 
-![](/images/misc/clamp.svg)
+![](/images/math/clamp.svg)
 # List clamp
 
 - Define the `clamp` function with three parameters
@@ -748,14 +703,14 @@ clamp(data, 5, 10)
 
 ---
 
-![](/images/misc/shuffle.svg)
+![](/images/algo/shuffle.svg)
 # Shuffle
 
 - Define a `shuffle` function
     - Parameter: a list of values
     - Shuffles the elements of the list *in-place*
 - For each index $i$ in the list
-    - Generate a random, valid index $j$
+    - Generate a random index $j$ between $i$ and the last index (*Fisher-Yates*)
     - Swap elements at $i$ and $j$
 
 >

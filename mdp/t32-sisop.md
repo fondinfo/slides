@@ -123,7 +123,7 @@
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # Altre funzionalità
 
 - **File system**: organizzazione logica dei dati in strutture ad albero

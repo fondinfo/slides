@@ -92,7 +92,7 @@ droid.makeToast(message)
 
 ---
 
-![](/images/oop/tk-notepad-1.png)
+![](/images/dev/tk-notepad-1.png)
 # Hello Notepad
 
 ``` Python
@@ -117,7 +117,7 @@ runTouchApp(t)
 
 ---
 
-![](/images/oop/tk-notepad-2.png)
+![](/images/dev/tk-notepad-2.png)
 # Aggiungere un bottone
 
 ``` Python
@@ -141,7 +141,7 @@ if __name__ == '__main__':
 
 ---
 
-![](/images/oop/tk-notepad-3.png)
+![](/images/dev/tk-notepad-3.png)
 # Riquadri compositi
 
 ``` Python
@@ -230,7 +230,7 @@ class GameWidget(Widget):
 
 ---
 
-![](/images/misc/typewriter-caps-lock.png)
+![](/images/repr/typewriter-caps-lock.png)
 # Tastiera
 
 ``` Python

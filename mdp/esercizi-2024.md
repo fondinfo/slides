@@ -106,7 +106,7 @@ Fare in modo che i rettangoli e le ombre siano tutti all'interno nel canvas
 
 ---
 
-![large](/images/misc/random-walk.svg)
+![large](/images/math/random-walk.svg)
 # 1.8 Passeggiata casuale
 
 - Chiedere all'utente un numero `n` (`<50`)
@@ -127,7 +127,7 @@ Non occorre disegnare
 
 ---
 
-![large](/images/misc/random-walk.png)
+![large](/images/math/random-walk.png)
 # 1.9 Passeggiata a crocette
 
 - Riprendere l'esercizio precedente
@@ -161,7 +161,7 @@ Determinare automaticamente le variazioni migliori per lato e colore, prima di i
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 2.2 Funzione, Erone
 
 - Definire una funzione `heron` per il calcolo dell'area di un triangolo
@@ -185,7 +185,7 @@ Con `s = (a + b + c)/2`, semiperimetro
 
 ---
 
-![](https://tomamic.github.io/images/oop/anim-right.png)
+![](https://tomamic.github.io/images/games/anim-right.svg)
 # 2.3 Svolta casuale
 
 - Partire dall'animazione della pallina vista a lezione
@@ -200,7 +200,7 @@ Con `s = (a + b + c)/2`, semiperimetro
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 2.4 Carattere Unicode
 
 - Chiedere all'utente un numero
@@ -297,7 +297,7 @@ Nella funzione, usare un ciclo `for` sulla stringa
 
 ---
 
-![](/images/misc/solids.png)
+![](/images/math/solids.png)
 # 3.2 Parallelepipedo
 
 - Classe che modella un parallelepipedo
@@ -333,7 +333,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](/images/misc/slope.svg)
+![](/images/math/slope.svg)
 # 3.4 Pendenza di una retta
 
 - Definire una funzione `slope`
@@ -559,7 +559,7 @@ Il progetto si può sviluppare da soli o in coppia, ma non in gruppi più numero
 
 ---
 
-![](/images/misc/clamp.svg)
+![](/images/math/clamp.svg)
 # 5.1 Clamp su lista
 
 - Definire una funzione con due parametri
@@ -680,7 +680,7 @@ $$[3, 4, 5, 6] \to 3 \cdot 10^0 + 4 \cdot 10^1 + 5 \cdot 10^2 + 6 \cdot 10^3$$
 
 ---
 
-![](/images/misc/troll-key.png)
+![](/images/repr/troll-key.png)
 # 6.2 Maiuscole tra asterischi
 
 - Scrivere una funzione che:
@@ -811,7 +811,7 @@ Sono accettabili solo soluzioni ricorsive
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # 7.2 Scrittura di risultati casuali
 
 - Simulare `n` lanci di una coppia di dadi
@@ -822,7 +822,7 @@ Sono accettabili solo soluzioni ricorsive
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # 7.3 Analisi di risultati casuali
 
 - Leggere i dati dal file generato nell'esercizio 7.2
@@ -837,7 +837,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](/images/fun/htree.svg)
+![](/images/draw/htree.svg)
 # 7.4 Albero di H
 
 - Disegnare ricorsivamente un *H-Tree*
@@ -851,7 +851,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](/images/oop/personal-data.png)
+![](/images/dev/personal-data.png)
 # 7.5 Classe delle persone
 
 - Definire una classe delle persone
@@ -868,7 +868,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](/images/misc/hitori.svg) ![](/images/misc/hitori-completed.svg)
+![](/images/games/hitori.svg) ![](/images/games/hitori-completed.svg)
 # 7.6 Hitori, regole [P2]
 
 - A ogni mossa, l'utente può:
@@ -887,7 +887,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](/images/misc/hitori.svg)
+![](/images/games/hitori.svg)
 # 7.7 Hitori, inizio [P2]
 
 - Classe che incapsula lo stato del gioco in due matrici
@@ -901,7 +901,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](/images/misc/hitori-completed.svg)
+![](/images/games/hitori-completed.svg)
 # 7.8 Hitori, righe e colonne
 
 - Nel metodo `finished`, controllare ogni riga e colonna
@@ -971,7 +971,7 @@ Per conteggiare i vari risultati, usare una lista di contatori interi (lista di 
 
 ---
 
-![](/images/fun/circlex4.png) ![](/images/fun/circlex4.svg)
+![](/images/draw/circlex4.png) ![](/images/draw/circlex4.svg)
 # 8.5 Cerchi speciali
 
 - Funzione che disegna un *cerchio speciale*
@@ -990,7 +990,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/fun/circlex4pal.png)
+![](/images/draw/circlex4pal.png)
 # 8.6 Livello di ricorsione
 
 - Riprendere la funzione di disegno dell'esercizio 8.5
@@ -1032,7 +1032,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # 8.9 Progetti in bella copia
 
 - **Codice leggibile**
@@ -1066,7 +1066,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # 9.2 Documento più grande
 
 - Partire dall'esempio di cartelle e documenti
@@ -1085,7 +1085,7 @@ Strutture gerarchiche, ma il file system non c'entra
 
 ---
 
-![](/images/misc/sierpinski-rgb.svg)
+![](/images/draw/sierpinski-rgb.svg)
 # 9.3 Quadratini in RGB
 
 - Scrivere una funzione ricorsiva di disegno
@@ -1131,7 +1131,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/fun/sin-cos.png) ![](/images/misc/interpolation.svg)
+![](/images/math/sin-cos.png) ![](/images/math/interpolation.svg)
 # 9.6 Classe FastSin
 
 - Definire una classe `FastSin`
@@ -1325,7 +1325,7 @@ Possibilmente, usare lista di 26 contatori, anziché un dizionario
 
 ---
 
-![](/images/misc/lines-around.svg)
+![](/images/math/lines-around.svg)
 # 10.8 Linee al centro
 
 *Domanda di riserva: rispondere dopo aver completato o abbandonato le precedenti*
@@ -1344,7 +1344,7 @@ Possibilmente, usare lista di 26 contatori, anziché un dizionario
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # 11.1 Hitori, suggerimenti [P2]
 
 - Cercare automaticamente la prossima mossa
@@ -1363,7 +1363,7 @@ Se invece una ipotesi non risulta `wrong`, non è detto che sia giusta; non si p
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # 11.2 Hitori, altri suggerimenti [P2]
 
 - Considerare ogni cella non annotata, singolarmente

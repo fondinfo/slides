@@ -1029,7 +1029,7 @@ fn main() {
 
 ---
 
-![](/images/oop/animals.png)
+![](/images/dev/animals.png)
 # Trait
 
 - A `trait` defines an abstract interface
@@ -1048,7 +1048,7 @@ pub trait Animal {
 
 ---
 
-![](/images/oop/farm.svg)
+![](/images/dev/farm.svg)
 # Trait implementation
 
 ``` rs
@@ -1106,7 +1106,7 @@ fn main() {
 
 ---
 
-![](/images/oop/peppa.png)
+![](/images/dev/peppa.png)
 # Boxed trait objects
 
 - Trait objects perform **dynamic dispatch**

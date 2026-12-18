@@ -116,7 +116,7 @@ def inc(x):
 
 ---
 
-![](/images/oop/anim-right.png)
+![](/images/games/anim-right.svg)
 # ⭐ Animation
 
 ``` py
@@ -259,7 +259,7 @@ def exceeds(data: list[int], limit: int) -> bool:
 
 ---
 
-![](/images/oop/anim-bounce.png)
+![](/images/games/anim-bounce.svg)
 # 🧪 Bounce Function
 
 - Functions provide limited abstraction
@@ -325,7 +325,7 @@ For example, with `x = 3` and `y = 4` the two results are `-2` and `4`
 
 ---
 
-![](/images/fun/sin-cos-tan-1.svg) ![](/images/fun/sin-cos-tan-2.svg)
+![](/images/math/sin-cos-tan-1.svg) ![](/images/math/sin-cos-tan-2.svg)
 # 🧪 Polar Coordinates
 
 - Given hypotenuse and angle of a right triangle
@@ -416,7 +416,7 @@ Start from the formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](/images/misc/ellipse.svg)
+![](/images/math/ellipse.svg)
 # Area of an Ellipse
 
 - Define an *ellipse_area* function that:
@@ -429,7 +429,7 @@ Start from the formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # Perimeter of a Triangle
 
 - Define a *triangle_perimeter* function that:
@@ -467,7 +467,7 @@ Start from the formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](/images/misc/perfect-squares.svg)
+![](/images/math/perfect-squares.svg)
 # Perfect Square
 
 - Write a function `perfect_square`
@@ -497,7 +497,7 @@ Do not use `math.sqrt` and similar — Solve with iteration
 
 ---
 
-![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
+![](/images/math/polygon.svg) ![](/images/fun/move-around.svg)
 # Drawing a Polygon
 
 - Define a function `draw_polygon`
@@ -507,7 +507,7 @@ Do not use `math.sqrt` and similar — Solve with iteration
 
 ---
 
-![](/images/misc/classical-watch.jpg) ![](/images/fun/move-around.svg)
+![](/images/draw/classical-watch.jpg) ![](/images/fun/move-around.svg)
 # Classic Clock
 
 - Define a function `draw_clock`
@@ -534,7 +534,7 @@ Do not use `math.sqrt` and similar — Solve with iteration
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # Horizontal Vehicle
 
 - Show a turtle moving horizontally
@@ -555,7 +555,7 @@ g2d.draw_image("sprites.png", (x, y), (0, 20), (20, 20))
 
 ---
 
-![](/images/misc/space-invaders-school.png)
+![](/images/games/space-invaders-school.png)
 # Alien
 
 - Show an alien moving in a serpentine pattern
@@ -574,7 +574,7 @@ g2d.draw_image("sprites.png", (x, y), (20, 0), (20, 20))
 
 ---
 
-![](/images/misc/bouncing-ball.jpg)
+![](/images/games/bouncing-ball.jpg)
 # Bounces with Gravity
 
 - Using the `tick` function and global variables, show a ball moving and bouncing off the edges
@@ -584,7 +584,7 @@ g2d.draw_image("sprites.png", (x, y), (20, 0), (20, 20))
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # Movement for 5 Frames
 
 - Show a ball moving vertically
@@ -600,7 +600,7 @@ Increment (or decrement) a counter at each call to `tick`
 
 ---
 
-![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
+![](/images/math/polygon.svg) ![](/images/fun/move-around.svg)
 # Rotating Polygon
 
 - Asks the user for a number $n$

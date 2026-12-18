@@ -1,10 +1,10 @@
-![](/images/oop/lego-blocks.png)
+![](/images/dev/lego-blocks.png)
 # Relationships
 ## Introduction to Programming
 
 ---
 
-![](/images/oop/ball-arena.svg)
+![](/images/games/ball-arena.svg)
 # 💡️ Composition
 
 - **has-a**, **part-of** association between objects
@@ -28,7 +28,7 @@ arena.tick()
 
 ---
 
-![large](/images/oop/carnivora.png)
+![large](/images/dev/carnivora.png)
 # 💡️ Is-a Relationship
 
 - **Classification**, e.g., in biology
@@ -43,7 +43,7 @@ arena.tick()
 
 ---
 
-![large](/images/oop/animals.png)
+![large](/images/dev/animals.png)
 # 🧪 Talking Farm
 
 - We will define a *base class* as an **abstract interface**
@@ -63,7 +63,7 @@ class Animal:
 
 ---
 
-![large](/images/oop/farm.svg)
+![large](/images/dev/farm.svg)
 # 🧪 Concrete Classes
 
 ``` py
@@ -84,7 +84,7 @@ class Cat(Animal):
 
 ---
 
-![large](/images/oop/peppa.png)
+![large](/images/dev/peppa.png)
 # 🧪 List of Objects
 
 ``` py
@@ -108,7 +108,7 @@ I am George Pig. I say: OINK!
 
 ---
 
-![](/images/oop/actor.svg)
+![](/images/games/actor.svg)
 # ⭐ Character Interface
 
 - `Actor`: *abstract interface*
@@ -176,7 +176,7 @@ class Ghost(Actor):  # ...
 
 ---
 
-![](/images/oop/actors.svg)
+![](/images/games/actors.svg)
 # 💡️ Substitution
 
 ``` py
@@ -202,7 +202,7 @@ arena.spawn(Turtle((80, 80)))
 
 ---
 
-![](/images/oop/bounce.png)
+![](/images/games/bounce.png)
 # 🧪 Bounce Animation
 
 ``` py
@@ -244,7 +244,7 @@ class Turtle(Actor): # ...
 
 ---
 
-![](/images/oop/collision.svg) ![](/images/oop/reflection.png)
+![](/images/games/collision.svg) ![](/images/games/reflection.png)
 # 🧪 Collisions
 
 - Many *collision detection* algorithms
@@ -275,7 +275,7 @@ class Turtle(Actor):
 
 ---
 
-![](/images/oop/bounce.png)
+![](/images/games/bounce.png)
 # Bounce, game and GUI
 
 - `BounceGame` : subclass of `Arena` to manage the *Bounce* game
@@ -291,7 +291,7 @@ class Turtle(Actor):
 
 ---
 
-![](/images/oop/strawman.png)
+![](/images/dev/strawman.png)
 # 🧪 Mock Object
 
 - *Unit test*: test *only one object* at a time
@@ -335,7 +335,7 @@ class TurtleTest(TestCase):
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # Frog in the arena
 
 - Make the `Vehicle` class an `Actor` (✶)
@@ -353,7 +353,7 @@ class TurtleTest(TestCase):
 
 ---
 
-![](/images/misc/super-mario.jpg)
+![](/images/games/super-mario.jpg)
 # Mario in the arena
 
 - `Mario` class from `Turtle` of ex. “*bounce*”

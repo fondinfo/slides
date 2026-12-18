@@ -29,7 +29,7 @@
 
 ---
 
-![large](/images/misc/space-invaders-school.png)
+![large](/images/games/space-invaders-school.png)
 # ➋ Introduzione alla programmazione
 
 - Algoritmi in *Python 3*

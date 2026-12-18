@@ -167,7 +167,7 @@ def main():
 
 - ❓ Qual è l'output del seguente programma?
 - ❓ E se invece assegniamo a `data` una lista vuota?
-    - Anzichè chiamare il suo metodo `clear`
+    - Anziché chiamare il suo metodo `clear`
 
 ``` py
 def reset(data: list):
@@ -212,32 +212,7 @@ days = "mon|wed|fri".split("|")  # ["mon", "wed", "fri"]
 
 ---
 
-![large](/images/fun/list-monster.svg)
-# 🧪 Spacchettamento
-
-- Spacchettamento per qualsiasi sequenza
-    - *Numero corrispondente* di variabili
-
-``` py
-a, b, c = [1, 2, 3]  # try also: "123"
-```
-
-- Assegnamento con asterisco (*starred*)
-    - Cattura di sottosequenza in una lista
-
-``` py
-head, *tail = [1, 2, 3, 4, 5]  # most common
-# head = 1; tail = [2, 3, 4, 5]
-
-*init, last = [1, 2, 3, 4, 5]  # or, range(1, 6)…
-# init = [1, 2, 3, 4]; last = 5
-
-fst, snd, *middle, lst = [1, 2, 3, 4, 5]  # guess…
-```
-
----
-
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 🧪 Cicli su stringhe
 
 - Il ciclo `for` scorre i valori di qualsiasi sequenza
@@ -260,7 +235,7 @@ for c in line:
 
 ---
 
-![](/images/fun/brackets.svg)
+![](/images/comp/brackets.svg)
 # 🧪 Testo tra marcatori
 
 - Di un testo, trascrivere solo parti comprese tra `<` e `>`
@@ -330,6 +305,31 @@ a, b = b, a
 
 ---
 
+![large](/images/fun/list-monster.svg)
+# 🧪 Spacchettamento
+
+- Spacchettamento per qualsiasi sequenza
+    - *Numero corrispondente* di variabili
+
+``` py
+a, b, c = [1, 2, 3]  # try also: "123"
+```
+
+- Assegnamento con asterisco (*starred*)
+    - Cattura di sottosequenza in una lista
+
+``` py
+head, *tail = [1, 2, 3, 4, 5]  # most common
+# head = 1; tail = [2, 3, 4, 5]
+
+*init, last = [1, 2, 3, 4, 5]  # or, range(1, 6)…
+# init = [1, 2, 3, 4]; last = 5
+
+fst, snd, *middle, lst = [1, 2, 3, 4, 5]  # guess…
+```
+
+---
+
 ![](/images/fun/rollinz.jpg)
 # ⭐ Insieme
 
@@ -393,7 +393,7 @@ Vedi: [get](https://docs.python.org/3/library/stdtypes.html#dict.get),
 
 ``` py
 values = {(0, 0): 5, (1, 1): 8,
-          (2, 2): 3, (1, 3): 6}  # dict[(int, int), int]
+          (2, 2): 3, (1, 3): 6}  # dict[tuple[int, int], int]
 
 x = int(input("Col? "))
 y = int(input("Row? "))
@@ -472,7 +472,7 @@ for i, val in enumerate(groceries):  # ~ zip(range(4), groceries)
 # 0 spam § 1 egg § 2 bacon § 3 sausage §
 
 e = list(enumerate(groceries))  # if you *really* need a list
-[(0, "spam"), (1, "egg"), (2, "bacon"), (3, "sausage")]
+# [(0, "spam"), (1, "egg"), (2, "bacon"), (3, "sausage")]
 ```
 
 ---
@@ -516,7 +516,7 @@ vals = sorted([2, 4, -2, -1, -5], key=abs)  # [-1, 2, -2, 4, -5]
 ``` py
 from operator import itemgetter
 records = [("Joe", 150), ("Rob", 310), ("Alb", 600), ("Din", 250)]
-r1  = sorted(records, key=itemgetter(0))
+r1 = sorted(records, key=itemgetter(0))
 # [("Alb", 600), ("Din", 250), ("Joe", 150), ("Rob", 310)]
 r2 = sorted(records, key=itemgetter(1), reverse=True)
 # [("Alb", 600), ("Rob", 310), ("Din", 250), ("Joe", 150)]
@@ -524,50 +524,7 @@ r2 = sorted(records, key=itemgetter(1), reverse=True)
 
 ---
 
-![](/images/fun/legomap.png)
-# 🥷 Map
-
-- Parametri: funzione `f`, sequenza `l`
-    - *(Funzione di ordine superiore)*
-- `f` applicata a ogni valore in `l`
-- Risultato: sequenza *lazy* dei risultati
-
-``` py
-vals = [-2, -1, 0, 1, 2]  # or, range(-2, 3)
-for v in map(abs, vals):
-    print(v, end="\t")
-# 2    1    0    1    2
-```
-
-``` py
-vals = [1, 2]
-vals += map(int, "3,4,5".split(","))  # [1, 2, 3, 4, 5]
-```
-
->
-
-Più sequenze, se servono come parametri per `f`
-
----
-
-# 🥷 Filter
-
-- Parametri: *predicato* `p` (funzione booleana), sequenza `l`
-- Risultato: sequenza *lazy* con i soli valori che rispettano `p`
-
-``` py
-def odd(x): return x % 2 == 1
-def pos(x): return x > 0
-
-vals = [4, 5, -6, 0, -7, 8]
-for v in filter(odd, vals):
-    print(v, end="\t")  # 5  -7
-for v in filter(pos, vals):
-    print(v, end="\t")  # 4  5  8
-```
-
----
-
+![](/images/algo/walrus.svg)
 # 💡 Istruzioni ed espressioni
 
 - **Espressione**: codice la cui valutazione produce un valore
@@ -622,15 +579,13 @@ while v := input("val? "):  # sentinel, "" is falsy
     - **`any`** : *OR* logico su tutti i valori di *truthiness*
 - Operazioni numeriche
     - **`sum`, `max`, `min`, `len`**
-    - Metodo **count** su sequenza: numero di occorrenze di un valore
+    - Metodo **`count`** su sequenza: numero di occorrenze di un valore
 
 ``` py
->>> all((2, 1, 0, -1, ""))  # 0 and "" are falsy
-False
->>> any([2, 1, 0, -1, ""])  # 2, 1 and -1 are truthy
-True
->>> "abracadabra".count("a")
-5
+all((2, 1, 0, -1, ""))         # False — 0 and "" are falsy
+any([2, 1, 0, -1, ""])         # True  — 2, 1 and -1 are truthy
+sum(x ** 2 for x in range(5))  # 30    — generator expression (lazy)
+"abracadabra".count("a")       # 5
 ```
 
 ---
@@ -667,7 +622,7 @@ True
 
 ---
 
-![](/images/misc/histogram-rot.svg)
+![](/images/math/histogram-rot.svg)
 # Istogramma con barre orizzontali
 
 - Chiedere all'utente una lista di valori positivi
@@ -678,7 +633,7 @@ True
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # Risultati casuali
 
 - Simulare `n` lanci di una coppia di dadi
@@ -712,7 +667,7 @@ Per conteggiare i vari risultati, usare una lista di (almeno) 11 valori
 
 ---
 
-![](/images/misc/merge-sign.png) ![](/images/comp/merge.svg)
+![](/images/algo/merge-sign.png) ![](/images/comp/merge.svg)
 # Merge
 
 - Definire una funzione `merge`
@@ -729,7 +684,7 @@ Per conteggiare i vari risultati, usare una lista di (almeno) 11 valori
 
 ---
 
-![](/images/misc/clamp.svg)
+![](/images/math/clamp.svg)
 # Clamp di lista
 
 - Definire la funzione `clamp` con tre parametri
@@ -748,14 +703,14 @@ clamp(data, 5, 10)
 
 ---
 
-![](/images/misc/shuffle.svg)
+![](/images/algo/shuffle.svg)
 # Shuffle
 
 - Definire una funzione `shuffle`
     - Parametro: una lista di valori
     - Mescola *in-place* gli elementi della lista
 - Per ogni indice $i$ della lista
-    - Genera un indice $j$ casuale, valido
+    - Genera un indice $j$ casuale tra $i$ e l'ultimo indice (*Fisher-Yates*)
     - Scambia di posto elementi in $i$ e $j$
 
 >

@@ -8,7 +8,7 @@
 
 ---
 
-![](/images/oop/personal-data.png)
+![](/images/dev/personal-data.png)
 # 1.1 Sconto al cinema
 
 - Creare un programma Python che verifichi se un utente può acquistare un biglietto ridotto per il cinema
@@ -65,7 +65,7 @@ Un anno è bisestile se è divisibile per 4, con l'eccezione degli anni secolari
 
 ---
 
-![large](/images/misc/slope.svg)
+![large](/images/math/slope.svg)
 # 1.5 Distanza tra due punti
 
 - Chiedere all'utente le coordinate di due punti sul piano cartesiano
@@ -133,7 +133,7 @@ Considerare la somma delle componenti *R, G, B*
 
 ---
 
-![](/images/misc/solids.png)
+![](/images/math/solids.png)
 # 2.1 Funzione, volume del cilindro
 
 - Definire una funzione `cylinder_volume` per il calcolo del volume di un cilindro
@@ -165,7 +165,7 @@ Memorizzare in una variabile il risultato parziale; a ogni ciclo, moltiplicarla 
 
 ---
 
-![](/images/misc/letters.png)
+![](/images/repr/letters.png)
 # 2.3 Gruppi di lettere
 
 - Definire una funzione `count_groups`
@@ -204,7 +204,7 @@ Memorizzare in una variabile il risultato parziale; a ogni ciclo, moltiplicarla 
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 2.6 Carattere Unicode
 
 - Chiedere all'utente un *numero*
@@ -272,7 +272,7 @@ Poi, valutare la differenza rispetto all'angolo attuale
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 3.1 Classe triangolo
 
 - Creare una classe `Triangle`
@@ -291,7 +291,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
+![](/images/dev/ball-object.svg) ![](/images/dev/ball-uml.svg) Class diagram UML
 # 3.2 Pallina al centro
 
 - Modificare la classe `Ball` presente negli esempi
@@ -305,7 +305,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
+![](/images/dev/ball-object.svg) ![](/images/dev/ball-uml.svg) Class diagram UML
 # 3.3 Ritorno a casa
 
 - Riprendere l'esercizio precedente
@@ -380,7 +380,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 3.8 Codici pari e dispari
 
 - Per ogni riga di testo inserita dall'utente, stampare:
@@ -494,7 +494,7 @@ Partire con il caso più semplice: lunedì come primo giorno
 
 ---
 
-![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
+![](/images/math/polygon.svg) ![](/images/fun/move-around.svg)
 # 4.6 Poligono in rotazione
 
 - Definire una funzione `regular_poly`
@@ -556,7 +556,7 @@ diff_angle = coterminal(o_angle - self._angle * rot) # …
 
 ---
 
-![](/images/misc/clamp.svg)
+![](/images/math/clamp.svg)
 # 5.1 Clamp su lista
 
 - Definire una funzione con due parametri
@@ -610,7 +610,7 @@ diff_angle = coterminal(o_angle - self._angle * rot) # …
     - Chiedere all'utente i coefficienti per istanziare un unico oggetto
     - In un ciclo, valutare l'espressione per vari valori *x* inseriti dall'utente
 
-![large](/images/misc/quadratic.svg)
+![large](/images/math/quadratic.svg)
 
 ---
 
@@ -626,7 +626,7 @@ diff_angle = coterminal(o_angle - self._angle * rot) # …
     - Chiedere all'utente i coefficienti per istanziare un unico oggetto
     - In un ciclo, valutare l'espressione per vari valori *x* inseriti dall'utente
 
-![large](/images/misc/polynomial.svg)
+![large](/images/math/polynomial.svg)
 
 ---
 
@@ -721,7 +721,7 @@ Usare lista di 26 contatori
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # 6.4 Sequenze di dado
 
 - Simulare `n` lanci di un singolo dado
@@ -859,7 +859,7 @@ Saranno accettate solo le soluzioni ricorsive
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 7.3 Matrice casuale
 
 - Definire funzione `randchar`
@@ -976,7 +976,7 @@ Il metodo servirà poi per `finished`
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # Progetti in bella copia [P1, P2]
 
 - **Codice leggibile**
@@ -1047,7 +1047,7 @@ Utile: `enumerate` e `reversed`, per avere a disposizione cifra e posizione
 
 ---
 
-![large](/images/fun/sin-cos.png) ![](/images/misc/interpolation.svg)
+![large](/images/math/sin-cos.png) ![](/images/math/interpolation.svg)
 # 8.4 Classe FastSin
 
 - Classe `FastSin`
@@ -1244,7 +1244,7 @@ Usare una lista semplice: cella $(x, y)$ in posizione $x + y \cdot w$
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # 9.5 Profondità albero
 
 - Partire dall'albero di documenti e cartelle
@@ -1449,7 +1449,7 @@ Attenzione: la lista vuota è un risultato valido, da distinguere da `None`
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # 10.7 Nurikabe, suggerimenti [P2]
 
 - Cercare automaticamente la prossima mossa

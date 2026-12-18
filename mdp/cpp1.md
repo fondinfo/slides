@@ -572,7 +572,7 @@ int val = stoi(txt);  // see also `stod`, `stof`...
 
 ---
 
-![](/images/fun/shopping-list.jpg)
+![](/images/fun/shopping-list.png)
 # Vector, array dinamici
 
 ``` cpp

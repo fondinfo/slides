@@ -41,7 +41,7 @@ Un anno è bisestile se il suo numero è divisibile per 4, con l'eccezione degli
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 1.4 Carattere Unicode
 
 - Chiedere all'utente un numero
@@ -167,7 +167,7 @@ Attenzione alla distinzione tra il tipo `str` e il tipo `int`!
 
 ---
 
-![](/images/misc/pythagorean-theorem.png)
+![](/images/math/pythagorean-theorem.png)
 # 2.3 Funzione, ipotenusa
 
 - Scrivere una funzione per il calcolo dell'ipotenusa di un triangolo rettangolo
@@ -203,7 +203,7 @@ Infine, determinare automaticamente, prima del ciclo, le variazioni migliori per
 
 ---
 
-![](/images/draw/color-grid.svg) ![](/images/oop/raster-tile.png)
+![](/images/draw/color-grid.svg) ![](/images/repr/raster-tile.svg)
 # 2.5 Griglia di colori
 
 - Chidere all'utente dei valori per `rows` e `cols`
@@ -220,7 +220,7 @@ Lasciare tra i riquadri un piccolo margine
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 2.6 Istogramma
 
 - Chiedere all'utente una lista di valori positivi
@@ -231,7 +231,7 @@ Lasciare tra i riquadri un piccolo margine
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 2.7 Istogramma in grigio
 
 - Chiedere all'utente una lista di valori positivi
@@ -320,7 +320,7 @@ Aggiungere un metodo `name`, per ottenere il nome completo
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 3.3 Movimento ciclico
 
 - Partire dal classico ciclo di una applicazione *PyGame*
@@ -334,7 +334,7 @@ Aggiungere un metodo `name`, per ottenere il nome completo
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 3.4 Classe delle macchine
 
 - Creare una classe `Car`, che contenga la posizione e la direzione di una macchina
@@ -351,7 +351,7 @@ Definire nella classe delle opportune costanti
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 3.5 Lista di macchine
 
 - Riusare la classe `Car` (es. 3.4)
@@ -370,7 +370,7 @@ Definire nella classe delle opportune costanti
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 3.7 Istogramma da file
 
 - Mostrare in un istogramma tutti i valori riportati in un file
@@ -440,7 +440,7 @@ In questo modo, sarà noto il numero di barre verticali e lo spazio disponibile 
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 4.3 Attori astratti
 
 - Definire una classe base `Actor`
@@ -453,7 +453,7 @@ In questo modo, sarà noto il numero di barre verticali e lo spazio disponibile 
 
 ---
 
-![](/images/fun/htree.png)
+![](/images/draw/htree.png)
 # 4.4 Albero di H
 
 - Disegnare ricorsivamente un *H-Tree*
@@ -503,7 +503,7 @@ Nell'esempio, sommare: `8 + 12 + 7`
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # 4.7 Documenti e cartelle
 
 - Un sistema gerarchico di gestione documenti è composto di due tipi di *nodi* (classe base)
@@ -516,7 +516,7 @@ Nell'esempio, sommare: `8 + 12 + 7`
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # 4.8 Ultimo aggiornamento
 
 - Aggiungere a tutti i *nodi* (es. 4.7) un metodo `updated`, che riporta la data dell'ultima modifica
@@ -530,7 +530,7 @@ Nell'esempio, sommare: `8 + 12 + 7`
 
 ---
 
-![](/images/misc/cindy1.png) ![](/images/misc/cindy2.png)
+![](/images/fun/cindy1.png) ![](/images/fun/cindy2.png)
 # 4.9 Puzzle di Cindy
 
 - Piano di gioco: `2n+1` celle allineate
@@ -564,7 +564,7 @@ Nell'esempio, sommare: `8 + 12 + 7`
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # Pac-Man - Personaggi
 
 - *Pac-Man*
@@ -620,7 +620,7 @@ Es. 2.2 Indice contatore per una cifra `val` (di tipo `char`): `val - '0'`
 
 ---
 
-![](/images/misc/pacman-scatter.png)
+![](/images/games/pacman-scatter.png)
 # Pac-Man
 
 - Distinguere tre comportamenti dei fantasmi (i primi due, alternati)
@@ -675,7 +675,7 @@ Es. 4.3 Gioco a console - Partire dagli esempi `fifteen` in C++, `tictactoe` in 
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # Pac-Man
 
 - *Secondo Pac-Man*
@@ -685,7 +685,7 @@ Es. 4.3 Gioco a console - Partire dagli esempi `fifteen` in C++, `tictactoe` in 
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # “Bella copia”
 
 - **Codice leggibile**
@@ -713,7 +713,7 @@ Es. 4.3 Gioco a console - Partire dagli esempi `fifteen` in C++, `tictactoe` in 
 
 ---
 
-![](/images/misc/slitherlink.png)
+![](/images/games/slitherlink.png)
 # Slitherlink
 
 - Regole
@@ -729,7 +729,7 @@ Es. 4.3 Gioco a console - Partire dagli esempi `fifteen` in C++, `tictactoe` in 
 
 ---
 
-![](/images/misc/slitherlink-solved.png)
+![](/images/games/slitherlink-solved.png)
 # Slitherlink
 
 - A ogni mossa, permettere all'utente di scegliere una posizione dove:
@@ -800,7 +800,7 @@ private:  // ...
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # Mossa suggerita
 
 - Comando per completare automaticamente un incrocio (`+`):

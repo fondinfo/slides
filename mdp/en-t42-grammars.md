@@ -315,7 +315,7 @@ Example with $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![large](/images/dev/compiler.svg)
+![large](/images/comp/compiler.svg)
 # ⭐ Compiler Architecture
 
 - Translator, often modular
@@ -330,7 +330,7 @@ Example with $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![large](/images/dev/ast-euclid.svg)
+![large](/images/comp/ast-euclid.svg)
 # 🧪 E.g. Syntax Tree
 
 - *Syntactic* analysis: grammatical derivation rules of the source
@@ -363,7 +363,7 @@ Euclidean algorithm for GCD
 - **Interpreted** programs: all 3 steps applied...
     - Sequentially, on each instruction; at runtime
 
-![](/images/dev/build.svg)
+![](/images/comp/build.svg)
 
 ---
 

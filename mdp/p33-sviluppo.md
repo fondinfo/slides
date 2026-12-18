@@ -130,7 +130,7 @@ def sqrt(x: float) -> float
 
 ---
 
-![](/images/qt/fifteen-puzzle.jpg)
+![](/images/games/fifteen-puzzle.jpg)
 # 🛠️ Invariante di classe
 
 - Vincolo sullo stato interno di un oggetto

@@ -855,7 +855,7 @@ list_free(&nums);
 
 ---
 
-![](/images/misc/bingo-balls.png)
+![](/images/algo/bingo-balls.png)
 # Numero segreto
 
 - Generare un numero casuale tra 1 e 90

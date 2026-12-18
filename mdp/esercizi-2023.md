@@ -71,7 +71,7 @@
 
 ---
 
-![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
+![](/images/math/quadratic-eq.svg) ![](/images/math/quadratic-formula.svg)
 # 1.6 Equazione di secondo grado
 
 - Chiedere all'utente i tre coefficienti `a, b, c` di una equazione di secondo grado
@@ -87,7 +87,7 @@ Non è richiesto il valore delle soluzioni
 
 ---
 
-![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
+![](/images/math/quadratic-eq.svg) ![](/images/math/quadratic-formula.svg)
 # 1.7 Equazione di 2° grado, con ciclo
 
 - Riprendere l'esercizio precedente
@@ -130,7 +130,7 @@ Usare la funzione `sqrt` del modulo `math`
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 2.1 Funzione, Erone
 
 - Definire una funzione `heron` per il calcolo dell'area di un triangolo
@@ -150,7 +150,7 @@ Tenere le operazioni di I/O fuori dalla funzione `heron`
 
 ---
 
-![](https://tomamic.github.io/images/oop/anim-right.png)
+![](https://tomamic.github.io/images/games/anim-right.svg)
 # 2.2 Svolta casuale
 
 - Partire dall'animazione della pallina vista a lezione
@@ -218,7 +218,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](/images/misc/slope.svg) $y = m·x + q$
+![](/images/math/slope.svg) $y = m·x + q$
 # 2.6 Segmento e retta
 
 - Definire *funzione* `slope` per una retta
@@ -265,7 +265,7 @@ Un anno è bisestile se il suo numero è divisibile per 4, con l'eccezione degli
 
 ---
 
-![](/images/fun/polygon.svg)
+![](/images/math/polygon.svg)
 # 2.9 Poligono regolare
 
 - Disegnare un poligono regolare
@@ -281,7 +281,7 @@ Un anno è bisestile se il suo numero è divisibile per 4, con l'eccezione degli
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 3.1 Classe triangolo
 
 - Creare una classe `Triangle`
@@ -300,7 +300,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
+![](/images/dev/ball-object.svg) ![](/images/dev/ball-uml.svg) Class diagram UML
 # 3.2 Pallina al centro
 
 - Modificare la classe `Ball` presente negli esempi
@@ -314,7 +314,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
+![](/images/dev/ball-object.svg) ![](/images/dev/ball-uml.svg) Class diagram UML
 # 3.3 Ritorno a casa
 
 - Riprendere l'esercizio precedente
@@ -327,7 +327,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](/images/misc/slope.svg)
+![](/images/math/slope.svg)
 # 3.4 Funzione distanza
 
 - Definire una funzione `distance`
@@ -340,7 +340,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](/images/misc/slope.svg)
+![](/images/math/slope.svg)
 # 3.5 Classe segmento
 
 - Creare una classe `Segment`
@@ -356,7 +356,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 3.6 Punti e spazi
 
 - Data una stringa inserita dall'utente
@@ -365,7 +365,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 3.7 Codici pari e dispari
 
 - Data una stringa inserita dall'utente
@@ -408,7 +408,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](/images/fun/polygon.svg)
+![](/images/math/polygon.svg)
 # 4.1 Lato poligono
 
 - Definire una funzione `polygon_side`
@@ -423,7 +423,7 @@ $area = \sqrt{s \cdot (s-a) \cdot (s-b) \cdot (s-c)}, s = \frac{a+b+c}{2}$
 
 ---
 
-![](/images/fun/polygon.svg)
+![](/images/math/polygon.svg)
 # 4.2 Classe poligono
 
 - Definire una classe `Polygon`
@@ -478,7 +478,7 @@ p q r s t u v w x y z { | } ~ .
 
 ---
 
-![](/images/oop/ball-object.svg)
+![](/images/dev/ball-object.svg)
 # 4.5 Movimento a yo-yo
 
 - Modificare la classe `Ball` presente negli esempi
@@ -510,7 +510,7 @@ Le palline possono anche uscire dal canvas
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 4.7 Gruppi di lettere
 
 - Definire una funzione `count_groups`
@@ -562,7 +562,7 @@ Usare una variabile booleana per segnare il caso di sovrapposizione
 
 ---
 
-![](/images/oop/border.png)
+![](/images/games/border.png)
 # 5.1 Movimento diagonale
 
 - Modificare `Ball` nell'esempio `bounce`
@@ -577,7 +577,7 @@ Usare una variabile booleana per segnare il caso di sovrapposizione
 
 ---
 
-![](/images/oop/border.png)
+![](/images/games/border.png)
 # 5.2 Controllo da tastiera
 
 - Riprendere l'esercizio precedente
@@ -591,7 +591,7 @@ Usare una variabile booleana per segnare il caso di sovrapposizione
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 5.3 Skyscrapers, da sinistra
 
 - Chiedere all'utente una sequenza in numeri naturali
@@ -606,7 +606,7 @@ Non usare nessuna lista
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 5.4 Skyscrapers, da destra
 
 - Chiedere all'utente una sequenza in numeri naturali
@@ -635,7 +635,7 @@ La funzione `reversed` restituisce una sequenza rovesciata
 
 ---
 
-![](/images/misc/troll-key.png)
+![](/images/repr/troll-key.png)
 # 5.6 Maiuscole tra asterischi
 
 - Scrivere una funzione che:
@@ -654,7 +654,7 @@ Non usare gli indici sulla stringa
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 5.7 Donkey Kong: Mario
 
 - *Primo progetto* (in coppia o da soli)
@@ -674,7 +674,7 @@ Non usare gli indici sulla stringa
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 5.8 Donkey Kong: piattaforme
 
 - Creare `Platform` come sottoclasse di `Actor`
@@ -687,7 +687,7 @@ Non usare gli indici sulla stringa
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 5.9 Donkey Kong: sprite
 
 - Disegnare lo sfondo di Donkey Kong
@@ -747,7 +747,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](/images/misc/histogram-rot.svg)
+![](/images/math/histogram-rot.svg)
 # 6.4 Istogramma in orizzontale
 
 - Leggere da un file una sequenza di valori (positivi)
@@ -772,7 +772,7 @@ Memorizzare i valori in una lista
     - Chiedere all'utente i coefficienti per istanziare un unico oggetto
     - In un ciclo, valutare l'espressione per vari valori *x* inseriti dall'utente
 
-![large](/images/misc/quadratic.svg)
+![large](/images/math/quadratic.svg)
 
 ---
 
@@ -788,11 +788,11 @@ Memorizzare i valori in una lista
     - Chiedere all'utente i coefficienti per istanziare un unico oggetto
     - In un ciclo, valutare l'espressione per vari valori *x* inseriti dall'utente
 
-![large](/images/misc/polynomial.svg)
+![large](/images/math/polynomial.svg)
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 6.7 Donkey Kong: scale
 
 - Inserire in gioco personaggi immobili per le scale
@@ -804,7 +804,7 @@ Memorizzare i valori in una lista
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 6.8 Donkey Kong: barili
 
 - I barili sono generati casualmente in alto
@@ -817,7 +817,7 @@ Memorizzare i valori in una lista
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 6.9 Donkey Kong: dati da file
 
 - Ottenere le posizioni di piattaforme e scale da file
@@ -848,7 +848,7 @@ Memorizzare i valori in una lista
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 7.2 Istogramma con barre verticali
 
 - Leggere da un file una sequenza di valori (positivi)
@@ -918,7 +918,7 @@ Due date si possono confrontare direttamente come testo
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 7.7 Donkey Kong: scale
 
 - *Scale e salti*
@@ -930,7 +930,7 @@ Due date si possono confrontare direttamente come testo
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 7.8 Donkey Kong: fuoco
 
 - Quando i barili arrivano in basso a sx, possono:
@@ -943,7 +943,7 @@ Due date si possono confrontare direttamente come testo
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 7.9 Donkey Kong: fine partita
 
 - Creare sottoclasse di `Arena` per *Donkey Kong*
@@ -1026,7 +1026,7 @@ Attenzione al `\n` a fine riga
 
 ---
 
-![](/images/fun/htree.png)
+![](/images/draw/htree.png)
 # 8.5 Albero di H
 
 - Disegnare ricorsivamente un *H-Tree*
@@ -1093,7 +1093,7 @@ Usare una list di `int`, con vere rimozioni, sarebbe problematico e inefficiente
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # 8.9 Donkey Kong: bella copia
 
 - **Codice leggibile**
@@ -1150,7 +1150,7 @@ Confrontare testo con testo, senza usare `ord`
 
 ---
 
-![](/images/misc/recur-polygon.svg)
+![](/images/draw/recur-polygon.svg)
 # 9.3 Poligono ricorsivo
 
 - Riprendere l'esempio del poligono
@@ -1162,7 +1162,7 @@ Confrontare testo con testo, senza usare `ord`
 
 ---
 
-![](/images/misc/random-walk.svg)
+![](/images/math/random-walk.svg)
 # 9.4 Passeggiata casuale
 
 - Chiedere all'utente un numero `n`
@@ -1212,7 +1212,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/akari.svg)
+![](/images/games/akari.svg)
 # 9.7 Akari - Light up
 
 - *Secondo progetto* (in coppia o da soli)
@@ -1282,7 +1282,7 @@ IEEE definisce anche $0^0 = 1$, anzichè indeterminato
 
 ---
 
-![](/images/fun/sin-cos.png) ![](/images/misc/interpolation.svg)
+![](/images/math/sin-cos.png) ![](/images/math/interpolation.svg)
 # 10.2 Classe FastSin
 
 - Definire una classe `FastSin`
@@ -1296,7 +1296,7 @@ IEEE definisce anche $0^0 = 1$, anzichè indeterminato
 
 ---
 
-![](/images/misc/sierpinski-rgb.svg)
+![](/images/draw/sierpinski-rgb.svg)
 # 10.3 Quadratini in RGB
 
 - Scrivere una funzione ricorsiva di disegno
@@ -1313,7 +1313,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/fun/neighborhood4.png)
+![](/images/repr/neighborhood4.svg)
 # 10.4 Massimo in vicinato
 
 - Scrivere una funzione `max_neighbor`
@@ -1451,7 +1451,7 @@ Usare una lista di 26 contatori
 
 ---
 
-![](/images/fun/bw-circles.svg)
+![](/images/draw/bw-circles.svg)
 # 11.3 Cerchi annidati
 
 - Funzione che disegna *cerchi annidati*
@@ -1469,7 +1469,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # 11.4 Documento più grande
 
 - Partire dall'esempio di cartelle e documenti
@@ -1484,7 +1484,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/fun/neighborhood4.png)
+![](/images/repr/neighborhood4.svg)
 # 11.5 Cleanup
 
 - Scrivere e usare una sottoclasse di `BoardGame`
@@ -1589,7 +1589,7 @@ copy2.move(x, y, "flag")     # place `dot` on the 2nd copy
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # 11.9 Akari - Bella copia e test
 
 - **Codice leggibile**

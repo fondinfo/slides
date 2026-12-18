@@ -1,10 +1,10 @@
-![](/images/oop/lego-blocks.png)
+![](/images/dev/lego-blocks.png)
 # Relazioni
 ## Introduzione alla programmazione
 
 ---
 
-![](/images/oop/ball-arena.svg)
+![](/images/games/ball-arena.svg)
 # 💡️ Composizione
 
 - Associazione **has-a**, **part-of** tra oggetti
@@ -28,7 +28,7 @@ arena.tick()
 
 ---
 
-![large](/images/oop/carnivora.png)
+![large](/images/dev/carnivora.png)
 # 💡️ Relazione is-a
 
 - **Classificazione**, es. in biologia
@@ -43,7 +43,7 @@ arena.tick()
 
 ---
 
-![large](/images/oop/animals.png)
+![large](/images/dev/animals.png)
 # 🧪 Fattoria parlante
 
 - Noi definiremo una *classe base* come **interfaccia astratta**
@@ -63,7 +63,7 @@ class Animal:
 
 ---
 
-![large](/images/oop/farm.svg)
+![large](/images/dev/farm.svg)
 # 🧪 Classi concrete
 
 ``` py
@@ -84,7 +84,7 @@ class Cat(Animal):
 
 ---
 
-![large](/images/oop/peppa.png)
+![large](/images/dev/peppa.png)
 # 🧪 Lista di oggetti
 
 ``` py
@@ -108,7 +108,7 @@ I am George Pig. I say: OINK!
 
 ---
 
-![](/images/oop/actor.svg)
+![](/images/games/actor.svg)
 # ⭐ Interfaccia dei personaggi
 
 - `Actor`: *interfaccia astratta*
@@ -176,7 +176,7 @@ class Ghost(Actor):  # ...
 
 ---
 
-![](/images/oop/actors.svg)
+![](/images/games/actors.svg)
 # 💡️ Sostituzione
 
 ``` py
@@ -202,7 +202,7 @@ https://en.wikipedia.org/wiki/Liskov_substitution_principle
 
 ---
 
-![](/images/oop/bounce.png)
+![](/images/games/bounce.png)
 # 🧪 Animazione dei rimbalzi
 
 ``` py
@@ -244,7 +244,7 @@ class Turtle(Actor): # ...
 
 ---
 
-![](/images/oop/collision.svg) ![](/images/oop/reflection.png)
+![](/images/games/collision.svg) ![](/images/games/reflection.png)
 # 🧪 Collisioni
 
 - Molti algoritmi di *collision detection*
@@ -275,7 +275,7 @@ class Turtle(Actor):
 
 ---
 
-![](/images/oop/bounce.png)
+![](/images/games/bounce.png)
 # Bounce, gioco e GUI
 
 - `BounceGame` : sottoclasse di `Arena` per gestire il gioco *Bounce*
@@ -291,7 +291,7 @@ class Turtle(Actor):
 
 ---
 
-![](/images/oop/strawman.png)
+![](/images/dev/strawman.png)
 # 🧪 Test con oggetti fantoccio
 
 - *Unit test* : testare *un solo oggetto* alla volta
@@ -349,7 +349,7 @@ class TurtleTest(TestCase):
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # Classificazione dei triangoli
 
 - Usare e arricchire classi `Point` e `LineSegment` di es. precedente
@@ -362,7 +362,7 @@ class TurtleTest(TestCase):
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # Rana nell'arena
 
 - Rendere la classe `Vehicle` un `Actor`
@@ -378,7 +378,7 @@ class TurtleTest(TestCase):
 ---
 
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # Rana nell'arena
 
 - Rendere la classe `Vehicle` un `Actor` (✶)
@@ -423,7 +423,7 @@ class TurtleTest(TestCase):
 
 ---
 
-![](/images/misc/super-mario.jpg)
+![](/images/games/super-mario.jpg)
 # Super Mario
 
 - Classe `Mario` da `Turtle` dell'es. “*bounce*”

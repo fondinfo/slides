@@ -305,7 +305,7 @@ g2d.main_loop()  # manage the window/canvas
 
 ---
 
-![](/images/repr/draw.svg)
+![](/images/draw/draw.svg)
 # 🧪 Lines and Text
 
 ``` py
@@ -562,7 +562,7 @@ g2d.main_loop()
 
 ---
 
-![large](/images/misc/slope.svg)
+![large](/images/math/slope.svg)
 # 🧪 Useful formulas
 
 - Distance between two points
@@ -609,7 +609,7 @@ Hello, Adam!
 
 ---
 
-![](/images/misc/greek-pi.png)
+![](/images/math/greek-pi.png)
 # Circle
 
 - Ask the user for the radius `r` of a circle

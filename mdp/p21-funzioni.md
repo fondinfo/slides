@@ -116,7 +116,7 @@ def inc(x):
 
 ---
 
-![](/images/oop/anim-right.png)
+![](/images/games/anim-right.svg)
 # ⭐ Animazione
 
 ``` py
@@ -205,7 +205,7 @@ if __name__ == "__main__":  # file executed directly, or imported?
 
 ---
 
-![](/images/fun/triangle-inequality.svg)
+![](/images/math/triangle-inequality.svg)
 # 💡 Condizioni d'errore
 
 - Precondizioni per attivazione non soddisfatte
@@ -260,7 +260,7 @@ def exceeds(data: list[int], limit: int) -> bool:
 
 ---
 
-![](/images/oop/anim-bounce.png)
+![](/images/games/anim-bounce.svg)
 # 🧪 Funzione per rimbalzi
 
 - Le funzioni forniscono limitata astrazione
@@ -326,7 +326,7 @@ Ad esempio, con `x = 3` e `y = 4` i due risultati sono `-2` e `4`
 
 ---
 
-![](/images/fun/sin-cos-tan-1.svg) ![](/images/fun/sin-cos-tan-2.svg)
+![](/images/math/sin-cos-tan-1.svg) ![](/images/math/sin-cos-tan-2.svg)
 # 🧪 Coordinate polari
 
 - Noti ipotenusa e angolo di un triangolo rettangolo
@@ -417,7 +417,7 @@ Partire dalla formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](/images/misc/ellipse.svg)
+![](/images/math/ellipse.svg)
 # Area di un'ellisse
 
 - Definire una *funzione* `ellipse_area` che:
@@ -430,7 +430,7 @@ Partire dalla formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # Perimetro di un triangolo
 
 - Definire una *funzione* `triangle_perimeter` che:
@@ -468,7 +468,7 @@ Partire dalla formula `fahr = cels * 1.8 + 32`
 
 ---
 
-![](/images/misc/perfect-squares.svg)
+![](/images/math/perfect-squares.svg)
 # Quadrato perfetto
 
 - Scrivere una funzione `perfect_square`
@@ -498,7 +498,7 @@ Non usare `math.sqrt` e simili — Risolvere con una iterazione
 
 ---
 
-![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
+![](/images/math/polygon.svg) ![](/images/fun/move-around.svg)
 # Disegno di un poligono
 
 - Definire una funzione `draw_polygon`
@@ -508,7 +508,7 @@ Non usare `math.sqrt` e simili — Risolvere con una iterazione
 
 ---
 
-![](/images/misc/classical-watch.jpg) ![](/images/fun/move-around.svg)
+![](/images/draw/classical-watch.jpg) ![](/images/fun/move-around.svg)
 # Orologio classico
 
 - Definire una funzione `draw_clock`
@@ -535,7 +535,7 @@ Non usare `math.sqrt` e simili — Risolvere con una iterazione
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # Veicolo in orizzontale
 
 - Mostrare una tartaruga che si muove in orizzontale
@@ -556,7 +556,7 @@ g2d.draw_image("sprites.png", (x, y), (0, 20), (20, 20))
 
 ---
 
-![](/images/misc/space-invaders-school.png)
+![](/images/games/space-invaders-school.png)
 # Alieno
 
 - Mostrare un alieno che si muove a serpentina
@@ -575,7 +575,7 @@ g2d.draw_image("sprites.png", (x, y), (20, 0), (20, 20))
 
 ---
 
-![](/images/misc/bouncing-ball.jpg)
+![](/images/games/bouncing-ball.jpg)
 # Rimbalzi con gravità
 
 - Usando la funzione `tick` e variabili globali, mostrare una pallina che si muove e rimbalza sui bordi
@@ -585,7 +585,7 @@ g2d.draw_image("sprites.png", (x, y), (20, 0), (20, 20))
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # Movimento per 5 fotogrammi
 
 - Mostrare una pallina che si muove in verticale
@@ -601,7 +601,7 @@ Incrementare (o decrementare) un contatore a ogni chiamata a `tick`
 
 ---
 
-![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
+![](/images/math/polygon.svg) ![](/images/fun/move-around.svg)
 # Poligono in rotazione
 
 - Chiede all'utente un numero $n$

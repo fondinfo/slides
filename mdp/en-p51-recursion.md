@@ -286,7 +286,7 @@ print(contains(t, 5))
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # Documents and Folders
 
 - A tree representing a hierarchy of documents
@@ -353,7 +353,7 @@ Remaining string (without first and last letter) is a palindrome
 
 ---
 
-![](/images/fun/sierpinski-triangle.svg)
+![](/images/draw/sierpinski-triangle.svg)
 # Sierpinski Triangle
 
 - Draw on a rectangular area (black): `x`, `y`, `w`, `h`
@@ -369,7 +369,7 @@ Remaining string (without first and last letter) is a palindrome
 
 ---
 
-![](/images/fun/fractal-tree.png)
+![](/images/draw/fractal-tree.png)
 # Fractal Tree
 
 - Recursive function to draw a tree
@@ -402,7 +402,7 @@ GCD(a, b) = GCD(b, a mod b), if b > 0
 
 ---
 
-![](/images/misc/cubic-function.png)
+![](/images/math/cubic-function.png)
 # Bisection, Recursion
 
 - Find the zero of the following mathematical function
@@ -487,7 +487,7 @@ Assume all "tokens" are separated by spaces and that all operators have fixed ar
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # Documents and Folders
 
 - A hierarchical document management system consists of two types of *nodes* (base class)
@@ -499,7 +499,7 @@ Assume all "tokens" are separated by spaces and that all operators have fixed ar
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # Folder Size
 
 - `size` method for all nodes (previous exercise)

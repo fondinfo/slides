@@ -8,7 +8,7 @@ subtitle: Introduzione alla programmazione
 
 ---
 
-![](/images/misc/greek-pi.png)
+![](/images/math/greek-pi.png)
 # 1.1 Cerchio
 
 - Chiedere all'utente il valore del raggio `r` di un cerchio
@@ -83,7 +83,7 @@ Per iniziare, inserire l'operazione di disegno un ciclo, togliendo a ogni passo 
 
 ---
 
-![](/images/misc/bingo-balls.png)
+![](/images/algo/bingo-balls.png)
 # 1.6 Numero segreto
 
 - Generare all'inizio del programma un numero “segreto” a caso tra 1 e 90
@@ -92,7 +92,7 @@ Per iniziare, inserire l'operazione di disegno un ciclo, togliendo a ogni passo 
 
 ---
 
-![](/images/misc/resistors.png)
+![](/images/math/resistors.png)
 # 🥷 1.7 Resistenze, ciclo
 
 - Leggere, attraverso un ciclo, una sequenza di valori di resistenze elettriche
@@ -109,7 +109,7 @@ Rₛ = ∑ Rᵢ
 
 ---
 
-![](/images/misc/classical-watch.jpg)
+![](/images/draw/classical-watch.jpg)
 # 🥷 1.8 Orologio classico
 
 - Disegnare 12 tacche a raggiera, come in un orologio classico
@@ -157,7 +157,7 @@ Usare un ciclo `for` sulla stringa (sequenza di caratteri)
 
 ---
 
-![](/images/fun/sin-cos.png)
+![](/images/math/sin-cos.png)
 # 2.2 Array, precalcolo
 
 - Riempire una lista con i valori di `sin(x)`
@@ -178,7 +178,7 @@ In alternativa, usare la `list comprehension`
 
 ---
 
-![](/images/misc/pythagorean-theorem.png)
+![](/images/math/pythagorean-theorem.png)
 # 2.3 Ipotenusa
 
 - Scrivere una `funzione` per il calcolo dell'ipotenusa di un triangolo rettangolo
@@ -214,7 +214,7 @@ Infine, determinare automaticamente, prima del ciclo, le variazioni migliori per
 
 ---
 
-![](/images/draw/color-grid.svg) ![](/images/oop/raster-tile.png)
+![](/images/draw/color-grid.svg) ![](/images/repr/raster-tile.svg)
 # 2.5 Griglia di colori (*)
 
 - Chidere all'utente dei valori per `rows` e `cols`
@@ -266,7 +266,7 @@ xc, yc, r, angle = 320, 240, 40, 0.0
 
 ---
 
-![](/images/misc/street-fighter.png)
+![](/images/games/street-fighter.png)
 # 2.8 Movimento orizzontale (*)
 
 - Mostrare una pallina che si muove in orizzontale
@@ -276,7 +276,7 @@ xc, yc, r, angle = 320, 240, 40, 0.0
 
 ---
 
-![](/images/misc/bouncing-ball.jpg)
+![](/images/games/bouncing-ball.jpg)
 # 2.9 Pallina con gravità (*)
 
 - All'esercizio precedente, aggiungere l'effetto di gravità
@@ -291,12 +291,12 @@ xc, yc, r, angle = 320, 240, 40, 0.0
 
 ---
 
-![](/images/misc/space-invaders-school.png)
+![](/images/games/space-invaders-school.png)
 # 3.1 Movimento a serpentina
 
 ---
 
-![](/images/misc/bouncing-ball.jpg)
+![](/images/games/bouncing-ball.jpg)
 # 3.1 Palline con gravità
 
 - Riprendere l'esercizio 2.9, ma visualizzare numerose palline in movimento

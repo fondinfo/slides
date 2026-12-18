@@ -200,7 +200,7 @@ myBlue := Color{10, 10, 200}  // each component in 0..255
 
 ---
 
-![](/images/oop/raster-coord.png)
+![](/images/games/raster-coord.png)
 # Disegno nel browser
 
 ``` go
@@ -222,7 +222,7 @@ MainLoop()
 
 ---
 
-![](/images/oop/raster-coord.png)
+![](/images/games/raster-coord.png)
 # Linee e testi
 
 ``` go
@@ -522,7 +522,7 @@ Sono esportati dai moduli solo i nomi con la prima lettera **maiuscola** <br>
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # Valori casuali
 
 - **`g2d.RandInt`**: *generazione di numeri casuali*
@@ -546,7 +546,7 @@ func main() {
 
 ---
 
-![](/images/misc/greek-pi.png)
+![](/images/math/greek-pi.png)
 # 1.1 Cerchio
 
 - Chiedere all'utente il valore del raggio `r` di un cerchio
@@ -621,7 +621,7 @@ Per iniziare, inserire l'operazione di disegno un ciclo, togliendo a ogni passo 
 
 ---
 
-![](/images/misc/bingo-balls.png)
+![](/images/algo/bingo-balls.png)
 # 1.6 Numero segreto
 
 - Generare all'inizio del programma un numero “segreto” a caso tra 1 e 90
@@ -630,7 +630,7 @@ Per iniziare, inserire l'operazione di disegno un ciclo, togliendo a ogni passo 
 
 ---
 
-![](/images/misc/resistors.png)
+![](/images/math/resistors.png)
 # 🥷 1.7 Resistenze, ciclo
 
 - Leggere, attraverso un ciclo, una sequenza di valori di resistenze elettriche
@@ -647,7 +647,7 @@ Rₛ = ∑ Rᵢ
 
 ---
 
-![](/images/misc/classical-watch.jpg)
+![](/images/draw/classical-watch.jpg)
 # 🥷 1.8 Orologio classico
 
 - Disegnare 12 tacche a raggiera, come in un orologio classico

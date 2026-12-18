@@ -1,4 +1,4 @@
-![](/images/misc/tic-tac-toe.svg)
+![](/images/games/tic-tac-toe.svg)
 # Backtracking
 ## Introduzione alla programmazione
 
@@ -137,7 +137,7 @@ def place_queens(board: list, y=0) -> bool:
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # Giochi e IA
 
 ---
@@ -192,7 +192,7 @@ def place_queens(board: list, y=0) -> bool:
 
 ---
 
-![](/images/misc/tic-tac-toe.svg)
+![](/images/games/tic-tac-toe.svg)
 # Gioco del tris
 
 - “*Tic-tac-toe*”, “*Noughts and crosses*”, “*Xs and Os*”
@@ -329,7 +329,7 @@ class Position:
 
 ---
 
-![](/images/misc/cindy1.png) ![](/images/misc/cindy2.png)
+![](/images/fun/cindy1.png) ![](/images/fun/cindy2.png)
 # Puzzle di Cindy
 
 - Piano di gioco: `2n+1` celle allineate

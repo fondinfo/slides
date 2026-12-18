@@ -85,7 +85,7 @@ def rq(x: int) -> int:
 
 # 🛠️ Integral approximation
 
-![](/images/fun/integral.svg)
+![](/images/math/integral.svg)
 
 - Approximate the integral of a function `f`
 - Divide the `(a, b)` range on the x-axis in `n` segments
@@ -353,7 +353,7 @@ ghci> doubleMe 5
 
 ---
 
-![](/images/dev/shopping-list.jpg)
+![](/images/fun/shopping-list.png)
 # Lists
 
 - Much like shopping lists in the real world, lists in Haskell are very useful

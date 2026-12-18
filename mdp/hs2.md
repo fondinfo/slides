@@ -189,7 +189,7 @@ repeat' x = x:repeat' x
 
 ---
 
-![large](/images/fun/quicksort.png)
+![large](/images/comp/quicksort.png)
 # Quicksort
 
 - List of comparable things (`Ord`)

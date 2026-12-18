@@ -1,4 +1,4 @@
-![](/images/oop/basic-object.svg)
+![](/images/dev/basic-object.svg)
 # Oggetti
 ## Introduzione alla programmazione
 
@@ -31,7 +31,7 @@ https://thevaluable.dev/abstraction-type-software-example/
 
 ---
 
-![](/images/oop/basic-object.svg)
+![](/images/dev/basic-object.svg)
 # 💡️ Oggetto
 
 - Rappresenta un *oggetto fisico* o un *concetto* del dominio
@@ -42,7 +42,7 @@ https://thevaluable.dev/abstraction-type-software-example/
 
 ---
 
-![](/images/oop/cookie-cutter.png)
+![](/images/dev/cookie-cutter.png)
 # 💡️ Classi e oggetti
 
 - Ogni *oggetto* ha una **classe** di origine
@@ -53,7 +53,7 @@ https://thevaluable.dev/abstraction-type-software-example/
 
 ---
 
-![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
+![](/images/dev/ball-object.svg) ![](/images/dev/ball-uml.svg) Class diagram UML
 # ⭐ Definizione della classe
 
 - **Incapsulamento** dei dati: *convenzione* sui nomi
@@ -75,7 +75,7 @@ class Ball:  # …
 
 ---
 
-![](/images/oop/bob-builder.jpg)
+![](/images/dev/bob-builder.jpg)
 # ⭐ Costruzione oggetti
 
 - **`__init__`** : metodo *costruttore*
@@ -95,7 +95,7 @@ ball = Ball(40, 80)  # Allocation and initialization
 
 ---
 
-![](/images/oop/anim-bounce.png)
+![](/images/games/anim-bounce.svg)
 # ⭐ Metodi
 
 - Espongono *servizi* ad altri oggetti
@@ -119,7 +119,7 @@ class Ball:  # …
 
 ---
 
-![](/images/oop/balls.png)
+![](/images/games/balls.png)
 # ⭐ Uso degli oggetti
 
 ``` py
@@ -226,7 +226,7 @@ b1.multiple_move(2)
 
 ---
 
-![large](/images/misc/slope.svg)
+![large](/images/math/slope.svg)
 # 🧪 Modello lineare
 
 ``` py
@@ -551,7 +551,7 @@ class ParamBallTest(unittest.TestCase):
 ---
 
 
-![](/images/misc/ellipse.svg)
+![](/images/math/ellipse.svg)
 # Classe per ellisse
 
 - Classe che modella un'ellisse
@@ -596,7 +596,7 @@ Partire dall'esempio di modello lineare
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # Animazione di un veicolo
 
 - Creare una classe `Vehicle`
@@ -613,7 +613,7 @@ Partire dall'esempio di modello lineare
 
 ---
 
-![](/images/misc/space-invaders-school.png)
+![](/images/games/space-invaders-school.png)
 # Animazione di un alieno
 
 - Creare una classe `Alien`

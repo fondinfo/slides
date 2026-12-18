@@ -34,7 +34,7 @@ Formule utili: V = (4/3)πR³ ; S = 4πR²
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 1.3 Caratteri ASCII
 
 - Leggere un carattere
@@ -49,7 +49,7 @@ La distanza di una lettera minuscola dalla corrispondente maiuscola è una costa
 
 ---
 
-![](/images/misc/resistors.png)
+![](/images/math/resistors.png)
 # 1.4 Resistenze, ciclo
 
 - Leggere, attraverso un ciclo, una sequenza di valori di resistenze elettriche
@@ -222,7 +222,7 @@ Procedere sempre una riga alla volta (come macchina da scrivere)
 
 ---
 
-![](/images/misc/delete-key.png)
+![](/images/repr/delete-key.png)
 # 3.1 Righe su file
 
 - Leggere testo da console, una riga alla volta
@@ -349,7 +349,7 @@ Tenere l'uso della console per I/O fuori dalla classe!
 
 ---
 
-![](/images/misc/battleship.png)
+![](/images/games/battleship.png)
 # 4.3 Battaglia navale
 
 - Allocare una matrice `rows×cols` (dimensioni scelte dall'utente)
@@ -376,7 +376,7 @@ Si può usare una lista come pseudo-matrice, oppure una lista di liste
 
 ---
 
-![](/images/misc/spiral.png)
+![](/images/draw/spiral.png)
 # 4.5 Spirale
 
 - Scrivere una funzione per riempire di numeri crescenti una matrice quadrata (o rettangolare)
@@ -416,7 +416,7 @@ Usare il metodo `sort` delle liste, sfruttando il parametro `key` <br>
 
 ---
 
-![](/images/misc/battleship.png)
+![](/images/games/battleship.png)
 # 5.1 Battaglia in classe
 
 - Classe per incapsulare le funzionalità dell'es. 4.3
@@ -427,7 +427,7 @@ Usare il metodo `sort` delle liste, sfruttando il parametro `key` <br>
 
 ---
 
-![](/images/misc/cubic-function.png)
+![](/images/math/cubic-function.png)
 # 5.2 Bisezione, iterazione
 
 - Trovare lo zero di una funzione
@@ -443,7 +443,7 @@ Usare il metodo `sort` delle liste, sfruttando il parametro `key` <br>
 
 ---
 
-![](/images/misc/cubic-function.png)
+![](/images/math/cubic-function.png)
 # 5.3 Bisezione, ricorsione
 
 - Trovare lo zero della seguente funzione matematica
@@ -481,7 +481,7 @@ Usare il metodo `sort` delle liste, sfruttando il parametro `key` <br>
 
 ---
 
-![](/images/misc/battleship.png)
+![](/images/games/battleship.png)
 # 5.6 Navi ben poste
 
 - Aggiungere all'es. 5.1...
@@ -526,7 +526,7 @@ Es. Avanzare seguendo il muro alla propria sinistra
 
 ---
 
-![](/images/misc/othello.png)
+![](/images/games/othello.png)
 # Othello
 
 - Due giocatori, bianco e nero
@@ -612,7 +612,7 @@ private:
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # “Bella copia”
 
 - Codice leggibile e ben organizzato
@@ -627,7 +627,7 @@ private:
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # Estensioni opzionali
 
 - Suggerire / giocare mossa migliore
@@ -682,7 +682,7 @@ int Othello::minimax(int depth) {
 
 ---
 
-![](/images/misc/invaders.png)
+![](/images/games/invaders.png)
 # Space invaders
 
 - **Cannone**: guidato dall'utente

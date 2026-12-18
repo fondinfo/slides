@@ -1,4 +1,4 @@
-![](/images/oop/modules.png)
+![](/images/dev/modules.png)
 # Sistemi a oggetti
 ## Introduzione all'informatica
 
@@ -79,7 +79,7 @@
 
 ---
 
-![](/images/oop/character.svg)
+![](/images/games/character.svg)
 # Contenimento
 
 - Associazione che esprime un contenimento fisico, o in generale un legame di tipo **has-a**

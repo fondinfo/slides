@@ -1,4 +1,4 @@
-![](/images/misc/tic-tac-toe.svg)
+![](/images/games/tic-tac-toe.svg)
 # Matrici
 ## Introduzione alla programmazione
 
@@ -207,7 +207,7 @@ def console_play(game: BoardGame):
 
 ---
 
-![](/images/qt/fifteen-puzzle.jpg)
+![](/images/games/fifteen-puzzle.jpg)
 # 🧪 Fifteen - Costruttore
 
 ``` py
@@ -363,13 +363,14 @@ with open("some_file.txt", encoding="utf-8") as f:
 
 ``` py
 def read_csv(filename: str) -> tuple[list[int], int, int]:
-    data, rows = [], 0
+    data, cols, rows = [], 0, 0
     with open(filename) as f:
         for line in f:
             row = [int(v) for v in line.split(",")]
             data += row  # or, data.append(row)
             rows += 1
-    return data, len(data) // (rows or 1), rows
+            cols = len(row)
+    return data, cols, rows
 ```
 
 ---
@@ -611,7 +612,7 @@ Gli alfieri si muovono di un numero qualsiasi di passi in diagonale
 
 ---
 
-![](/images/misc/resistors.png) `$$R_{ser} = \sum_i R_i$$` `$$\frac{1}{R_{par}} = \sum_i \frac{1}{R_i}$$`
+![](/images/math/resistors.png) `$$R_{ser} = \sum_i R_i$$` `$$\frac{1}{R_{par}} = \sum_i \frac{1}{R_i}$$`
 # Resistenze da file
 
 - Leggere da un file una sequenza di valori di resistenze elettriche
@@ -620,7 +621,7 @@ Gli alfieri si muovono di un numero qualsiasi di passi in diagonale
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # Sequenza di valori
 
 - Chiedere all'utente il nome di un file
@@ -630,7 +631,7 @@ Gli alfieri si muovono di un numero qualsiasi di passi in diagonale
 
 ---
 
-![](/images/misc/merge-sign.png)
+![](/images/algo/merge-sign.png)
 # Fusione
 
 - Due file di testo contengono sequenze di numeri
@@ -668,7 +669,7 @@ Non estrarre un nuovo valore da uno stream, se quello precedente non è ancora s
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # Mappe per Pac-Man
 
 - Classe `PacMan` da `Turtle` dell'es. `bounce`

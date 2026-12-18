@@ -3,7 +3,7 @@
 
 ---
 
-![](/images/misc/perfect-squares.svg)
+![](/images/math/perfect-squares.svg)
 # Quadrato perfetto
 
 - Chiedere all'utente un numero intero

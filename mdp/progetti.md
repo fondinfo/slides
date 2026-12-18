@@ -42,7 +42,7 @@
 
 ---
 
-![](/images/misc/pengo.png)
+![](/images/games/pengo.png)
 # Pengo
 
 - **SnoBee** si muovono casualmente
@@ -60,7 +60,7 @@
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # Pac-Man
 
 - **Pac-Man**
@@ -77,7 +77,7 @@
 
 ---
 
-![](/images/misc/super-mario.jpg)
+![](/images/games/super-mario.jpg)
 # Super Mario
 
 - **Mario**: guidato dal giocatore
@@ -94,7 +94,7 @@
 
 ---
 
-![](/images/misc/bubble-bobble.png)
+![](/images/games/bubble-bobble.png)
 # Bubble Bobble
 
 - **Draghetto**: guidato dal giocatore
@@ -111,7 +111,7 @@
 
 ---
 
-![](/images/misc/moon-patrol.png)
+![](/images/games/moon-patrol.png)
 # Moon Patrol
 
 - Animazione in *parallasse* degli sfondi
@@ -122,7 +122,7 @@
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # Frogger
 
 - **Rana** guidata dall'utente, salta in 4 direzioni: ↕ ↔
@@ -139,7 +139,7 @@
 
 ---
 
-![](/images/misc/invaders.png)
+![](/images/games/invaders.png)
 # Space invaders
 
 - **Cannone**: l'utente lo sposta in orizzontale; spara verso l'alto, contro gli alieni
@@ -148,7 +148,7 @@
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # Donkey Kong
 
 - **Mario** : guidato dall'utente, cade se non è su una piattaforma
@@ -158,7 +158,7 @@
 
 ---
 
-![](/images/misc/snake.png)
+![](/images/games/snake.png)
 # Snake
 
 - **Serpente**: guidato dal giocatore
@@ -172,7 +172,7 @@
 
 ---
 
-![](/images/misc/pong.png)
+![](/images/games/pong.png)
 # Pong
 
 - Campo rettangolare
@@ -182,7 +182,7 @@
 
 ---
 
-![](/images/misc/minesweeper.png)
+![](/images/games/minesweeper.png)
 # Campo minato
 
 - N **mine nascoste** a caso in tabella rettangolare
@@ -193,7 +193,7 @@
 
 ---
 
-![](/images/misc/connect4.svg)
+![](/images/games/connect4.svg)
 # Forza 4
 
 - Due giocatori, a turno
@@ -204,7 +204,7 @@
 
 ---
 
-![](/images/misc/othello.png)
+![](/images/games/othello.png)
 # Othello
 
 - In due, bianco e nero
@@ -216,7 +216,7 @@
 
 ---
 
-![](/images/misc/slitherlink-solved.png)
+![](/images/games/slitherlink-solved.png)
 # Slitherlink
 
 - Regole
@@ -232,7 +232,7 @@
 
 ---
 
-![](/images/misc/hitori.svg) ![](/images/misc/hitori-completed.svg)
+![](/images/games/hitori.svg) ![](/images/games/hitori-completed.svg)
 # Hitori
 
 - Regole
@@ -249,7 +249,7 @@
 
 ---
 
-![](/images/misc/akari.svg)
+![](/images/games/akari.svg)
 # Akari - Light up
 
 - Scopo: *illuminare* tutte le celle bianche
@@ -279,7 +279,7 @@
 
 ---
 
-![](/images/misc/skyscrapers.jpg)
+![](/images/games/skyscrapers.jpg)
 # Sudoku Skyscrapers
 
 - Celle tutte piene
@@ -293,7 +293,7 @@
 
 ---
 
-![](/images/misc/3inarow.svg)
+![](/images/games/3inarow.svg)
 # 3-in-a-row
 
 - Regole

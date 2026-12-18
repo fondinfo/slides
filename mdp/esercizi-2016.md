@@ -18,7 +18,7 @@
 
 ---
 
-![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
+![](/images/math/quadratic-eq.svg) ![](/images/math/quadratic-formula.svg)
 # 1.2 Equazione di secondo grado
 
 - Chiedere all'utente i tre coefficienti `a, b, c` di una equazione di secondo grado
@@ -34,7 +34,7 @@ Non è richiesto il valore delle soluzioni
 
 ---
 
-![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
+![](/images/math/quadratic-eq.svg) ![](/images/math/quadratic-formula.svg)
 # 1.3 Equazione di 2° grado, con ciclo
 
 - Riprendere l'esercizio 1.2
@@ -132,7 +132,7 @@ r = randrange(4)  # something between 0 and 3
 
 ---
 
-![](/images/misc/troll-key.png)
+![](/images/repr/troll-key.png)
 # 2.1 Percentuale di maiuscole
 
 - Chiedere una riga di testo all'utente
@@ -157,7 +157,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 2.3 Funzione, Erone
 
 - Definire una funzione `heron` per il calcolo dell'area di un triangolo
@@ -199,7 +199,7 @@ Infine, determinare automaticamente le variazioni migliori per lato e colore, pr
 
 ---
 
-![](/images/draw/color-grid.svg) ![](/images/oop/raster-tile.png)
+![](/images/draw/color-grid.svg) ![](/images/repr/raster-tile.svg)
 # 2.5 Griglia di colori
 
 - Chidere all'utente dei valori per `rows` e `cols`
@@ -239,7 +239,7 @@ Poi racchiudere tutto in un ciclo for esterno
 
 ---
 
-![](/images/misc/high-scores.png)
+![](/images/games/high-scores.png)
 # 2.7 Nomi sopra e sotto la media
 
 - Chiedere all'utente una sequenza di dati, come coppie *(nome, valore)*
@@ -255,7 +255,7 @@ Inserire nella lista delle tuple, cioè coppie *(nome, valore)*
 
 ---
 
-![](/images/misc/histogram-rot.svg)
+![](/images/math/histogram-rot.svg)
 # 2.8 Istogramma con barre orizzontali
 
 - Chiedere all'utente una lista di valori positivi
@@ -266,7 +266,7 @@ Inserire nella lista delle tuple, cioè coppie *(nome, valore)*
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 2.9 Istogramma con barre verticali
 
 - Chiedere all'utente una lista di valori positivi
@@ -283,7 +283,7 @@ Inserire nella lista delle tuple, cioè coppie *(nome, valore)*
 
 ---
 
-![](/images/misc/trigonometry.svg)
+![](/images/math/trigonometry.svg)
 # 3.1 Classe dei pianeti
 
 - Scrivere una classe `Planet`, con dati (campi privati):
@@ -316,7 +316,7 @@ Opzionalmente, nel costruttore ricevere come parametri `x` e `y` iniziali, da cu
 
 ---
 
-![](/images/misc/bouncing-ball.jpg)
+![](/images/games/bouncing-ball.jpg)
 # 3.3 Rimbalzi con gravità
 
 - Partire dall'esempio di animazione visto a lezione (*senza oggetti*)
@@ -374,7 +374,7 @@ Tenere l'uso della console per I/O fuori dalla classe!
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # 3.7 Scrittura di risultati casuali
 
 - Simulare `n` lanci di una coppia di dadi
@@ -384,7 +384,7 @@ Tenere l'uso della console per I/O fuori dalla classe!
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # 3.8 Analisi di risultati casuali
 
 - Leggere i dati dal file generato nell'esercizio 3.7
@@ -399,7 +399,7 @@ Per conteggiare i vari risultati, usare una lista di (almeno) 11 valori
 
 ---
 
-![](/images/misc/battleship.png)
+![](/images/games/battleship.png)
 # 3.9 Battaglia navale
 
 - Allocare una matrice `rows×cols` (dimensioni scelte dall'utente)
@@ -436,7 +436,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/bouncing-ball.jpg)
+![](/images/games/bouncing-ball.jpg)
 # 4.2 Pallina in caduta
 
 - Creare una classe `FallingBall`
@@ -506,7 +506,7 @@ Usare lo stesso *offset* anche per ritagliare la parte giusta dall'immagine di s
 
 ---
 
-![](/images/misc/crop-circle.jpg)
+![](/images/draw/crop-circle.jpg)
 # 4.6 Circular infinity
 
 - Disegnare ricorsivamente dei cerchi, con i centri allineati in verticale
@@ -523,7 +523,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/tic-tac-toe.svg)
+![](/images/games/tic-tac-toe.svg)
 # 4.7 Tris
 
 - Classe che modella una partita a *tris* (*Tic Tac Toe*)
@@ -578,7 +578,7 @@ Nell'esempio, i valori da raddoppiare in scrittura sono i seguenti: `8, 12, 7`
 
 ---
 
-![](/images/oop/jumper.png)
+![](/images/games/jumper.png)
 # 5.1 Tartaruga saltellante
 
 - Modificare `Turtle` nel modulo `bounce`
@@ -599,7 +599,7 @@ class Turtle(Actor):
 
 ---
 
-![](/images/oop/wall.png)
+![](/images/games/wall.png)
 # 5.2 Muri impenetrabili
 
 - Creare classe `Wall`, sottoclasse di `Actor`
@@ -676,7 +676,7 @@ Solo stampa caratteri: non servono liste, nè matrici
 
 ---
 
-![](/images/misc/spiral.png)
+![](/images/draw/spiral.png)
 # 5.5 Spirale
 
 - Scrivere una funzione per riempire di numeri crescenti una matrice quadrata (o rettangolare)
@@ -701,7 +701,7 @@ In generale (coord. cartesiane): `(x', y') = (x⋅cos(θ) - y⋅sin(θ), x⋅sin
 
 ---
 
-![](/images/misc/merge-sign.png)
+![](/images/algo/merge-sign.png)
 # 5.6 Fusione
 
 - Due file di testo contengono sequenze di numeri
@@ -757,7 +757,7 @@ print(prod2.prefix())                     #      / \
 
 ---
 
-![](/images/misc/dom-knights.png)
+![](/images/games/dom-knights.png)
 # 🥷 5.9 Dominating knights
 
 - Problemi di dominio (o copertura)
@@ -792,7 +792,7 @@ print(prod2.prefix())                     #      / \
 
 ---
 
-![](/images/misc/super-mario.jpg)
+![](/images/games/super-mario.jpg)
 # Super Mario - Personaggi
 
 - *Mario*: guidato dal giocatore
@@ -840,7 +840,7 @@ print(prod2.prefix())                     #      / \
 
 ---
 
-![](/images/misc/super-mario.jpg)
+![](/images/games/super-mario.jpg)
 # Super Mario - Scroll
 
 - Aggiungere *scrolling* automatico
@@ -852,7 +852,7 @@ print(prod2.prefix())                     #      / \
 
 ---
 
-![](/images/misc/super-mario.jpg)
+![](/images/games/super-mario.jpg)
 # Super Mario - Arena
 
 - Definire una sottoclasse di `Arena`
@@ -884,7 +884,7 @@ print(prod2.prefix())                     #      / \
 
 ---
 
-![](/images/misc/super-mario.jpg)
+![](/images/games/super-mario.jpg)
 # Super Mario
 
 - Aggiungere secondo giocatore, *Luigi*
@@ -895,7 +895,7 @@ print(prod2.prefix())                     #      / \
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # “Bella copia”
 
 - **Codice leggibile**
@@ -923,7 +923,7 @@ print(prod2.prefix())                     #      / \
 
 ---
 
-![](/images/misc/akari.svg)
+![](/images/games/akari.svg)
 # “Akari” - Light up
 
 - Scopo: disporre delle lampade, fino a illuminare tutte le celle
@@ -1015,7 +1015,7 @@ private:  // ...
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # Mossa suggerita
 
 - Comando per completare automaticamente un vincolo numerico

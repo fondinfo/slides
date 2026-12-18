@@ -26,7 +26,7 @@ Prima versione: chiedere e controllare solo il nome
 
 ---
 
-![](/images/misc/slope.svg) y = m·x + b
+![](/images/math/slope.svg) y = m·x + b
 # 1.2 Pendenza tra due punti
 
 - Chiedere all'utente le coordinate di due punti sul piano cartesiano
@@ -103,7 +103,7 @@ Un anno è bisestile se il suo numero è divisibile per 4, con l'eccezione degli
 
 ---
 
-![large](/images/misc/random-walk.svg)
+![large](/images/math/random-walk.svg)
 # 1.8 Passeggiata casuale
 
 - Chiedere all'utente un numero `n` (`<100`)
@@ -124,7 +124,7 @@ Non occorre disegnare
 
 ---
 
-![large](/images/misc/random-walk.png)
+![large](/images/math/random-walk.png)
 # 1.9 Passeggiata a crocette
 
 - Riprendere l'esercizio precedente
@@ -155,7 +155,7 @@ Non occorre disegnare
 
 ---
 
-![](/images/misc/street-fighter.png)
+![](/images/games/street-fighter.png)
 # 2.2 Animazione orizzontale
 
 - Partire dalla classe `Ball` vista a lezione
@@ -218,7 +218,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](/images/oop/wasd-keys.jpg)
+![](/images/games/wasd-keys.jpg)
 # 2.6 Comando da tastiera
 
 - Partire dall'esempio dell'animazione orizzontale, *senza classi*
@@ -229,7 +229,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](/images/oop/wasd-keys.jpg)
+![](/images/games/wasd-keys.jpg)
 # 2.7 Pallina con controlli
 
 - Creare una classe `HeroBall`
@@ -261,7 +261,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](/images/misc/histogram-rot.svg)
+![](/images/math/histogram-rot.svg)
 # 3.2 Istogramma con barre orizzontali
 
 - Chiedere all'utente una sequenza di numeri positivi
@@ -283,7 +283,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
     - Chiedere all'utente i coefficienti per istanziare un oggetto
     - In un ciclo, valutare l'espressione per vari valori *x* inseriti dall'utente
 
-![large](/images/misc/quadratic.svg)
+![large](/images/math/quadratic.svg)
 
 ---
 
@@ -299,11 +299,11 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
     - Chiedere all'utente i coefficienti per istanziare un oggetto
     - In un ciclo, valutare l'espressione per vari valori *x* inseriti dall'utente
 
-![large](/images/misc/polynomial.svg)
+![large](/images/math/polynomial.svg)
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 3.5 Istogramma con barre verticali
 
 - Chiedere all'utente una sequenza di numeri positivi
@@ -317,7 +317,7 @@ Usare due cicli for annidati; cominciare a scrivere il solo ciclo sulla `x`, con
 
 ---
 
-![](/images/misc/pac-man.png) ![](/images/oop/wasd-keys.jpg)
+![](/images/games/pac-man.png) ![](/images/games/wasd-keys.jpg)
 # 3.6 Pac-Man, comandi [P1]
 
 - Ridenominare come `PacMan` la classe `Turtle` dell'esempio `bounce`
@@ -336,7 +336,7 @@ Il progetto Pac-Man *[P1]* può essere sviluppato in coppia
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # 3.7 Pac-Man, animazione [P1]
 
 - Cambiare il file con le icone dei personaggi
@@ -356,7 +356,7 @@ Il progetto Pac-Man *[P1]* può essere sviluppato in coppia
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 4.1 Occorrenze di un carattere
 
 - Definire una funzione *pura* `count_char`
@@ -373,7 +373,7 @@ Usare un ciclo `for` sulla stringa
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 4.2 Occorrenze in classe
 
 - Definire una classe `Text`
@@ -439,7 +439,7 @@ Usare `insert`; evitare algoritmi per il *sort*
 
 ---
 
-![](/images/misc/troll-key.png)
+![](/images/repr/troll-key.png)
 # 4.6 Maiuscole tra asterischi
 
 - Definire una funzione
@@ -459,7 +459,7 @@ Oppure, mantenere un contatore degli asterischi
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # 4.7 Pac-Man - Fantasmi [P1]
 
 - Modificare la classe `Ghost` dell'esempio `bounce`
@@ -478,7 +478,7 @@ Oppure, mantenere un contatore degli asterischi
 
 ---
 
-![](/images/misc/solids.png)
+![](/images/math/solids.png)
 # 5.1 Funzione, sfera
 
 - Definire una funzione *pura* `sphere_volume`
@@ -492,7 +492,7 @@ Oppure, mantenere un contatore degli asterischi
 
 ---
 
-![](/images/misc/solids.png)
+![](/images/math/solids.png)
 # 5.2 Classe, sfera
 
 - Classe che modella una sfera
@@ -528,7 +528,7 @@ Oppure, mantenere un contatore degli asterischi
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 5.5 Conteggio caratteri
 
 - Definire funzione `count_chars`
@@ -548,7 +548,7 @@ Si può sfruttare la funzione `count_char`, es. 4.1
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 5.6 Classe per i conteggi
 
 - Definire una classe che memorizzi un testo
@@ -565,7 +565,7 @@ Distingure bene campi, parametri e variabili locali
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # 5.7 Pac-Man - Controllo dei muri
 
 - Muri non possono essere attraversati da nessuno
@@ -585,7 +585,7 @@ Distingure bene campi, parametri e variabili locali
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # 5.8 Pac-Man, biscotti [P1]
 
 - *Biscotti* (“`-`” sulla mappa)
@@ -649,7 +649,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # 6.4 Pac-Man, gioco e GUI [P1]
 
 - Classe `PacManGame`, per gestire il gioco *Pac-Man*
@@ -668,7 +668,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # 6.5 Pac-Man, test [P1]
 
 - Creare degli *unit test* per il gioco Pac-Man
@@ -683,7 +683,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/pacman-scatter.png)
+![](/images/games/pacman-scatter.png)
 # 6.6 Pac-Man, comportamenti [P1]
 
 - Estensione *opzionale*: distinguere tre comportamenti dei fantasmi (i primi due, alternati)
@@ -700,7 +700,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # ⭐ 6.7 Progetti in bella copia
 
 - **Codice leggibile**
@@ -765,7 +765,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/triangles1.png)
+![](/images/math/triangles1.png)
 # 7.5 Triangoli ricorsivi
 
 - Definire una funzione
@@ -785,7 +785,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/slitherlink-solved.png)
+![](/images/games/slitherlink-solved.png)
 # 7.6 Slitherlink, regole [P2]
 
 - ➊ Connect adjacent dots with lines, to make a *single loop*
@@ -802,7 +802,7 @@ Il progetto Slitherlink *[P2]* può essere sviluppato in coppia
 
 ---
 
-![](/images/misc/slitherlink.png)
+![](/images/games/slitherlink.png)
 # 7.6 Slitherlink, inizio [P2]
 
 - Classe che incapsula lo stato del gioco
@@ -820,7 +820,7 @@ Il progetto Slitherlink *[P2]* può essere sviluppato in coppia
 
 ---
 
-![](/images/misc/slitherlink-solved.png)
+![](/images/games/slitherlink-solved.png)
 # 7.7 Slitherlink, conclusione [P2]
 
 - Nel costruttore
@@ -866,7 +866,7 @@ Il progetto Slitherlink *[P2]* può essere sviluppato in coppia
 
 ---
 
-![](/images/misc/triangles2.png)
+![](/images/math/triangles2.png)
 # 8.3 Triangoli ricorsivi
 
 - Definire una funzione di disegno ricorsiva
@@ -883,7 +883,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # 8.4 Profondità albero
 
 - Partire dall'es. 4.5 del 2014: file system
@@ -896,7 +896,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![small](/images/misc/slitherlink-loops.svg) Errore: due anelli
+![small](/images/games/slitherlink-loops.svg) Errore: due anelli
 # 8.5 Slitherlink, singolo anello [P2]
 
 
@@ -913,7 +913,7 @@ Memorizzare il punto di partenza, oppure l'intero percorso
 
 ---
 
-![](/images/misc/slitherlink-solved.png)
+![](/images/games/slitherlink-solved.png)
 # 8.6 Slitherlink, automatismi [P2]
 
 - Autocompletamento, al click su un incrocio (`+`):
@@ -926,7 +926,7 @@ Memorizzare il punto di partenza, oppure l'intero percorso
 
 ---
 
-![](/images/misc/slitherlink-solved.png)
+![](/images/games/slitherlink-solved.png)
 # 8.7 Slitherlink, test [P2]
 
 - Creare degli *unit test* per il gioco Slitherlink
@@ -964,7 +964,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # 9.2 Scrittura di risultati casuali
 
 - Simulare `n` lanci di una terna di dadi
@@ -974,7 +974,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # 9.3 Analisi di risultati casuali
 
 - Leggere i dati dal file generato nell'esercizio 9.2
@@ -990,7 +990,7 @@ Per conteggiare i vari risultati, usare una lista di (almeno) 16 valori
 
 ---
 
-![](/images/misc/triangles2.png)
+![](/images/math/triangles2.png)
 # 9.4 Triangoli a livelli
 
 - Riprendere l'esercizio 8.3
@@ -1008,7 +1008,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/magic-square.png)
+![](/images/games/magic-square.png)
 # 9.5 Quadrato magico
 
 - Chiedere all'utente `n`
@@ -1028,7 +1028,7 @@ Eseguibile nei casi `n ≤ 3`, poi troppo inefficiente
 
 ---
 
-![](/images/misc/magic-square.png)
+![](/images/games/magic-square.png)
 # 🥷 9.6 Quadrato con backtracking
 
 - Applicare il *backtracking* al problema del quadrato magico
@@ -1121,7 +1121,7 @@ Limitare l'uso di liste
 
 ---
 
-![](/images/misc/sierpinski-rgb.svg)
+![](/images/draw/sierpinski-rgb.svg)
 # 10.5 Quadratini in RGB
 
 - Scrivere una funzione ricorsiva di disegno
@@ -1138,7 +1138,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/sierpinski-rgb.svg)
+![](/images/draw/sierpinski-rgb.svg)
 # 10.6 Livelli di ricorsione
 
 - Riprendere l'esercizio 10.5
@@ -1163,7 +1163,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![small](/images/misc/artificial-intelligence.png)
+![small](/images/comp/artificial-intelligence.png)
 # 10.8 Slitherlink, suggerimenti [P2]
 
 - Cercare una mossa “ragionata”
@@ -1188,7 +1188,7 @@ Con la GUI, attivare questa funzionalità alla pressione del tasto `h`
 
 ---
 
-![small](/images/misc/artificial-intelligence.png)
+![small](/images/comp/artificial-intelligence.png)
 # 10.9 Slitherlink, backtracking [P2]
 
 ``` py

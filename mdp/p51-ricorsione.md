@@ -286,7 +286,7 @@ print(contains(t, 5))
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # Documenti e cartelle
 
 - Albero che rappresenti una gerarchia di documenti
@@ -423,7 +423,7 @@ Stringa rimanente (senza prima e ultima lettera) palindroma
 
 ---
 
-![](/images/fun/sierpinski-triangle.svg)
+![](/images/draw/sierpinski-triangle.svg)
 # Triangolo di Sierpinski
 
 - Disegnare su un'area rettangolare (nera): `x`, `y`, `w`, `h`
@@ -439,7 +439,7 @@ Stringa rimanente (senza prima e ultima lettera) palindroma
 
 ---
 
-![](/images/fun/fractal-tree.png)
+![](/images/draw/fractal-tree.png)
 # Albero frattale
 
 - Funzione ricorsiva per disegnare un albero
@@ -472,7 +472,7 @@ MCD(a, b) = MCD(b, a mod b), se b > 0
 
 ---
 
-![](/images/misc/cubic-function.png)
+![](/images/math/cubic-function.png)
 # Bisezione, ricorsione
 
 - Trovare lo zero della seguente funzione matematica
@@ -557,7 +557,7 @@ Supporre che i “token” siano tutti separati da spazio e che gli operatori ab
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # Documenti e cartelle
 
 - Un sistema gerarchico di gestione documenti è composto di due tipi di *nodi* (classe base)
@@ -569,7 +569,7 @@ Supporre che i “token” siano tutti separati da spazio e che gli operatori ab
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # Dimensione delle cartelle
 
 - Metodo `size` per tutti i nodi (es. precedente)

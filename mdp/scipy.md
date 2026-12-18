@@ -909,7 +909,7 @@ except IOError as err:
 
 ---
 
-![](/images/misc/merge-sign.png) ![](/images/comp/merge.svg)
+![](/images/algo/merge-sign.png) ![](/images/comp/merge.svg)
 # Exercise: merge two sorted files
 
 - Merge two files, *without* using lists
@@ -1171,7 +1171,7 @@ array([5, 3, 2, 4, 1, 0]])
 
 ---
 
-![](/images/misc/memory.png)
+![](/images/games/memory.png)
 # Exercise - Memory game
 
 - `np.tile(a, reps)` repeats the whole `a`
@@ -1638,7 +1638,7 @@ array([[ 1,  2,  3,  4],
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # Ex. - Rolling dice with Numpy
 
 - Roll a pair of dice and get the result (sum)
@@ -2001,7 +2001,7 @@ dtype: int64
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # Ex. - Rolling dice with Pandas
 
 - Roll a pair of dice and get the result (sum)

@@ -18,7 +18,7 @@
 
 ---
 
-![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
+![](/images/math/quadratic-eq.svg) ![](/images/math/quadratic-formula.svg)
 # 1.2 Equazione di secondo grado
 
 - Chiedere all'utente i tre coefficienti di una equazione di secondo grado
@@ -149,7 +149,7 @@ Usare un ciclo `for` sulla stringa
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 2.2 Conteggio caratteri
 
 - Chiedere una riga di testo all'utente
@@ -165,7 +165,7 @@ L'indice del contatore corrispondente a una lettera `val` può essere ottenuto c
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 2.3 Area di un triangolo
 
 - Scrivere una `funzione` per il calcolo dell'area di un triangolo, dati i tre lati
@@ -207,7 +207,7 @@ Infine, determinare automaticamente le variazioni migliori per lato e colore, pr
 
 ---
 
-![](/images/draw/color-grid.svg) ![](/images/oop/raster-tile.png)
+![](/images/draw/color-grid.svg) ![](/images/repr/raster-tile.svg)
 # 2.5 Griglia di colori
 
 - Chidere all'utente dei valori per `rows` e `cols`
@@ -298,7 +298,7 @@ Richiamare in un ciclo la funzione dell'es. 2.8
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 3.1 Classe dei triangoli
 
 - Scrivere una classe `Triangle` per rappresentare dei triangoli
@@ -313,7 +313,7 @@ Richiamare in un ciclo la funzione dell'es. 2.8
 
 ---
 
-![](/images/misc/space-invaders-school.png)
+![](/images/games/space-invaders-school.png)
 # 3.2 Movimento a serpentina
 
 - Partire dal classico ciclo di una applicazione *PyGame*
@@ -325,7 +325,7 @@ Richiamare in un ciclo la funzione dell'es. 2.8
 
 ---
 
-![](/images/misc/space-invaders-school.png)
+![](/images/games/space-invaders-school.png)
 # 3.3 Classe degli invasori spaziali
 
 - Creare una classe `Invader`, che contenga i dati e il comportamento dell'alieno
@@ -342,7 +342,7 @@ Definire nella classe delle opportune costanti
 
 ---
 
-![](/images/misc/space-invaders-school.png)
+![](/images/games/space-invaders-school.png)
 # 3.4 Lista di invasori
 
 - Riusare la classe `Invader` (es. 3.3)
@@ -353,7 +353,7 @@ Definire nella classe delle opportune costanti
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 3.5 Gestione triangoli
 
 - Riusare la classe `Triangle` dell'esercizio 3.1
@@ -374,7 +374,7 @@ Definire nella classe delle opportune costanti
 
 ---
 
-![](/images/misc/troll-key.png)
+![](/images/repr/troll-key.png)
 # 3.7 Maiuscole tra asterischi
 
 - Scrivere una funzione che:
@@ -466,7 +466,7 @@ IEEE definisce `0⁰ = 1`, anzichè indeterminato
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # 4.4 Documenti e cartelle
 
 - Un sistema gerarchico di gestione documenti è composto di due tipi di *nodi* (classe base)
@@ -584,7 +584,7 @@ Es. 4.7. Per ogni riga letta, creare un `istringstream` e scorrerlo con un `whil
 
 ---
 
-![](/images/misc/bubble-bobble.png)
+![](/images/games/bubble-bobble.png)
 # Bubble Bobble
 
 - *Draghetto*: guidato dal giocatore
@@ -635,7 +635,7 @@ elif x1_dragon >= x2_platform - DX:
 
 ---
 
-![](/images/misc/bubble-bobble.png)
+![](/images/games/bubble-bobble.png)
 # Bubble Bobble
 
 - *Bolle*
@@ -651,7 +651,7 @@ elif x1_dragon >= x2_platform - DX:
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # “Bella copia”
 
 - **Codice leggibile**
@@ -687,7 +687,7 @@ elif x1_dragon >= x2_platform - DX:
 
 ---
 
-![](/images/misc/hitori.svg) ![](/images/misc/hitori-completed.svg)
+![](/images/games/hitori.svg) ![](/images/games/hitori-completed.svg)
 # Hitori
 
 - Regole
@@ -786,7 +786,7 @@ private:
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # Mosse suggerite, opzionali
 
 - Comando per cerchiare automaticamente i numeri attorno alle celle nere

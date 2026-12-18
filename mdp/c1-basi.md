@@ -72,7 +72,7 @@ gcc -S hello.c    # up to assembly
 gcc -c hello.c    # up to hello.o
 ```
 
-![](/images/dev/build.svg)
+![](/images/comp/build.svg)
 
 ---
 
@@ -300,7 +300,7 @@ printf("Sum: %d\n", total);
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # ⭐ Numeri casuali
 
 ``` c

@@ -305,7 +305,7 @@ g2d.main_loop()  # manage the window/canvas
 
 ---
 
-![](/images/repr/draw.svg)
+![](/images/draw/draw.svg)
 # 🧪 Linee e testi
 
 ``` py
@@ -562,7 +562,7 @@ g2d.main_loop()
 
 ---
 
-![large](/images/misc/slope.svg)
+![large](/images/math/slope.svg)
 # 🧪 Formule utili
 
 - Distanza tra due punti
@@ -644,7 +644,7 @@ Hello, Adam!
 
 ---
 
-![](/images/misc/greek-pi.png)
+![](/images/math/greek-pi.png)
 # Cerchio
 
 - Chiedere all'utente il valore del raggio `r` di un cerchio

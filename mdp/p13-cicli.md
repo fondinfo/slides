@@ -38,7 +38,7 @@ True
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # Cicli su stringhe
 
 - Il ciclo `for` scorre i valori di qualsiasi *sequenza*
@@ -545,7 +545,7 @@ Distanza di Manhattan: di quante celle bisogna spostarsi in orizzontale e vertic
 
 ---
 
-![](/images/misc/resistors.png)
+![](/images/math/resistors.png)
 $R_s = \Sigma R_i$ <br>
 $\frac{1}{R_p} = \Sigma \frac{1}{R_i}$
 
@@ -557,7 +557,7 @@ $\frac{1}{R_p} = \Sigma \frac{1}{R_i}$
 
 ---
 
-![](/images/misc/bingo-balls.png)
+![](/images/algo/bingo-balls.png)
 # Numero segreto
 
 - Generare all'inizio del programma un numero “segreto” a caso tra 1 e 90

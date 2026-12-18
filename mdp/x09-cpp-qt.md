@@ -384,7 +384,7 @@ NotepadWindow::NotepadWindow() {
 
 ---
 
-![](/images/qt/fifteen-puzzle.jpg)
+![](/images/games/fifteen-puzzle.jpg)
 # BoardGame astratto
 
 ``` cpp
@@ -611,7 +611,7 @@ painter.drawLine(2, 7, 6, 1);
 
 ---
 
-![](/images/dev/qt.svg) ![](/images/oop/raster-coord.png)
+![](/images/dev/qt.svg) ![](/images/games/raster-coord.png)
 # Rettangoli e cerchi con Qt
 
 ``` cpp

@@ -7,7 +7,7 @@
 
 ---
 
-![](/images/misc/number-train.png)
+![](/images/repr/number-train.png)
 # 💡 Array: dimensione fissa
 
 - Python `list`: dinamica, elementi di tipi diversi
@@ -420,7 +420,7 @@ gcc -Wall hello.c -o hello && ./hello
 
 ---
 
-![](/images/oop/modules.png)
+![](/images/dev/modules.png)
 # 💡 Dividere in moduli
 
 - Programmi grandi: *molti file*, ciascuno con il suo compito
@@ -534,7 +534,7 @@ gcc main.o mylib.o -o prog    # linking
 - **Linker**: unisce i `.o` (e le librerie) in un eseguibile
 - Cambia solo `mylib.c`? Si ricompila solo quello
 
-![](/images/dev/build.svg)
+![](/images/comp/build.svg)
 
 ---
 

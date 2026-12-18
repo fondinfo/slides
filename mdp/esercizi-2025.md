@@ -20,7 +20,7 @@
 
 ---
 
-![](/images/misc/slope.svg) y = m·x + b
+![](/images/math/slope.svg) y = m·x + b
 # 1.2 Pendenza tra due punti
 
 - Chiedere all'utente le coordinate di due punti sul piano cartesiano
@@ -77,7 +77,7 @@ Fare in modo che i rettangoli e le ombre siano tutti all'interno nel canvas
 
 ---
 
-![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
+![](/images/math/quadratic-eq.svg) ![](/images/math/quadratic-formula.svg)
 # 1.6 Equazione di secondo grado
 
 - Chiedere all'utente i tre coefficienti `a, b, c` di una equazione di secondo grado
@@ -93,7 +93,7 @@ Valutare `Δ = b² - 4·a·c`. Non è richiesto il valore delle soluzioni.
 
 ---
 
-![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
+![](/images/math/quadratic-eq.svg) ![](/images/math/quadratic-formula.svg)
 # 1.7 Equazione di 2° grado, con ciclo
 
 - Riprendere l'esercizio precedente
@@ -129,7 +129,7 @@ Valutare `Δ = b² - 4·a·c`. Non è richiesto il valore delle soluzioni.
 
 Usare il teorema di Pitagora per calcolare la distanza tra due punti
 <br>
-</images/misc/slope.svg>
+</images/math/slope.svg>
 
 ---
 
@@ -137,7 +137,7 @@ Usare il teorema di Pitagora per calcolare la distanza tra due punti
 
 ---
 
-![](/images/misc/greek-pi.png)
+![](/images/math/greek-pi.png)
 # 2.1 Funzione, circonferenza
 
 - Definire una funzione `circumference`
@@ -157,7 +157,7 @@ Tenere le operazioni di I/O fuori dalla funzione `circumference`
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 2.2 Caratteri alfabetici
 
 - Definire una funzione `all_alpha` (*predicato*)
@@ -228,7 +228,7 @@ Conteggio alla rovescia, da 30 a 0
 
 ---
 
-![](/images/fun/sin-cos.png)
+![](/images/math/sin-cos.png)
 # 2.7 Oscillazione
 
 - Partire dall'animazione della pallina vista a lezione
@@ -262,7 +262,7 @@ Usare una variabile globale booleana, `visible`
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 2.9 Gruppi di lettere
 
 - Definire una funzione `count_groups`
@@ -381,7 +381,7 @@ Determinare automaticamente le variazioni migliori per lato e colore, prima di i
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 3.7 Codici pari e dispari
 
 - Data una stringa inserita dall'utente
@@ -453,7 +453,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](/images/oop/personal-data.png)
+![](/images/dev/personal-data.png)
 # 4.3 Dati anagrafici
 
 - Creare classe `Person`: dati anagrafici di una persona
@@ -489,7 +489,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](/images/misc/letters.png)
+![](/images/repr/letters.png)
 # 4.5 Stringa casuale
 
 - Definire una funzione `add_letter`
@@ -623,7 +623,7 @@ Regolare i valori numerici a piacere
 
 ---
 
-![](/images/misc/troll-key.png)
+![](/images/repr/troll-key.png)
 # 6.1 Maiuscole tra asterischi
 
 - Scrivere una funzione `shout` che:
@@ -684,7 +684,7 @@ Memorizzare in una lista le posizioni dei quadrati
 
 ---
 
-![](/images/misc/histogram-rot.svg)
+![](/images/math/histogram-rot.svg)
 # 6.5 Istogramma in orizzontale
 
 - Chiedere all'utente una sequenza di valori (positivi)
@@ -700,7 +700,7 @@ Memorizzare i valori in una lista
 
 ---
 
-![](/images/misc/clamp.svg)
+![](/images/math/clamp.svg)
 # 6.6 Clamp su lista
 
 - Definire una funzione con due parametri
@@ -770,7 +770,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 7.2 Carattere casuale
 
 - Definire funzione `randchar`
@@ -886,7 +886,7 @@ $$[3, 4, 5, 6] \to 3 \cdot 10^0 + 4 \cdot 10^1 + 5 \cdot 10^2 + 6 \cdot 10^3$$
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # 7.8 GnG - Bella copia [P1]
 
 - **Codice leggibile**
@@ -1007,7 +1007,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # 8.6 Profondità albero
 
 - Partire dall'albero di documenti e cartelle
@@ -1120,7 +1120,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/fun/polygon.svg) ![](/images/fun/move-around.svg)
+![](/images/math/polygon.svg) ![](/images/fun/move-around.svg)
 # 9.5 Poligono in rotazione
 
 - Definire una funzione `regular_poly`
@@ -1134,7 +1134,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # 9.6 Documento più grande
 
 - Partire dall'esempio di cartelle e documenti
@@ -1202,7 +1202,7 @@ Saranno accettate solo le soluzioni ricorsive
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # 10.1 Tents, suggerimenti [P2]
 
 - Cercare automaticamente la prossima mossa
@@ -1221,7 +1221,7 @@ Se invece una ipotesi non risulta `wrong`, non è detto che sia giusta; non si p
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # 11.2 Tents, altri suggerimenti [P2]
 
 - Considerare ogni cella non annotata, singolarmente

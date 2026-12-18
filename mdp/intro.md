@@ -16,7 +16,7 @@
 
 ---
 
-![large](/images/misc/space-invaders-school.png)
+![large](/images/games/space-invaders-school.png)
 # ➋ Programmazione
 
 - Problem solving, linguaggio Python
@@ -74,7 +74,7 @@
 
 ---
 
-![large](/images/misc/videogames.png)
+![large](/images/games/videogames.png)
 # 👾 Istruzioni per i progetti
 
 - Per i *frequentanti*, un paio di progetti (*P₁*, *P₂*)

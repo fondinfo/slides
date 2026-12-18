@@ -1,4 +1,4 @@
-![](/images/misc/tic-tac-toe.svg)
+![](/images/games/tic-tac-toe.svg)
 # Matrices
 ## Introduction to Programming
 
@@ -208,7 +208,7 @@ def console_play(game: BoardGame):
 
 ---
 
-![](/images/qt/fifteen-puzzle.jpg)
+![](/images/games/fifteen-puzzle.jpg)
 # 🧪 Fifteen - Constructor
 
 ``` py
@@ -360,13 +360,14 @@ with open("some_file.txt", encoding="utf-8") as f:
 
 ``` py
 def read_csv(filename: str) -> tuple[list[int], int, int]:
-    data, rows = [], 0
+    data, cols, rows = [], 0, 0
     with open(filename) as f:
         for line in f:
             row = [int(v) for v in line.split(",")]
             data += row  # or, data.append(row)
             rows += 1
-    return data, len(data) // (rows or 1), rows
+            cols = len(row)
+    return data, cols, rows
 ```
 
 ---
@@ -609,7 +610,7 @@ Bishops move any number of steps diagonally
 
 ---
 
-![](/images/misc/resistors.png) $$R_{ser} = \sum_i R_i$$ $$\frac{1}{R_{par}} = \sum_i \frac{1}{R_i}$$
+![](/images/math/resistors.png) $$R_{ser} = \sum_i R_i$$ $$\frac{1}{R_{par}} = \sum_i \frac{1}{R_i}$$
 # Resistors from file
 
 - Read a sequence of electrical resistance values from a file
@@ -618,7 +619,7 @@ Bishops move any number of steps diagonally
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # Sequence of values
 
 - Ask the user for a file name
@@ -628,7 +629,7 @@ Bishops move any number of steps diagonally
 
 ---
 
-![](/images/misc/merge-sign.png)
+![](/images/algo/merge-sign.png)
 # Merge
 
 - Two text files contain sequences of numbers
@@ -666,7 +667,7 @@ Do not extract a new value from a stream, if the previous one has not yet been w
 
 ---
 
-![](/images/misc/pac-man.png)
+![](/images/games/pac-man.png)
 # Maps for Pac-Man
 
 - `PacMan` class from `Turtle` of `bounce` example

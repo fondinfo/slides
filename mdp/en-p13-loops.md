@@ -38,7 +38,7 @@ True
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # Loops on Strings
 
 - The `for` loop iterates over the values of any *sequence*
@@ -544,7 +544,7 @@ Manhattan distance: how many cells to move horizontally and vertically, $|\Delta
 
 ---
 
-![](/images/misc/resistors.png)
+![](/images/math/resistors.png)
 $R_s = \Sigma R_i$ <br>
 $\frac{1}{R_p} = \Sigma \frac{1}{R_i}$
 
@@ -556,7 +556,7 @@ $\frac{1}{R_p} = \Sigma \frac{1}{R_i}$
 
 ---
 
-![](/images/misc/bingo-balls.png)
+![](/images/algo/bingo-balls.png)
 # Secret Number
 
 - Generate a random "secret" number between 1 and 90 at the beginning of the program

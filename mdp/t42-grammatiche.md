@@ -316,7 +316,7 @@ Esempio con $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![large](/images/dev/compiler.svg)
+![large](/images/comp/compiler.svg)
 # ⭐ Architettura compilatore
 
 - Traduttore, spesso modulare
@@ -331,7 +331,7 @@ Esempio con $G_{21}$: `$S \to b | aA; A \to aS$`
 
 ---
 
-![large](/images/dev/ast-euclid.svg)
+![large](/images/comp/ast-euclid.svg)
 # 🧪 Es. albero sintattico
 
 - Analisi *sintattica*: regole grammaticali di derivazione del sorgente
@@ -364,7 +364,7 @@ Algoritmo di Euclide per MCD
 - Programmi **interpretati**: applicati i 3 passi...
     - In sequenza, su ogni istruzione; a tempo di esecuzione
 
-![](/images/dev/build.svg)
+![](/images/comp/build.svg)
 
 ---
 

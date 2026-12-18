@@ -70,7 +70,7 @@ Per iniziare, inserire l'operazione di disegno un ciclo, togliendo a ogni passo 
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 1.6 Carattere Unicode
 
 - Chiedere all'utente un numero
@@ -106,7 +106,7 @@ Non c'è input dell'utente
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 1.9 Skyscrapers
 
 - Chiedere all'utente, attraverso un ciclo, una sequenza di numeri naturali
@@ -181,7 +181,7 @@ Attenzione alla distinzione tra il tipo `str` e il tipo `int`!
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 2.5 Skyscrapers, da destra
 
 - Chiedere all'utente una sequenza in numeri naturali
@@ -196,7 +196,7 @@ La funzione `reversed` restituisce una sequenza rovesciata
 
 ---
 
-![](/images/draw/color-grid.svg) ![](/images/oop/raster-tile.png)
+![](/images/draw/color-grid.svg) ![](/images/repr/raster-tile.svg)
 # 2.6 Griglia di colori
 
 - Chidere all'utente dei valori per `rows` e `cols`
@@ -225,7 +225,7 @@ Lasciare tra i riquadri un piccolo margine
 
 ---
 
-![](/images/oop/border.png)
+![](/images/games/border.png)
 # 2.8 Movimento diagonale
 
 - Partire dall'esempio del rettangolo in moto orizzontale
@@ -242,7 +242,7 @@ Lasciare tra i riquadri un piccolo margine
 
 ---
 
-![](/images/oop/border.png)
+![](/images/games/border.png)
 # 2.9 Controllo da tastiera
 
 - Riprendere l'esercizio 2.8
@@ -260,7 +260,7 @@ Lasciare tra i riquadri un piccolo margine
 
 ---
 
-![](/images/misc/street-fighter.png)
+![](/images/games/street-fighter.png)
 # 3.1 Animazione di una pallina
 
 - Partire dalla classe `Ball` vista a lezione
@@ -274,7 +274,7 @@ Lasciare tra i riquadri un piccolo margine
 
 ---
 
-![](/images/misc/ellipse.svg)
+![](/images/math/ellipse.svg)
 # 3.2 Ellisse
 
 - Classe che modella un'ellisse
@@ -293,7 +293,7 @@ Opzionalmente, nell'inizializzazione: se `a < b`, scambiarne i valori
 
 ---
 
-![](/images/misc/troll-key.png)
+![](/images/repr/troll-key.png)
 # 3.3 Maiuscole tra asterischi
 
 - Scrivere una funzione che:
@@ -328,7 +328,7 @@ Configurazione: `str` con i 3 simboli correnti
 
 ---
 
-![](/images/fun/sin-cos.png)
+![](/images/math/sin-cos.png)
 # 3.5 Oscillazione sinusoidale
 
 - Partire dalla classe dell'esercizio 3.1
@@ -354,7 +354,7 @@ Configurazione: `str` con i 3 simboli correnti
 
 ---
 
-![](/images/misc/bouncing-ball.jpg)
+![](/images/games/bouncing-ball.jpg)
 # 3.7 Rimbalzi con gravità
 
 - Ripartire dalla classe `Ball` originale (esempio visto a lezione)
@@ -367,7 +367,7 @@ Configurazione: `str` con i 3 simboli correnti
 
 ---
 
-![](/images/oop/arrow-keys.jpg) ![](/images/oop/wasd-keys.jpg)
+![](/images/games/arrow-keys.jpg) ![](/images/games/wasd-keys.jpg)
 # 3.8 Controllo da tastiera
 
 - Aggiungere alla classe dell'es. 3.7 dei metodi di comando
@@ -383,7 +383,7 @@ Configurazione: `str` con i 3 simboli correnti
 
 ---
 
-![](/images/oop/jumper.png)
+![](/images/games/jumper.png)
 # 3.9 Jumper
 
 - Modificare la classe dell'es. 3.7
@@ -417,7 +417,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/bouncing-ball.jpg)
+![](/images/games/bouncing-ball.jpg)
 # 4.2 Arena con gravità
 
 - Partire dall'esempio `bounce`
@@ -431,7 +431,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/fun/sierpinski-triangle.svg)
+![](/images/draw/sierpinski-triangle.svg)
 # 4.3 Triangolo di Sierpinski
 
 - Scrivere una funzione ricorsiva per disegnare un triangolo di Sierpinski
@@ -465,7 +465,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 4.5 Donkey Kong: Mario
 
 - Partire dall'esempio `bounce`
@@ -480,7 +480,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 4.6 Donkey Kong: piattaforme
 
 - Partire dall'esercizio 4.5
@@ -493,7 +493,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 4.7 Donkey Kong: salti
 
 - Segnare in un campo se Mario è su una piattaforma
@@ -526,7 +526,7 @@ The Zen of Python
 
 ---
 
-![](/images/fun/neighborhood4.png)
+![](/images/repr/neighborhood4.svg)
 # 5.2 Funzione di smooth
 
 - Scrivere una funzione `smooth`
@@ -565,7 +565,7 @@ The Zen of Python
 
 ---
 
-![](/images/repr/file-system.svg)
+![](/images/sys/file-system.svg)
 # 5.4 Profondità albero
 
 - Partire dall'esempio del file system (es. 4.5 del 2014)
@@ -578,7 +578,7 @@ The Zen of Python
 
 ---
 
-![](/images/misc/skyscrapers.jpg)
+![](/images/games/skyscrapers.jpg)
 # 5.5 Skyscrapers in matrice
 
 - Leggere matrice di numeri da file CSV
@@ -592,7 +592,7 @@ The Zen of Python
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 5.6 Donkey Kong: scale
 
 - Inserire in gioco personaggi immobili, per piattaforme e scale
@@ -604,7 +604,7 @@ The Zen of Python
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 5.7 Donkey Kong: caduta barili
 
 - I barili sono generati casualmente in alto
@@ -621,7 +621,7 @@ The Zen of Python
 
 ---
 
-![](/images/oop/personal-data.png)
+![](/images/dev/personal-data.png)
 # 6.1 Classe per dati anagrafici
 
 - Creare una classe `Person`, per i dati anagrafici di una persona
@@ -655,7 +655,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/fun/neighborhood8.png)
+![](/images/repr/neighborhood8.svg)
 # 6.3 Smooth 3x3
 
 - Scrivere una diversa funzione `smooth`
@@ -669,7 +669,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/skyscrapers.jpg)
+![](/images/games/skyscrapers.jpg)
 # 6.4 Classe per Skyscrapers
 
 - Campo per la matrice quadrata
@@ -685,7 +685,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/skyscrapers.jpg)
+![](/images/games/skyscrapers.jpg)
 # 6.5 Controllo Skyscrapers
 
 - Metodo boolean `finished`
@@ -720,7 +720,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 6.7 Donkey Kong: fuoco
 
 - Quando i barili arrivano in basso, possono infuocarsi, o uscire dal gioco
@@ -754,7 +754,7 @@ Esercizi già assegnati in Python, da ripetere in C++
 
 ---
 
-![](/images/misc/donkey-kong.png)
+![](/images/games/donkey-kong.png)
 # 7.7 Donkey Kong: fine partita
 
 - Creare una sottoclasse di `Arena` specifica per il gioco di Donkey Kong
@@ -788,7 +788,7 @@ Esercizi già assegnati in Python, da ripetere in C++
 
 ---
 
-![](/images/misc/skyscrapers.jpg)
+![](/images/games/skyscrapers.jpg)
 # 8.6 Skyscrapers in C++
 
 - Creare una classe `Skyscrapers`
@@ -804,7 +804,7 @@ Esercizi già assegnati in Python, da ripetere in C++
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # 8.7 Donkey Kong: “bella copia”
 
 - **Codice leggibile**
@@ -929,7 +929,7 @@ triangles.erase(begin(triangles) + i);  // remove pointer from vector
 
 ---
 
-![](/images/misc/skyscrapers.jpg)
+![](/images/games/skyscrapers.jpg)
 # 10.7 Mossa suggerita (unicità)
 
 - Se in una riga o colonna manca un solo valore, inserirlo
@@ -938,7 +938,7 @@ triangles.erase(begin(triangles) + i);  // remove pointer from vector
 
 ---
 
-![](/images/misc/skyscrapers.jpg)
+![](/images/games/skyscrapers.jpg)
 # 10.8 Mossa suggerita (vincoli)
 
 - Vincolo massimo -> inserire i valori in ordine crescente
@@ -963,7 +963,7 @@ triangles.erase(begin(triangles) + i);  // remove pointer from vector
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # 🥷 11.2 Ulteriori suggerimenti
 
 - Provare tutte le possibili permutazioni su una riga o colonna
@@ -979,7 +979,7 @@ auto copy1 = *this; copy1.board_[y][x] = some_val; // ...
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # 🥷 11.3 Ulteriori suggerimenti
 
 - Provare tutte le possibili permutazioni su una riga o colonna
@@ -989,7 +989,7 @@ auto copy1 = *this; copy1.board_[y][x] = some_val; // ...
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # 🥷 11.4 Soluzione ricorsiva
 
 ``` cpp

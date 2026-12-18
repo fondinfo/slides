@@ -462,7 +462,7 @@ math.isclose(x, y) → True
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # Characters and Text
 
 ---

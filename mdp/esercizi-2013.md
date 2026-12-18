@@ -18,7 +18,7 @@
 
 ---
 
-![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
+![](/images/math/quadratic-eq.svg) ![](/images/math/quadratic-formula.svg)
 # 1.2 Radici
 
 - Calcolare le due radici reali di un’equazione di secondo grado: `ax² + bx + c = 0`
@@ -41,7 +41,7 @@ All'inizio del programma: `import math`
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 1.4 Carattere Unicode
 
 - Leggere un numero
@@ -64,7 +64,7 @@ Usare la funzione `chr` per convertire un codice nel char corrispondente
 
 ---
 
-![](/images/misc/calculator.png)
+![](/images/math/calculator.png)
 # 1.6 Aritmetica
 
 - Chiedere all'utente due valori *float*: `a`, `b`
@@ -109,7 +109,7 @@ Partire dal calcolo della media semplice, senza considerare i crediti
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # 1.9 Lancio dadi
 
 - Due immaginari giocatori lanciano un dado a testa
@@ -198,7 +198,7 @@ Leggere per intero il (breve) file in una stringa: `txt = f.read()`
 
 ---
 
-![](/images/misc/dice.png)
+![](/images/algo/dice.png)
 # 2.6 Risultati casuali
 
 - Simulare `n` lanci di una coppia di dadi
@@ -262,7 +262,7 @@ Da stringa `line` a lista di char `v`: `v = list(line)`
 
 ---
 
-![](/images/misc/ellipse.svg)
+![](/images/math/ellipse.svg)
 # 3.1 Area di un'ellisse
 
 - Funzione che:
@@ -299,7 +299,7 @@ Da stringa `line` a lista di char `v`: `v = list(line)`
 
 ---
 
-![](/images/misc/ellipse.svg)
+![](/images/math/ellipse.svg)
 # 3.4 Ellisse
 
 - Classe che modella un'ellisse
@@ -449,7 +449,7 @@ O viceversa `v.append(new_pos), v.pop(0)`
 
 ---
 
-![](/images/misc/tic-tac-toe.svg)
+![](/images/games/tic-tac-toe.svg)
 # 4.3 Tris
 
 - Classe che modella una partita a *tris* (*Tic Tac Toe*)
@@ -477,7 +477,7 @@ O viceversa `v.append(new_pos), v.pop(0)`
 
 ---
 
-![](/images/misc/outward-spiral.png)
+![](/images/draw/outward-spiral.png)
 # 4.5 Spirale
 
 - Funzione per riempire una data matrice (parametro) con una sequenza di valori
@@ -502,7 +502,7 @@ In generale (coord. cartesiane): `(x', y') = (x⋅cos(θ) - y⋅sin(θ), x⋅sin
 
 ---
 
-![](/images/misc/merge-sign.png)
+![](/images/algo/merge-sign.png)
 # 4.6 Fusione
 
 - Due file di testo contengono sequenze di numeri
@@ -521,7 +521,7 @@ Non estrarre un nuovo valore da uno stream, se quello precedente non è ancora s
 
 ---
 
-![](/images/misc/box-layout.png)
+![](/images/dev/box-layout.png)
 # 4.7 Fila di riquadri
 
 - Classe che modella una fila verticale di riquadri
@@ -548,7 +548,7 @@ Non estrarre un nuovo valore da uno stream, se quello precedente non è ancora s
 
 ---
 
-![large](/images/misc/flow-layout.png)
+![large](/images/dev/flow-layout.png)
 # 4.9 File verticali e orizzontali
 
 - Classe base *astratta* per le file di riquadri
@@ -630,7 +630,7 @@ Definire costanti, es. `const int VALUES = 90`
 
 ---
 
-![](/images/misc/snake.png)
+![](/images/games/snake.png)
 # Snake
 
 - *Serpente*: guidato dal giocatore
@@ -664,7 +664,7 @@ A ogni turno aggiungere una nuova coppia (x, y) per la testa e rimuovere la coda
 
 ---
 
-![](/images/oop/pygame-logo.png)
+![](/images/games/pygame-logo.png)
 # Snake con Pygame
 
 - Classi dello Snake in applicazione basata su *Pygame*
@@ -676,7 +676,7 @@ A ogni turno aggiungere una nuova coppia (x, y) per la testa e rimuovere la coda
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # “Bella copia”
 
 - **Codice leggibile**
@@ -815,7 +815,7 @@ private:
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # Mosse suggerite
 
 - Opzione per marcare automaticamente le celle con *prato*

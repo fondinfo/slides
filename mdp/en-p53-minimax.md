@@ -1,4 +1,4 @@
-![](/images/misc/tic-tac-toe.svg)
+![](/images/games/tic-tac-toe.svg)
 # Minimax
 ## Introduction to Programming
 
@@ -26,7 +26,7 @@
 
 ---
 
-![large](/images/fun/tictactoe-minimax.png)
+![large](/images/comp/tictactoe-minimax.png)
 # Full Exploration
 
 - Each node is labeled with *+1* or *-1*

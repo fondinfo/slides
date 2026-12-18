@@ -322,7 +322,7 @@ In alternativa (con estremi inclusi): `g2d::randint(1, 90)`
 
 ---
 
-![](/images/fun/shopping-list.jpg)
+![](/images/fun/shopping-list.png)
 # ⭐ Vector, array dinamici
 
 ``` cpp
@@ -498,7 +498,7 @@ int main() {
 
 ---
 
-![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
+![](/images/dev/ball-object.svg) ![](/images/dev/ball-uml.svg) Class diagram UML
 # ⭐ Definizione di una classe
 
 ``` cpp
@@ -522,7 +522,7 @@ public:
 
 ---
 
-![](/images/oop/balls.png)
+![](/images/games/balls.png)
 # ⭐ Creazione e uso degli oggetti
 
 ``` cpp
@@ -574,7 +574,7 @@ for i in range(25):
 
 # 🧪 Calcolo dell'integrale
 
-![](/images/fun/integral.svg)
+![](/images/math/integral.svg)
 
 - Approssimare l'integrale di una funzione `f`
 - Dividere un intervallo `(a, b)` sulle ascisse in `n` segmenti
@@ -630,7 +630,7 @@ delete b2;
 
 ---
 
-![](/images/oop/animals.png)
+![](/images/dev/animals.png)
 # 🔬 Fattoria parlante
 
 - *Classe base* come **interfaccia astratta**
@@ -650,7 +650,7 @@ public:
 
 ---
 
-![](/images/oop/polymorphism.png)
+![](/images/dev/polymorphism.png)
 # 🔬 Classi concrete
 
 ``` cpp
@@ -674,7 +674,7 @@ class Cat : public Animal {
 
 ---
 
-![](/images/oop/peppa.png)
+![](/images/dev/peppa.png)
 # 🔬 Lista di puntatori a oggetti
 
 ``` cpp
@@ -700,7 +700,7 @@ I am George Pig. I say: OINK!
 
 ---
 
-![](/images/oop/actor.svg)
+![](/images/games/actor.svg)
 # 🔬 Metodi virtuali puri
 
 - Es.: metodo `move` di `Actor`
@@ -725,7 +725,7 @@ class Actor {
 
 ---
 
-![](/images/qt/fifteen-puzzle.jpg)
+![](/images/games/fifteen-puzzle.jpg)
 # 🔬 Fifteen - Gioco astratto
 
 ``` c++
@@ -766,7 +766,7 @@ public:
 
 ---
 
-![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
+![](/images/dev/ball-object.svg) ![](/images/dev/ball-uml.svg) Class diagram UML
 # 🔬 Definizione: ball.h
 
 ``` cpp
@@ -788,7 +788,7 @@ public:
 
 ---
 
-![](/images/oop/anim-bounce.png)
+![](/images/games/anim-bounce.svg)
 # 🔬 Implementazione: ball.cpp
 
 ``` cpp
@@ -810,7 +810,7 @@ int Ball::pos_y() { return y_; }
 
 ---
 
-![](/images/oop/balls.png)
+![](/images/games/balls.png)
 # 🔬 Applicazione: main.cpp
 
 ``` cpp

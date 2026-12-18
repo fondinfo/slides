@@ -18,7 +18,7 @@
 
 ---
 
-![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
+![](/images/math/quadratic-eq.svg) ![](/images/math/quadratic-formula.svg)
 # 1.2 Equazione di secondo grado
 
 - Chiedere all'utente i tre coefficienti `a, b, c` di una equazione di secondo grado
@@ -34,7 +34,7 @@ Non è richiesto il valore delle soluzioni
 
 ---
 
-![](/images/misc/quadratic-eq.svg) ![](/images/misc/quadratic-formula.svg)
+![](/images/math/quadratic-eq.svg) ![](/images/math/quadratic-formula.svg)
 # 1.3 Equazione di 2° grado, con ciclo
 
 - Riprendere l'esercizio 1.2
@@ -134,7 +134,7 @@ Ispirato da: <https://projecteuler.net/problem=1>
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 2.1 Funzione, Erone
 
 - Definire una funzione `heron` per il calcolo dell'area di un triangolo
@@ -172,7 +172,7 @@ Nella funzione, usare un ciclo `for` sulla stringa
 
 ---
 
-![](/images/misc/ohm.svg)
+![](/images/math/ohm.svg)
 # 2.3 Classe dei cavi
 
 - Definire una classe per i cavi di rame
@@ -199,7 +199,7 @@ Nella funzione, usare un ciclo `for` sulla stringa
 
 ---
 
-![](/images/oop/anim-wrap.png)
+![](/images/games/anim-wrap.svg)
 # 2.5 Animazione pallina
 
 - Partire dall'esempio dell'animazione orizzontale, senza classi
@@ -213,7 +213,7 @@ Nella funzione, usare un ciclo `for` sulla stringa
 
 ---
 
-![](/images/oop/anim-wrap.png)
+![](/images/games/anim-wrap.svg)
 # 2.6 Conteggio fotogrammi
 
 - Ripetere l'esercizio 2.5, senza classi, ma fermare la pallina dopo 5 fotogrammi
@@ -226,7 +226,7 @@ Usare una variabile globale per contare i fotogrammi
 
 ---
 
-![](/images/oop/anim-wrap.png)
+![](/images/games/anim-wrap.svg)
 # 2.7 Pallina modificata
 
 - Partire dalla classe `Ball` vista a lezione
@@ -236,7 +236,7 @@ Usare una variabile globale per contare i fotogrammi
 
 ---
 
-![](/images/oop/anim-wrap.png)
+![](/images/games/anim-wrap.svg)
 # 2.8 Pallina con conteggio
 
 - Definire una propria classe `Ball`
@@ -269,7 +269,7 @@ Il metodo `go` riavvia solo il conteggio, ma non sposta la pallina
 
 ---
 
-![](/images/misc/manhattan-distance.svg)
+![](/images/math/manhattan-distance.svg)
 # 3.1 Distanza di Manhattan
 
 - Definire una funzione per calcolare la *distanza di Manhattan* tra due punti
@@ -301,7 +301,7 @@ Non usare variabili globali
 
 ---
 
-![](/images/misc/troll-key.png)
+![](/images/repr/troll-key.png)
 # 3.3 Percentuale di maiuscole
 
 - Chiedere una riga di testo all'utente
@@ -326,7 +326,7 @@ Aggiungere ciascun valore a una lista inizialmente vuota, con `append`
 
 ---
 
-![](/images/misc/high-scores.png)
+![](/images/games/high-scores.png)
 # 3.5 Nomi sopra e sotto la media
 
 - Chiedere all'utente una sequenza di dati, come coppie *(nome, valore)*
@@ -412,7 +412,7 @@ Se necessario, provare prima a elaborare un file con un solo valore per riga
 
 ---
 
-![](/images/misc/histogram-rot.svg)
+![](/images/math/histogram-rot.svg)
 # 4.4 Istogramma con barre orizzontali
 
 - Leggere da un file una sequenza di valori (positivi)
@@ -442,7 +442,7 @@ Memorizzare i valori in una lista
 
 ---
 
-![](/images/misc/crop-circle.jpg)
+![](/images/draw/crop-circle.jpg)
 # 4.6 Circular infinity
 
 - In un riquadro `(x, y, w, h)` assegnato, disegnare ricorsivamente dei cerchi, con i centri allineati in verticale
@@ -459,7 +459,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 4.7 Frogger, automobili
 
 - Modificare la classe `Ball` dell'esempio `bounce`
@@ -516,7 +516,7 @@ Segnare in un `bool` se si è letta una parentesi aperta, ma non ancora una pare
 
 ---
 
-![](/images/misc/histogram.svg)
+![](/images/math/histogram.svg)
 # 5.4 Istogramma con barre verticali
 
 - Leggere da un file una sequenza di valori (positivi)
@@ -550,7 +550,7 @@ Segnare in un `bool` se si è letta una parentesi aperta, ma non ancora una pare
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 5.6 Frogger, zattere
 
 - Modificare la classe `Ball` dell'esempio `bounce`
@@ -566,7 +566,7 @@ Segnare in un `bool` se si è letta una parentesi aperta, ma non ancora una pare
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 5.7 Frogger, fiume
 
 - Aggiungere il fiume al gioco Frogger
@@ -657,7 +657,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/handwriting.jpg)
+![](/images/repr/handwriting.jpg)
 # 6.7 Frogger, bella copia
 
 - **Codice leggibile**
@@ -687,7 +687,7 @@ Saranno accettate esclusivamente le soluzioni ricorsive
 
 ---
 
-![](/images/misc/minesweeper.png)
+![](/images/games/minesweeper.png)
 # 7.6 Campo minato in C++, conteggio
 
 - Generare una matrice di dimensioni `w, h` e posizionare `n` mine in posizione casuale
@@ -732,7 +732,7 @@ Scegliere il tipo di matrice da utilizzare
 
 ---
 
-![](/images/misc/minesweeper.png)
+![](/images/games/minesweeper.png)
 # 8.5 Campo minato in C++, gioco
 
 - Incapsulare il gioco *Campo minato* in una classe
@@ -750,7 +750,7 @@ Scegliere il tipo di matrice da utilizzare; ad esempio, numeri negativi per mine
 
 ---
 
-![](/images/misc/minesweeper.png)
+![](/images/games/minesweeper.png)
 # 8.6 Campo minato in C++, conclusione
 
 - Riprendere l'es. 8.5
@@ -790,7 +790,7 @@ https://en.wikipedia.org/wiki/Knight's_tour#Warnsdorf's_rule
 
 ---
 
-![](/images/misc/minesweeper.png)
+![](/images/games/minesweeper.png)
 # 9.5 Campo minato, ricorsione
 
 - *In C++*, riprendere l'esercizio 8.6
@@ -801,7 +801,7 @@ https://en.wikipedia.org/wiki/Knight's_tour#Warnsdorf's_rule
 
 ---
 
-![](/images/misc/artificial-intelligence.png)
+![](/images/comp/artificial-intelligence.png)
 # 9.6 Percorso del cavallo, backtracking
 
 - In *Python*, riprendere l'esercizio 7.7
@@ -822,7 +822,7 @@ https://en.wikipedia.org/wiki/Knight's_tour#Warnsdorf's_rule
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 10.1 Classe dei triangoli in C++
 
 - Scrivere una classe `Triangle` per rappresentare dei triangoli
@@ -864,7 +864,7 @@ Ricordarsi che in C++ vale: `char('a' + 3) == 'd'`
 
 ---
 
-![](/images/misc/characters.png)
+![](/images/repr/characters.png)
 # 10.3 Conteggio delle lettere in C++
 
 - Leggere un intero testo da un file
@@ -876,7 +876,7 @@ Ricordarsi che in C++ vale: `char('a' + 3) == 'd'`
 
 ---
 
-![](/images/misc/triangle-notations.svg)
+![](/images/math/triangle-notations.svg)
 # 10.4 Gestione triangoli in C++
 
 - Riusare la classe `Triangle` dell'esercizio 10.1
@@ -915,7 +915,7 @@ Attenzione, non rimuovere o inserire elementi in un ciclo `for (val : seq)`
 
 ---
 
-![](/images/misc/minesweeper.png)
+![](/images/games/minesweeper.png)
 # 10.6 Campo minato, bandiere
 
 - Consentire all'utente di posizionare bandiere su celle *coperte*
@@ -924,7 +924,7 @@ Attenzione, non rimuovere o inserire elementi in un ciclo `for (val : seq)`
 
 ---
 
-![](/images/misc/minesweeper.png)
+![](/images/games/minesweeper.png)
 # 10.7 Campo minato, automatismi
 
 - Se l'utente usa il metodo `flag_at` su una cella *già scoperta*

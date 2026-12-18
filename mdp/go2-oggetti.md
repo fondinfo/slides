@@ -1,4 +1,4 @@
-![](/images/oop/balls.png)
+![](/images/games/balls.png)
 # Funzioni e oggetti
 ## Introduzione alla programmazione
 
@@ -201,7 +201,7 @@ func main() {
 
 ---
 
-![](/images/oop/anim-bounce.png)
+![](/images/games/anim-bounce.svg)
 # Funzione per rimbalzi
 
 - Le funzioni forniscono limitata astrazione
@@ -288,7 +288,7 @@ Come in *C*, ma *senza* “aritmetica”
 
 ---
 
-![](/images/oop/basic-object.svg)
+![](/images/dev/basic-object.svg)
 # Oggetto
 
 - Rappresenta un *oggetto fisico* o un *concetto* del dominio
@@ -299,7 +299,7 @@ Come in *C*, ma *senza* “aritmetica”
 
 ---
 
-![](/images/oop/cookie-cutter.png)
+![](/images/dev/cookie-cutter.png)
 # Classi e oggetti
 
 - Ogni *oggetto* ha una **classe** di origine
@@ -310,7 +310,7 @@ Come in *C*, ma *senza* “aritmetica”
 
 ---
 
-![](/images/oop/ball-object.svg) ![](/images/oop/ball-uml.svg) Class diagram UML
+![](/images/dev/ball-object.svg) ![](/images/dev/ball-uml.svg) Class diagram UML
 # Definizione della classe
 
 - **Incapsulamento** dei dati
@@ -332,7 +332,7 @@ func NewBall(pos Point) *Ball {
 
 ---
 
-![](/images/oop/bob-builder.jpg)
+![](/images/dev/bob-builder.jpg)
 # Costruzione oggetti
 
 - **`NewBall`**: funzione *costruttore*
@@ -446,7 +446,7 @@ func main() {
 
 ---
 
-![](/images/misc/ellipse.svg)
+![](/images/math/ellipse.svg)
 # 2.1 Area di un'ellisse
 
 - Definire una *funzione* `EllipseArea` che:
@@ -459,7 +459,7 @@ func main() {
 
 ---
 
-![](/images/draw/color-grid.svg) ![](/images/oop/raster-tile.png)
+![](/images/draw/color-grid.svg) ![](/images/repr/raster-tile.svg)
 # 2.2 Griglia di colori
 
 - Chiedere all'utente dei valori per `rows` e `cols`
@@ -476,7 +476,7 @@ Lasciare tra i riquadri un piccolo margine
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 2.3 Movimento orizzontale
 
 - Mostrare una pallina che si muove in orizzontale
@@ -489,7 +489,7 @@ Lasciare tra i riquadri un piccolo margine
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 2.4 Movimento per 5 fotogrammi
 
 - Riprendere l'esercizio 2.3
@@ -503,7 +503,7 @@ Incrementare (o decrementare) un contatore a ogni chiamata a `tick`
 
 ---
 
-![](/images/misc/ellipse.svg)
+![](/images/math/ellipse.svg)
 # 2.5 Classe per ellisse
 
 - Classe che modella un'ellisse
@@ -518,7 +518,7 @@ Incrementare (o decrementare) un contatore a ogni chiamata a `tick`
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 2.6 Animazione di un veicolo
 
 - Partire dalla classe `Ball` vista a lezione
@@ -531,7 +531,7 @@ Incrementare (o decrementare) un contatore a ogni chiamata a `tick`
 
 ---
 
-![](/images/misc/frogger.png)
+![](/images/games/frogger.png)
 # 2.7 Pallina con conteggio
 
 - Partire di nuovo dalla classe `Ball` vista a lezione
@@ -541,7 +541,7 @@ Incrementare (o decrementare) un contatore a ogni chiamata a `tick`
 
 ---
 
-![](/images/misc/space-invaders-school.png)
+![](/images/games/space-invaders-school.png)
 # 2.8 Animazione di un alieno
 
 - Partire di nuovo dalla classe `Ball` vista a lezione
