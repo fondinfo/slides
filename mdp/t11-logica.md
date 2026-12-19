@@ -4,128 +4,97 @@
 
 ---
 
-![](/images/repr/hair-logic.svg)
-# Algebra di Boole
+# Logica delle proposizioni
 
 ---
 
-![](/images/hist/boole.jpg) George Boole, 1815-1864
-# 💡️ Algebra di Boole
+# 💡️ Proposizione
 
-- L’algebra di Boole è un formalismo che opera su variabili (dette *variabili booleane*)
-- Le variabili booleane possono assumere due soli valori
-    - `Vero`: 1
-    - `Falso`: 0
-- Sulle variabili booleane è possibile definire delle funzioni (dette *funzioni booleane*)
-- Anche le funzioni booleane possono assumere solo i due valori `vero` e `falso`
-
----
-
-$A$ | $B$ | $C$ | $F_1$
---|---|---|--
-0 | 0 | 0 | 1
-0 | 0 | 1 | 0
-0 | 1 | 0 | 0
-0 | 1 | 1 | 1
-1 | 0 | 0 | 0
-1 | 0 | 1 | 1
-1 | 1 | 0 | 1
-1 | 1 | 1 | 1
-
-# 💡️ Funzione e tabella di verità
-
-- *Tabella di verità* per definire una *funzione booleana*
-- Valore risultante per ciascuna configurazione dei valori in ingresso
+- Frase dichiarativa (*enunciato*) di senso compiuto che possa esser riconosciuta come “vera” o “falsa”
+    - **Principio di non contraddizione**: un enunciato non può essere contemporaneamente vero e falso
+    - **Principio del terzo escluso**: un enunciato è vero o falso, non esiste una terza possibilità (*tertium non datur*)
+- Ad esempio, sono proposizioni:
+    - “Il cane è un animale” - “2 = 1” - “I triangoli hanno tre lati”
+- ... Mentre non lo sono:
+    - “Il cane” - “Che ora è?” - “Se 2 = 1” - “Non fumare!” - “Io sto mentendo” (*)
 
 >
 
-A volte, *specifica incompleta*: certe configurazioni di ingressi non possono verificarsi, perciò non è specificato alcun valore
+(*) Paradosso: non si può stabilire se la frase è vera o falsa
 
 ---
 
-# 💡️ Operatori logici
+# 💡️ Connettivi logici
 
-- Algebra di Boole: basata su un insieme di operatori
+- In logica, operatori per *legare* proposizioni in forma più complessa
+    - **And** (“e”, *congiunzione*, $\land$)
+    - **Or** (“o”, *disgiunzione*, $\lor$)
+    - **Not** (“non”, *negazione*, $\lnot$)
+- Definiti tramite *tabelle di verità* (`T` = Vero, `F` = Falso)
 
-Operatore | Simbolo   | Simbolo alternativo
-----------|-----------|---
-**And**   | $\land$ | $\cdot$
-**Or**    | $\lor$  | $+$
-**Not**   | $\lnot$ | Sovralinea
-
-- Semplici funzioni, specificate con tabelle di verità
-
-$A$ | $B$ | $A \land B$ | $A \lor B$ | $\lnot A$
+$P$ | $Q$ | $P \land Q$ | $P \lor Q$ | $\lnot P$
 ------|-------|---------------|--------------|------------
-0     | 0     | 0             | 0            | 1
-0     | 1     | 0             | 1            | 1
-1     | 0     | 0             | 1            | 0
-1     | 1     | 1             | 1            | 0
+F     | F     | F             | F            | T
+F     | T     | F             | T            | T
+T     | F     | F             | T            | F
+T     | T     | T             | T            | F
 
 ---
 
-# 💡️ Altri operatori comuni
-
-Operatore | Simbolo | Simbolo alternativo
-----------|---------|---
-Xor       | $⊕$     |
-Nand      | $\uparrow$     | $\bar\land$
-Nor       | $\downarrow$   | $\bar\lor$
-
-$A$ | $B$ | $A \oplus B$ | $A \uparrow B$ | $A \downarrow B$
-------|-------|----------------|------------------|-------------------
-0     | 0     | 0              | 1                | 1
-0     | 1     | 1              | 1                | 0
-1     | 0     | 1              | 1                | 0
-1     | 1     | 0              | 0                | 0
-
-- Operatori possono essere combinati in *espressioni*
-    - Altra forma di definizione di funzioni booleane
-    - Es. $F_2(A, B, C) = A \cdot B + C$
-
----
-
-# ⭐ Proprietà degli operatori
+# ⭐ Proprietà dei connettivi
 
 - Dimostrazione: si confrontano le due tabelle di verità
 
-Proprietà    | Not
+Proprietà    | Not ($\lnot$)
 -------------|--------
-Complemento  | $\lnot \lnot A \equiv A$
+Complemento  | $\lnot \lnot P \equiv P$
 
-Proprietà    | And                                                | Or
--------------|----------------------------------------------------|--------------------------
-Commutativa  | $A \cdot B \equiv B \cdot A$                     | $A + B \equiv B + A$
-Associativa  | $(A \cdot B) \cdot C \equiv A \cdot (B \cdot C)$ | $(A+B)+C \equiv A+(B+C)$
-Distributiva | $A+(B \cdot C) \equiv (A+B) \cdot (A+C)$         | $A \cdot (B+C) \equiv (A \cdot B)+(A \cdot C)$
-Idempotenza  | $A \cdot A \equiv A$                             | $A + A \equiv A$
-Identità     | $A \cdot 1 \equiv A$                             | $A + 0 \equiv A$
-Del limite   | $A \cdot 0 \equiv 0$                             | $A + 1 \equiv 1$
-Assorbimento | $A \cdot (A+B) \equiv A$                         | $A + (A \cdot B) \equiv A$
-Inverso      | $A \cdot \lnot A \equiv 0$                       | $A + \lnot A \equiv 1$
-De Morgan    | $\lnot (A \cdot B \cdot C \dots) \equiv \lnot A + \lnot B + \lnot C \dots$ | $\lnot (A+B+C \dots) \equiv \lnot A \cdot \lnot B \cdot \lnot C \dots$
+Proprietà    | And ($\land$)                                           | Or ($\lor$)
+-------------|---------------------------------------------------------|---------------------------------------------------------
+Commutativa  | $P \land Q \equiv Q \land P$                            | $P \lor Q \equiv Q \lor P$
+Associativa  | $(P \land Q) \land R \equiv P \land (Q \land R)$        | $(P \lor Q) \lor R \equiv P \lor (Q \lor R)$
+Distributiva | $P \land (Q \lor R) \equiv (P \land Q) \lor (P \land R)$ | $P \lor (Q \land R) \equiv (P \lor Q) \land (P \lor R)$
+Idempotenza  | $P \land P \equiv P$                                    | $P \lor P \equiv P$
+Identità     | $P \land T \equiv P$                                    | $P \lor F \equiv P$
+Del limite   | $P \land F \equiv F$                                    | $P \lor T \equiv T$
+Assorbimento | $P \land (P \lor Q) \equiv P$                           | $P \lor (P \land Q) \equiv P$
+Inverso      | $P \land \lnot P \equiv F$                              | $P \lor \lnot P \equiv T$
+De Morgan    | $\lnot (P \land Q \dots) \equiv \lnot P \lor \lnot Q \dots$ | $\lnot (P \lor Q \dots) \equiv \lnot P \land \lnot Q \dots$
 
 ---
 
 # 🔬 Dimostrazioni
 
-- De Morgan per And: $\lnot (A \cdot B) \equiv \lnot A+ \lnot B$
+- De Morgan per And: $\lnot (P \land Q) \equiv \lnot P \lor \lnot Q$
 
-$A$ | $B$ | $\lnot A$ | $\lnot B$ | $A \cdot B$ | $\lnot (A \cdot B)$ | $\lnot A + \lnot B$
-----|-----|-----------|-----------|-------------|---------------------|--------------------
-0   | 0   | 1         | 1         | 0           | 1                   | 1
-0   | 1   | 1         | 0         | 0           | 1                   | 1
-1   | 0   | 0         | 1         | 0           | 1                   | 1
-1   | 1   | 0         | 0         | 1           | 0                   | 0
+$P$ | $Q$ | $\lnot P$ | $\lnot Q$ | $P \land Q$ | $\lnot (P \land Q)$ | $\lnot P \lor \lnot Q$
+----|-----|-----------|-----------|-------------|---------------------|-----------------------
+F   | F   | T         | T         | F           | T                   | T
+F   | T   | T         | F         | F           | T                   | T
+T   | F   | F         | T         | F           | T                   | T
+T   | T   | F         | F         | T           | F                   | F
 
-- De Morgan per Or: $\lnot (A+B) \equiv \lnot A \cdot \lnot B$
+- De Morgan per Or: $\lnot (P \lor Q) \equiv \lnot P \land \lnot Q$
 
-$A$ | $B$ | $\lnot A$ | $\lnot B$ | $A + B$ | $\lnot (A+B)$ | $\lnot A \cdot \lnot B$
-----|-----|-----------|-----------|---------|---------------|------------------------
-0   | 0   | 1         | 1         | 0       | 1             | 1
-0   | 1   | 1         | 0         | 1       | 0             | 0
-1   | 0   | 0         | 1         | 1       | 0             | 0
-1   | 1   | 0         | 0         | 1       | 0             | 0
+$P$ | $Q$ | $\lnot P$ | $\lnot Q$ | $P \lor Q$ | $\lnot (P \lor Q)$ | $\lnot P \land \lnot Q$
+----|-----|-----------|-----------|------------|--------------------|------------------------
+F   | F   | T         | T         | F          | T                  | T
+F   | T   | T         | F         | T          | F                  | F
+T   | F   | F         | T         | T          | F                  | F
+T   | T   | F         | F         | T          | F                  | F
+
+---
+
+![large](/images/math/treasure-chests.svg)
+
+# 🧪 Esempio di formalizzazione
+
+- Definiamo le proposizioni:
+    - $P_1 :=$ “Gold is in Chest1” <br> $P_2 :=$ “Gold is in Chest2” <br> $P_3 :=$ “Gold is in Chest3”
+- Gli indizi sono tutti veri, quindi è vera la loro congiunzione:
+    - $\lnot P_2 \land (P_1 \lor P_3) \land \lnot P_3 \equiv$ *(proprietà distributiva)* <br>
+       $\lnot P_2 \land (P_1 \land \lnot P_3 \lor P_3 \land \lnot P_3) \equiv$ *(propr. inverso)* <br>
+       $P_1 \land \lnot P_2 \land \lnot P_3$
 
 ---
 
@@ -154,10 +123,10 @@ if pt1 != pt2:
 
 ---
 
-| `a`     | `a == True` || `not a` | `a == False`
-|---------|-------------||---------|---
-| `True`  | `True`      || `False` | `False`
-| `False` | `False`     || `True`  | `True`
+| `a`     | `a == True` | `not a` | `a == False` |
+|---------|-------------|---------|--------------|
+| `True`  | `True`      | `False` | `False`      |
+| `False` | `False`     | `True`  | `True`       |
 
 # 🤢️ Booleani e code smell
 
@@ -184,84 +153,6 @@ else:
 ``` py
 big_enough = radius > 50  # rhs expression holds the value, already
 ```
-
----
-
-| $A$ | $B$ | $C$ | $F$ | |
-|---|---|---|---|-------------------|
-| 0 | 0 | 0 | 1 | → *SP* |
-| 0 | 0 | 1 | 0 |        |
-| 0 | 1 | 0 | 0 |        |
-| 0 | 1 | 1 | 1 | → *SP* |
-| 1 | 0 | 0 | 0 |        |
-| 1 | 0 | 1 | 1 | → *SP* |
-| 1 | 1 | 0 | 1 | → *SP* |
-| 1 | 1 | 1 | 1 | → *SP* |
-
-# ⭐ Forma canonica SP
-
-- **Somma di Prodotti**: prendere le righe a 1
-    - `$F(A, B, C) := ( \lnot A \cdot  \lnot B \cdot  \lnot C) + \\ ( \lnot A \cdot B \cdot C) + (A \cdot  \lnot B \cdot C) + \\ (A \cdot B \cdot  \lnot C) + (A \cdot B \cdot C)$`
-- *Principio*: quali input rendono `F` vera?
-
----
-
-| $A$ | $B$ | $C$ | $F$ | $\lnot F$ | |
-|---|---|---|---|----|---|
-| 0 | 0 | 0 | 1 | 0  | |
-| 0 | 0 | 1 | 0 | 1  | → *PS* |
-| 0 | 1 | 0 | 0 | 1  | → *PS* |
-| 0 | 1 | 1 | 1 | 0  | |
-| 1 | 0 | 0 | 0 | 1  | → *PS* |
-| 1 | 0 | 1 | 1 | 0  | |
-| 1 | 1 | 0 | 1 | 0  | |
-| 1 | 1 | 1 | 1 | 0  | |
-
-# ⭐ Forma canonica PS
-
-- **Prodotto di Somme**: prendere le righe a 0, *negate*
-    - `$F(A, B, C) := (A+B+ \lnot C) \cdot \\ (A+ \lnot B+C) \cdot ( \lnot A+B+C)$`
-- *Principio*: quali input rendono $\lnot F$ vera?
-    - `$\lnot F(A, B, C) := ( \lnot A \cdot  \lnot B \cdot C) + \\ ( \lnot A \cdot B \cdot  \lnot C) + (A \cdot  \lnot B \cdot  \lnot C)$`
-    - `$F(A, B, C) := \lnot (( \lnot A \cdot  \lnot B \cdot C) + \\ ( \lnot A \cdot B \cdot  \lnot C) + (A \cdot  \lnot B \cdot  \lnot C))$`
-    - ... De Morgan due volte e si ottiene *PS*
-
----
-
-
-# Logica delle proposizioni
-
----
-
-# 💡️ Proposizione
-
-- Frase dichiarativa (*enunciato*) di senso compiuto che possa esser riconosciuta come “vera” o “falsa”
-    - **Principio di non contraddizione**: un enunciato non può essere contemporaneamente vero e falso
-    - **Principio del terzo escluso**: un enunciato è vero o falso, non esiste una terza possibilità (*tertium non datur*)
-- Ad esempio, sono proposizioni:
-    - “Il cane è un animale” - “2 = 1” - “I triangoli hanno tre lati”
-- ... Mentre non lo sono:
-    - “Il cane” - “Che ora è?” - “Se 2 = 1” - “Non fumare!” - “Io sto mentendo” (*)
-
->
-
-(*) Paradosso: non si può stabilire se la frase è vera o falsa
-
----
-
-![](/images/math/treasure-chests.svg)
-# 💡️ Connettivi logici
-
-- In logica, operatori booleani per *legare* proposizioni in forma più complessa
-    - “e” (*congiunzione*, $\land$)
-    - “o” (*disgiunzione*, $\lor$)
-    - “non” (*negazione*, $\lnot$)
-    - Valgono le proprietà già viste
-- Esempio di formalizzazione
-    - $P_1 :=$ “Gold is in Chest1” <br> $P_2 :=$ “Gold is in Chest2” <br> $P_3 :=$ “Gold is in Chest3”
-    - $\lnot P_2 \land (P_1 \lor P_3) \land \lnot P_3 \equiv$ *(proprietà distributiva)* <br>
-       $\lnot P_2 \land (P_1 \land \lnot P_3 \lor P_3 \land \lnot P_3) \equiv$ *(proprietà dell'inverso)* <br>
-       $P_1 \land \lnot P_2 \land \lnot P_3$
 
 ---
 
@@ -502,6 +393,27 @@ $P$ | $Q$ | $P \implies Q$ | $\lnot Q$ | $\lnot P$ | $\lnot Q \implies \lnot P$
 
 ---
 
+![](/images/repr/homer-genius.png)
+# ⚠️ Sillogismi errati e quiz
+
+- *Premessa maggiore*: “Tutti i geni sono distratti”
+    - $\forall x, genio(x) \implies distratto(x)$
+- *Premessa minore*: “Io sono distratto”
+    - $distratto(Io)$
+- *Conclusione*: “Io sono un genio”
+    - $genio(Io)$ – **Doh!** 😕
+- Attenzione a usare l'implicazione giusta!
+    - $P \implies Q$: condizione sufficiente, ma non necessaria
+    - “Tutti gli svedesi sono biondi” …
+
+>
+
+<https://www.beniculturali.it/mibac/multimedia/MiBAC/documents/1228312182183_F1_Logica.pdf>
+<br>
+Domande 20, 22, 24, 27
+
+---
+
 # 🧪 Operazioni tra insiemi
 
 - Siano definiti due insiemi di verità
@@ -533,17 +445,22 @@ De Morgan | $(A \cap B)' = A' \cup B'$ | $\lnot (P \land Q) \equiv \lnot P \lor 
 
 ---
 
+# Principio di induzione
+
+---
+
 ![large](/images/comp/domino.svg)
+
+Premesse | Conclusione
+---------|------------
+$P(1)$ <br> $\forall n, P(n) \implies P(n+1)$ | $\forall n, P(n)$
+
 # ⭐ Principio di induzione
 
 - Sia $P(n)$ un predicato definito su $ℕ$, tale che:
     - **①** $P(1)$ è vero
     - **②** $\forall n$, supponendo $P(n)$ vero, <br> segue che anche $P(n+1)$ è vero
 - Allora $P(n)$ risulta vero $\forall n$
-
-Premesse | Conclusione
----------|------------
-$P(1)$ <br> $\forall n, P(n) \implies P(n+1)$ | $\forall n, P(n)$
 
 >
 
@@ -583,21 +500,111 @@ Alcuni predicati sono definiti a partire da un dato $k$, anzichè da 1
 
 ---
 
-![](/images/repr/homer-genius.png)
-# ⚠️ Sillogismi errati e quiz
+![](/images/repr/hair-logic.svg)
+# Algebra di Boole
 
-- *Premessa maggiore*: “Tutti i geni sono distratti”
-    - $\forall x, genio(x) \implies distratto(x)$
-- *Premessa minore*: “Io sono distratto”
-    - $distratto(Io)$
-- *Conclusione*: “Io sono un genio”
-    - $genio(Io)$ – **Doh!** 😕
-- Attenzione a usare l'implicazione giusta!
-    - $P \implies Q$: condizione sufficiente, ma non necessaria
-    - “Tutti gli svedesi sono biondi” …
+---
+
+![](/images/hist/boole.jpg) George Boole, 1815-1864
+# 💡️ Algebra di Boole
+
+- Formalismo che applica le proprietà della logica a *variabili booleane* con due soli valori
+    - `Vero`: 1
+    - `Falso`: 0
+- Adatto alla rappresentazione di circuiti digitali e *reti logiche*
+- Sulle variabili booleane si definiscono *funzioni booleane* (anch'esse a valori `1` o `0`)
+- Notazione algebrica degli operatori di base (valgono tutte le proprietà già viste):
+
+Operatore | Simbolo   | Notazione algebrica
+----------|-----------|---
+**And**   | $\land$ | $\cdot$
+**Or**    | $\lor$  | $+$
+**Not**   | $\lnot$ | Sovralinea
+
+---
+
+$A$ | $B$ | $C$ | $F_1$
+--|---|---|--
+0 | 0 | 0 | 1
+0 | 0 | 1 | 0
+0 | 1 | 0 | 0
+0 | 1 | 1 | 1
+1 | 0 | 0 | 0
+1 | 0 | 1 | 1
+1 | 1 | 0 | 1
+1 | 1 | 1 | 1
+
+# 💡️ Funzione e tabella di verità
+
+- *Tabella di verità* per definire una *funzione booleana*
+- Valore risultante per ciascuna configurazione dei valori in ingresso
 
 >
 
-<https://www.beniculturali.it/mibac/multimedia/MiBAC/documents/1228312182183_F1_Logica.pdf>
-<br>
-Domande 20, 22, 24, 27
+A volte, *specifica incompleta*: certe configurazioni di ingressi non possono verificarsi, perciò non è specificato alcun valore (utile nella sintesi di circuiti logici)
+
+---
+
+Operatore | Simbolo | Simbolo alt.
+----------|---------|---
+Xor       | $⊕$     |
+Nand      | $\uparrow$     | $\bar\land$
+Nor       | $\downarrow$   | $\bar\lor$
+
+$A$ | $B$ | $A \oplus B$ | $A \uparrow B$ | $A \downarrow B$
+------|-------|----------------|------------------|-------------------
+0     | 0     | 0              | 1                | 1
+0     | 1     | 1              | 1                | 0
+1     | 0     | 1              | 1                | 0
+1     | 1     | 0              | 0                | 0
+
+# 💡️ Altri operatori comuni
+
+- Operatori possono essere combinati in *espressioni*
+    - Altra forma di definizione di funzioni booleane
+    - Es. $F_2(A, B, C) = A \cdot B + C$
+
+---
+
+# ⭐ Forma canonica SP
+
+- **Somma di Prodotti**: prendere le righe a 1
+    - `$F(A, B, C) := ( \lnot A \cdot  \lnot B \cdot  \lnot C) + \\ ( \lnot A \cdot B \cdot C) + (A \cdot  \lnot B \cdot C) + \\ (A \cdot B \cdot  \lnot C) + (A \cdot B \cdot C)$`
+- *Principio*: quali input rendono `F` vera?
+
+***
+
+| $A$ | $B$ | $C$ | $F$ | |
+|---|---|---|---|-------------------|
+| 0 | 0 | 0 | 1 | → *SP* |
+| 0 | 0 | 1 | 0 |        |
+| 0 | 1 | 0 | 0 |        |
+| 0 | 1 | 1 | 1 | → *SP* |
+| 1 | 0 | 0 | 0 |        |
+| 1 | 0 | 1 | 1 | → *SP* |
+| 1 | 1 | 0 | 1 | → *SP* |
+| 1 | 1 | 1 | 1 | → *SP* |
+
+---
+
+# ⭐ Forma canonica PS
+
+- **Prodotto di Somme**: prendere le righe a 0, *negate*
+    - `$F(A, B, C) := (A+B+ \lnot C) \cdot \\ (A+ \lnot B+C) \cdot ( \lnot A+B+C)$`
+- *Principio*: quali input rendono $\lnot F$ vera?
+    - `$\lnot F(A, B, C) := ( \lnot A \cdot  \lnot B \cdot C) + \\ ( \lnot A \cdot B \cdot  \lnot C) + (A \cdot  \lnot B \cdot  \lnot C)$`
+    - `$F(A, B, C) := \lnot (( \lnot A \cdot  \lnot B \cdot C) + \\ ( \lnot A \cdot B \cdot  \lnot C) + (A \cdot  \lnot B \cdot  \lnot C))$`
+    - ... De Morgan due volte e si ottiene *PS*
+
+***
+| $A$ | $B$ | $C$ | $F$ | $\lnot F$ | |
+|---|---|---|---|----|---|
+| 0 | 0 | 0 | 1 | 0  | |
+| 0 | 0 | 1 | 0 | 1  | → *PS* |
+| 0 | 1 | 0 | 0 | 1  | → *PS* |
+| 0 | 1 | 1 | 1 | 0  | |
+| 1 | 0 | 0 | 0 | 1  | → *PS* |
+| 1 | 0 | 1 | 1 | 0  | |
+| 1 | 1 | 0 | 1 | 0  | |
+| 1 | 1 | 1 | 1 | 0  | |
+
