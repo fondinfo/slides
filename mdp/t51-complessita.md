@@ -371,34 +371,7 @@ def merge_sort(v: list, beg, end: int):
 
 ---
 
-# Classi di complessità
-
----
-
-![](/images/comp/orders.svg) $n$: dimensione istanza
-# 💡️ Classi di complessità
-
-- *Costante* : numero op. non dipende da $n$
-- *Sotto-lineare* : `$n^k, k<1$` <br> Oppure $\log n$, ricerca binaria
-- *Lineare* : numero op. $\propto n$ *(proporzionale a $n$)*, ricerca lineare
-- *Sovra-lineare* : $n \log n$, merge sort
-- *Polinomiale* : $n^k, k \geq 2$, insertion sort <br>&nbsp;
-- **Algoritmo efficiente** : fino a classe polinomiale
-- **Problema trattabile** : $\exists$ algoritmo efficiente
-
----
-
-![](/images/comp/orders.svg)
-# 💡️ Complessità esponenziale
-
-- *Esponenziale* : $k^n$
-    - Es. elenco sottinsiemi, strategia perfetta per scacchi
-- *Super-esponenziale* : $n!$, $n^n$, …
-    - Es. elenco permutazioni
-- **Problemi intrattabili**
-    - $\nexists$ algoritmo efficiente
-    - Soluzioni non esatte/ottime, euristiche
-    - Ma minimi locali...
+# Analisi asintotica
 
 ---
 
@@ -450,6 +423,37 @@ def merge_sort(v: list, beg, end: int):
     - È dimostrato che la complessità intrinseca è **$\log_2(n)$**
     - ⇒ L'algoritmo della ricerca binaria è ottimale
 - Ma ricerca lineare funziona anche per liste non ordinate!
+
+---
+
+# Classi di complessità
+
+---
+
+![](/images/comp/orders.svg) $n$: dimensione istanza
+# 💡️ Classi di complessità
+
+- *Costante* : numero op. non dipende da $n$
+- *Sotto-lineare* : `$n^k, k<1$` <br> Oppure $\log n$, ricerca binaria
+- *Lineare* : numero op. $\propto n$ *(proporzionale a $n$)*, ricerca lineare
+- *Sovra-lineare* : $n \log n$, merge sort
+- *Polinomiale* : $n^k, k \geq 2$, insertion sort <br>&nbsp;
+- **Algoritmo efficiente** : fino a classe polinomiale
+- **Problema trattabile** : $\exists$ algoritmo efficiente
+
+---
+
+![](/images/comp/orders.svg)
+# 💡️ Complessità esponenziale
+
+- *Esponenziale* : $k^n$
+    - Es. elenco sottinsiemi, strategia perfetta per scacchi
+- *Super-esponenziale* : $n!$, $n^n$, …
+    - Es. elenco permutazioni
+- **Problemi intrattabili**
+    - $\nexists$ algoritmo efficiente
+    - Soluzioni non esatte/ottime, euristiche
+    - Ma minimi locali...
 
 ---
 
