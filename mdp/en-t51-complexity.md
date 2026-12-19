@@ -64,11 +64,22 @@ def binary_search(v: list, value, beg, end) -> int:
 
 - **Space**, required in memory
 - **Time**, needed for execution
-- Usually, cycles are counted as a function of $n$
-- Or comparisons/swaps between array elements
+- Usually, cycles or comparisons/swaps are counted as a function of $n$
     - Array in main memory, slow access
     - Other variables in processor registers
-- Empirical tests and measurements
+- Watch out for hidden costs in Python
+    - Slicing `vals[1:]` copies the list: linear cost
+    - `x in list`: linear vs `x in set` / `dict`: constant on average
+
+---
+
+# 💡️ Cache and Empirical Measurements
+
+- Counting abstract operations is not enough: **empirical measurements** are needed
+- Experiment by *Bjarne Stroustrup* (*GoingNative 2012*)
+    - Comparison between contiguous array (`vector`) and linked list (`list`) on random insertions/removals
+    - Even for hundreds of thousands of elements, the contiguous array is much faster
+    - **Spatial locality** and CPU *cache* memory vs jumps in RAM (*cache miss*)
 
 >
 
@@ -90,7 +101,21 @@ def binary_search(v: list, value, beg, end) -> int:
 
 ---
 
-# 💡️ Complexity Definition
+![](/images/comp/orders.svg)
+# ⭐ When $n$ Doubles?
+
+- Practical intuition of computation time growth:
+    - **Constant** ($1$): time unchanged
+    - **Logarithmic** ($\log_2 n$): +1 step
+    - **Linear** ($n$): time $\times 2$
+    - **Super-linear** ($n \log_2 n$): slightly more than $\times 2$
+    - **Quadratic** ($n^2$): time $\times 4$
+    - **Exponential** ($2^n$): $\times 2$ for *every single element* added!
+- E.g. $n = 1\,000\,000$: linear search $1\,000\,000$ steps vs binary search $20$ steps
+
+---
+
+# 🔬 Formal Complexity Definition
 
 - A function $f(n)$ has *order* $O(g(n))$ if and only if:
     - `$\exists c>0, m>0 : \forall n > m, |f(n)| \leq c|g(n)|$`
@@ -107,7 +132,7 @@ def binary_search(v: list, value, beg, end) -> int:
 ---
 
 ![](/images/comp/orders.svg)
-# 💡️ Asymptotic Analysis
+# 🔬 Asymptotic Analysis
 
 - For $n$ sufficiently large, up to a multiplicative constant, $f(n)$ does not exceed $g(n)$ in absolute value
 - Algorithm behavior at the limit, as instance size tends to infinity
@@ -117,7 +142,7 @@ def binary_search(v: list, value, beg, end) -> int:
 
 ---
 
-# 💡️ Intrinsic Complexity
+# 🔬 Intrinsic Complexity
 
 - Lower bound of a problem's complexity
 - A function $f(n)$ is $\Omega(g(n))$ if and only if
@@ -129,7 +154,7 @@ def binary_search(v: list, value, beg, end) -> int:
 
 ---
 
-# ⭐ Optimal Algorithm
+# 🔬 Optimal Algorithm
 
 - An algorithm that solves problem $P$, with the following two conditions:
     - Execution cost $O(g(n))$
@@ -392,7 +417,8 @@ def merge_sort(v: list, beg, end: int):
     - This cost can be avoided with *in-place* shifts...
     - However, complexity increases (more swaps needed)
 - Sequential accesses, good *cache* usage
-- Integration with Insertion Sort (Python, Java7)
+- **Stable**: preserves relative order of elements with equal keys *(like Insertion/Bubble Sort; not Selection/Quick Sort)*
+- Integration with Insertion Sort (*Timsort*: Python, Java)
 
 ---
 
@@ -463,3 +489,8 @@ def merge_sort(v: list, beg, end: int):
 - Example: *SAT*
     - Given a Boolean formula *CNF*, is it satisfiable?
     - $\exists$ input configuration that yields true?
+    - *ETH* (*Exponential Time Hypothesis*): conjecture that *3-SAT* requires exponential time ($2^{\delta n}$, with $\delta > 0$)
+
+>
+
+Oct. 2026: AI models from Anthropic and OpenAI proposed a possible sub-exponential solution for *3-SAT* (under review); this still does not imply $P = NP$ (sub-exponential ≠ polynomial).

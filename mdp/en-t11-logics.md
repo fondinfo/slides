@@ -1,131 +1,100 @@
 ![](/images/fun/hanoi-tower.png)
 # Mathematical Logic
-## Introduction to Computer Science <br> Michele Tomaiolo @ Engineering UniPR
+## Introduction to Computer Science <br> Michele Tomaiuolo @ Engineering UniPR
 
 ---
 
-![](/images/repr/hair-logic.svg)
-# Boolean Algebra
+# Propositional Logic
 
 ---
 
-![](/images/hist/boole.jpg) George Boole, 1815-1864
-# 💡️ Boolean Algebra
+# 💡️ Proposition
 
-- Boolean algebra is a formalism that operates on variables (called *Boolean variables*)
-- Boolean variables can take only two values
-    - `True`: 1
-    - `False`: 0
-- Functions (called *Boolean functions*) can be defined on Boolean variables
-- Boolean functions can also take only the two values `true` and `false`
-
----
-
-$A$ | $B$ | $C$ | $F_1$
---|---|---|--
-0 | 0 | 0 | 1
-0 | 0 | 1 | 0
-0 | 1 | 0 | 0
-0 | 1 | 1 | 1
-1 | 0 | 0 | 0
-1 | 0 | 1 | 1
-1 | 1 | 0 | 1
-1 | 1 | 1 | 1
-
-# 💡️ Function and Truth Table
-
-- *Truth table* to define a *Boolean function*
-- Resulting value for each configuration of input values
+- Declarative sentence (*statement*) with a complete meaning that can be recognized as “true” or “false”
+    - **Principle of non-contradiction**: a statement cannot be simultaneously true and false
+    - **Principle of excluded middle**: a statement is either true or false, there is no third possibility (*tertium non datur*)
+- For example, these are propositions:
+    - “A dog is an animal” - “2 = 1” - “Triangles have three sides”
+- ... While these are not:
+    - “The dog” - “What time is it?” - “If 2 = 1” - “No smoking!” - “I am lying” (*)
 
 >
 
-Sometimes, *incomplete specification*: certain input configurations cannot occur, so no value is specified
+(*) Paradox: it cannot be determined whether the sentence is true or false
 
 ---
 
-# 💡️ Logical Operators
+# 💡️ Logical Connectives
 
-- Boolean Algebra: based on a set of operators
+- In logic, operators to *link* propositions into a more complex form
+    - **And** (“and”, *conjunction*, $\land$)
+    - **Or** (“or”, *disjunction*, $\lor$)
+    - **Not** (“not”, *negation*, $\lnot$)
+- Defined via *truth tables* (`T` = True, `F` = False)
 
-Operator | Symbol    | Alternative Symbol
-----------|-----------|---
-**And** | $\land$ | $\cdot$
-**Or** | $\lor$  | $+$
-**Not** | $\lnot$ | Overline
-
-- Simple functions, specified with truth tables
-
-$A$ | $B$ | $A \land B$ | $A \lor B$ | $\lnot A$
+$P$ | $Q$ | $P \land Q$ | $P \lor Q$ | $\lnot P$
 ------|-------|---------------|--------------|------------
-0     | 0     | 0             | 0            | 1
-0     | 1     | 0             | 1            | 1
-1     | 0     | 0             | 1            | 0
-1     | 1     | 1             | 1            | 0
+F     | F     | F             | F            | T
+F     | T     | F             | T            | T
+T     | F     | F             | T            | F
+T     | T     | T             | T            | F
 
 ---
 
-# 💡️ Other Common Operators
-
-Operator | Symbol | Alternative Symbol
-----------|---------|---
-Xor       | $⊕$     |
-Nand      | $\uparrow$     | $\bar\land$
-Nor       | $\downarrow$   | $\bar\lor$
-
-$A$ | $B$ | $A \oplus B$ | $A \uparrow B$ | $A \downarrow B$
-------|-------|----------------|------------------|-------------------
-0     | 0     | 0              | 1                | 1
-0     | 1     | 1              | 1                | 0
-1     | 0     | 1              | 1                | 0
-1     | 1     | 0              | 0                | 0
-
-- Operators can be combined into *expressions*
-    - Another form of defining Boolean functions
-    - E.g. $F_2(A, B, C) = A \cdot B + C$
-
----
-
-# ⭐ Properties of Operators
+# ⭐ Properties of Connectives
 
 - Proof: compare the two truth tables
 
-Property     | Not
+Property     | Not ($\lnot$)
 -------------|--------
-Complement   | $\lnot \lnot A \equiv A$
+Complement   | $\lnot \lnot P \equiv P$
 
-Property     | And                                                | Or
--------------|----------------------------------------------------|--------------------------
-Commutative  | $A \cdot B \equiv B \cdot A$                     | $A + B \equiv B + A$
-Associative  | $(A \cdot B) \cdot C \equiv A \cdot (B \cdot C)$ | $(A+B)+C \equiv A+(B+C)$
-Distributive | $A+(B \cdot C) \equiv (A+B) \cdot (A+C)$         | $A \cdot (B+C) \equiv (A \cdot B)+(A \cdot C)$
-Idempotence  | $A \cdot A \equiv A$                             | $A + A \equiv A$
-Identity     | $A \cdot 1 \equiv A$                             | $A + 0 \equiv A$
-Of the limit | $A \cdot 0 \equiv 0$                             | $A + 1 \equiv 1$
-Absorption   | $A \cdot (A+B) \equiv A$                         | $A + (A \cdot B) \equiv A$
-Inverse      | $A \cdot \lnot A \equiv 0$                       | $A + \lnot A \equiv 1$
-De Morgan    | $\lnot (A \cdot B \cdot C \dots) \equiv \lnot A + \lnot B + \lnot C \dots$ | $\lnot (A+B+C \dots) \equiv \lnot A \cdot \lnot B \cdot \lnot C \dots$
+Property     | And ($\land$)                                           | Or ($\lor$)
+-------------|---------------------------------------------------------|---------------------------------------------------------
+Commutative  | $P \land Q \equiv Q \land P$                            | $P \lor Q \equiv Q \lor P$
+Associative  | $(P \land Q) \land R \equiv P \land (Q \land R)$        | $(P \lor Q) \lor R \equiv P \lor (Q \lor R)$
+Distributive | $P \land (Q \lor R) \equiv (P \land Q) \lor (P \land R)$ | $P \lor (Q \land R) \equiv (P \lor Q) \land (P \lor R)$
+Idempotence  | $P \land P \equiv P$                                    | $P \lor P \equiv P$
+Identity     | $P \land T \equiv P$                                    | $P \lor F \equiv P$
+Of the limit | $P \land F \equiv F$                                    | $P \lor T \equiv T$
+Absorption   | $P \land (P \lor Q) \equiv P$                           | $P \lor (P \land Q) \equiv P$
+Inverse      | $P \land \lnot P \equiv F$                              | $P \lor \lnot P \equiv T$
+De Morgan    | $\lnot (P \land Q \dots) \equiv \lnot P \lor \lnot Q \dots$ | $\lnot (P \lor Q \dots) \equiv \lnot P \land \lnot Q \dots$
 
 ---
 
 # 🔬 Proofs
 
-- De Morgan for And: $\lnot (A \cdot B) \equiv \lnot A+ \lnot B$
+- De Morgan for And: $\lnot (P \land Q) \equiv \lnot P \lor \lnot Q$
 
-$A$ | $B$ | $\lnot A$ | $\lnot B$ | $A \cdot B$ | $\lnot (A \cdot B)$ | $\lnot A + \lnot B$
-----|-----|-----------|-----------|-------------|---------------------|--------------------
-0   | 0   | 1         | 1         | 0           | 1                   | 1
-0   | 1   | 1         | 0         | 0           | 1                   | 1
-1   | 0   | 0         | 1         | 0           | 1                   | 1
-1   | 1   | 0         | 0         | 1           | 0                   | 0
+$P$ | $Q$ | $\lnot P$ | $\lnot Q$ | $P \land Q$ | $\lnot (P \land Q)$ | $\lnot P \lor \lnot Q$
+----|-----|-----------|-----------|-------------|---------------------|-----------------------
+F   | F   | T         | T         | F           | T                   | T
+F   | T   | T         | F         | F           | T                   | T
+T   | F   | F         | T         | F           | T                   | T
+T   | T   | F         | F         | T           | F                   | F
 
-- De Morgan for Or: $\lnot (A+B) \equiv \lnot A \cdot \lnot B$
+- De Morgan for Or: $\lnot (P \lor Q) \equiv \lnot P \land \lnot Q$
 
-$A$ | $B$ | $\lnot A$ | $\lnot B$ | $A + B$ | $\lnot (A+B)$ | $\lnot A \cdot \lnot B$
-----|-----|-----------|-----------|---------|---------------|------------------------
-0   | 0   | 1         | 1         | 0       | 1             | 1
-0   | 1   | 1         | 0         | 1       | 0             | 0
-1   | 0   | 0         | 1         | 1       | 0             | 0
-1   | 1   | 0         | 0         | 1       | 0             | 0
+$P$ | $Q$ | $\lnot P$ | $\lnot Q$ | $P \lor Q$ | $\lnot (P \lor Q)$ | $\lnot P \land \lnot Q$
+----|-----|-----------|-----------|------------|--------------------|------------------------
+F   | F   | T         | T         | F          | T                  | T
+F   | T   | T         | F         | T          | F                  | F
+T   | F   | F         | T         | T          | F                  | F
+T   | T   | F         | F         | T          | F                  | F
+
+---
+
+![large](/images/math/treasure-chests.svg)
+
+# 🧪 Formalization Example
+
+- Define the propositions:
+    - $P_1 :=$ “Gold is in Chest1” <br> $P_2 :=$ “Gold is in Chest2” <br> $P_3 :=$ “Gold is in Chest3”
+- All clues are true, so their conjunction is true:
+    - $\lnot P_2 \land (P_1 \lor P_3) \land \lnot P_3 \equiv$ *(distributive property)* <br>
+       $\lnot P_2 \land (P_1 \land \lnot P_3 \lor P_3 \land \lnot P_3) \equiv$ *(inverse property)* <br>
+       $P_1 \land \lnot P_2 \land \lnot P_3$
 
 ---
 
@@ -154,10 +123,10 @@ if pt1 != pt2:
 
 ---
 
-| `a`     | `a == True` || `not a` | `a == False`
-|---------|-------------||---------|---
-| `True`  | `True`      || `False` | `False`
-| `False` | `False`     || `True`  | `True`
+| `a`     | `a == True` | `not a` | `a == False` |
+|---------|-------------|---------|--------------|
+| `True`  | `True`      | `False` | `False`      |
+| `False` | `False`     | `True`  | `True`       |
 
 # 🤢️ Booleans and code smell
 
@@ -184,84 +153,6 @@ else:
 ``` py
 big_enough = radius > 50  # rhs expression holds the value, already
 ```
-
----
-
-| $A$ | $B$ | $C$ | $F$ | |
-|---|---|---|---|-------------------|
-| 0 | 0 | 0 | 1 | → *SP* |
-| 0 | 0 | 1 | 0 |        |
-| 0 | 1 | 0 | 0 |        |
-| 0 | 1 | 1 | 1 | → *SP* |
-| 1 | 0 | 0 | 0 |        |
-| 1 | 0 | 1 | 1 | → *SP* |
-| 1 | 1 | 0 | 1 | → *SP* |
-| 1 | 1 | 1 | 1 | → *SP* |
-
-# ⭐ Canonical Form SP
-
-- **Sum of Products**: take rows with 1
-    - `$F(A, B, C) := ( \lnot A \cdot  \lnot B \cdot  \lnot C) + \\ ( \lnot A \cdot B \cdot C) + (A \cdot  \lnot B \cdot C) + \\ (A \cdot B \cdot  \lnot C) + (A \cdot B \cdot C)$`
-- *Principle*: which inputs make `F` true?
-
----
-
-| $A$ | $B$ | $C$ | $F$ | $\lnot F$ | |
-|---|---|---|---|----|---|
-| 0 | 0 | 0 | 1 | 0  | |
-| 0 | 0 | 1 | 0 | 1  | → *PS* |
-| 0 | 1 | 0 | 0 | 1  | → *PS* |
-| 0 | 1 | 1 | 1 | 0  | |
-| 1 | 0 | 0 | 0 | 1  | → *PS* |
-| 1 | 0 | 1 | 1 | 0  | |
-| 1 | 1 | 0 | 1 | 0  | |
-| 1 | 1 | 1 | 1 | 0  | |
-
-# ⭐ Canonical Form PS
-
-- **Product of Sums**: take rows with 0, *negated*
-    - `$F(A, B, C) := (A+B+ \lnot C) \cdot \\ (A+ \lnot B+C) \cdot ( \lnot A+B+C)$`
-- *Principle*: which inputs make $\lnot F$ true?
-    - `$\lnot F(A, B, C) := ( \lnot A \cdot  \lnot B \cdot C) + \\ ( \lnot A \cdot B \cdot  \lnot C) + (A \cdot  \lnot B \cdot  \lnot C)$`
-    - `$F(A, B, C) := \lnot (( \lnot A \cdot  \lnot B \cdot C) + \\ ( \lnot A \cdot B \cdot  \lnot C) + (A \cdot  \lnot B \cdot  \lnot C))$`
-    - ... De Morgan twice and you get *PS*
-
----
-
-
-# Propositional Logic
-
----
-
-# 💡️ Proposition
-
-- Declarative sentence (*statement*) with a complete meaning that can be recognized as “true” or “false”
-    - **Principle of non-contradiction**: a statement cannot be simultaneously true and false
-    - **Principle of excluded middle**: a statement is either true or false, there is no third possibility (*tertium non datur*)
-- For example, these are propositions:
-    - “A dog is an animal” - “2 = 1” - “Triangles have three sides”
-- ... While these are not:
-    - “The dog” - “What time is it?” - “If 2 = 1” - “No smoking!” - “I am lying” (*)
-
->
-
-(*) Paradox: it cannot be determined whether the sentence is true or false
-
----
-
-![](/images/math/treasure-chests.svg)
-# 💡️ Logical Connectives
-
-- In logic, Boolean operators to *link* propositions into a more complex form
-    - “and” (*conjunction*, $\land$)
-    - “or” (*disjunction*, $\lor$)
-    - “not” (*negation*, $\lnot$)
-    - The properties already seen apply
-- Example of formalization
-    - $P_1 :=$ “Gold is in Chest1” <br> $P_2 :=$ “Gold is in Chest2” <br> $P_3 :=$ “Gold is in Chest3”
-    - $\lnot P_2 \land (P_1 \lor P_3) \land \lnot P_3 \equiv$ *(distributive property)* <br>
-       $\lnot P_2 \land (P_1 \land \lnot P_3 \lor P_3 \land \lnot P_3) \equiv$ *(inverse property)* <br>
-       $P_1 \land \lnot P_2 \land \lnot P_3$
 
 ---
 
@@ -294,7 +185,7 @@ $P$ | $Q$ | $P \implies Q$ | $Q \implies P$ | $\lnot P \lor Q$
 ------|-------|------------------|------------------|---
  F    |  F    |  T               | T                | T
  F    |  T    |  T               | F                | T
- T    |  F    |  F                | T                | F
+ T    |  F    |  F               | T                | F
  T    |  T    |  T               | T                | T
 
 - $P \implies Q$ is false in only one case: $P$ is true and $Q$ is false
@@ -465,7 +356,7 @@ $P$ | $Q$ | $P \implies Q$ | $\lnot Q$ | $\lnot P$ | $\lnot Q \implies \lnot P$
 # 🔬 Properties of Quantifiers
 
 - Quantifiers are essentially *conjunctions* or *disjunctions* extended to all elements of a domain
-    - For simplicity, domain $D := {1, 2, 3}$
+    - For simplicity, domain `$D := \{1, 2, 3\}$`
     - $\forall x \in D, P(x) \equiv P(1) \land P(2) \land P(3)$
     - $\exists x \in D : P(x) \equiv P(1) \lor P(2) \lor P(3)$
 - Two quantifiers of the same type *can* be swapped without altering the truth of the statement
@@ -502,6 +393,27 @@ $P$ | $Q$ | $P \implies Q$ | $\lnot Q$ | $\lnot P$ | $\lnot Q \implies \lnot P$
 
 ---
 
+![](/images/repr/homer-genius.png)
+# ⚠️ Incorrect Syllogisms and Quiz
+
+- *Major premise*: “All geniuses are absent-minded”
+    - `$\forall x, genius(x) \implies absent\_minded(x)$`
+- *Minor premise*: “I am absent-minded”
+    - `$absent\_minded(I)$`
+- *Conclusion*: “I am a genius”
+    - $genius(I)$ – **Doh!** 😕
+- Be careful to use the correct implication!
+    - $P \implies Q$: sufficient condition, but not necessary
+    - “All Swedes are blonde” …
+
+>
+
+<https://www.beniculturali.it/mibac/multimedia/MiBAC/documents/1228312182183_F1_Logica.pdf>
+<br>
+Questions 20, 22, 24, 27
+
+---
+
 # 🧪 Set Operations
 
 - Let two truth sets be defined
@@ -533,17 +445,22 @@ De Morgan   | $(A \cap B)' = A' \cup B'$ | $\lnot (P \land Q) \equiv \lnot P \lo
 
 ---
 
+# Principle of Induction
+
+---
+
 ![large](/images/comp/domino.svg)
+
+Premises | Conclusion
+---------|------------
+$P(1)$ <br> $\forall n, P(n) \implies P(n+1)$ | $\forall n, P(n)$
+
 # ⭐ Principle of Induction
 
 - Let $P(n)$ be a predicate defined on $ℕ$, such that:
     - **(1)** $P(1)$ is true
     - **(2)** $\forall n$, assuming $P(n)$ is true, <br> it follows that $P(n+1)$ is also true
 - Then $P(n)$ is true $\forall n$
-
-Premises | Conclusion
----------|------------
-$P(1)$ <br> $\forall n, P(n) \implies P(n+1)$ | $\forall n, P(n)$
 
 >
 
@@ -583,21 +500,110 @@ Some predicates are defined starting from a given $k$, rather than from 1
 
 ---
 
-![](/images/repr/homer-genius.png)
-# ⚠️ Incorrect Syllogisms and Quiz
+![](/images/repr/hair-logic.svg)
+# Boolean Algebra
 
-- *Major premise*: “All geniuses are absent-minded”
-    - `$\forall x, genius(x) \implies absent\_minded(x)$`
-- *Minor premise*: “I am absent-minded”
-    - `$absent\_minded(I)$`
-- *Conclusion*: “I am a genius”
-    - $genius(I)$ – **Doh!** 😕
-- Be careful to use the correct implication!
-    - $P \implies Q$: sufficient condition, but not necessary
-    - “All Swedes are blonde” …
+---
+
+![](/images/hist/boole.jpg) George Boole, 1815-1864
+# 💡️ Boolean Algebra
+
+- Formalism that applies the properties of logic to *Boolean variables* with only two values
+    - `True`: 1
+    - `False`: 0
+- Suitable for representing digital circuits and *logic networks*
+- *Boolean functions* are defined on Boolean variables (also taking values `1` or `0`)
+- Algebraic notation of basic operators (all properties already seen apply):
+
+Operator | Symbol  | Algebraic Notation
+---------|---------|---
+**And**  | $\land$ | $\cdot$
+**Or**   | $\lor$  | $+$
+**Not**  | $\lnot$ | Overline
+
+---
+
+$A$ | $B$ | $C$ | $F_1$
+--|---|---|--
+0 | 0 | 0 | 1
+0 | 0 | 1 | 0
+0 | 1 | 0 | 0
+0 | 1 | 1 | 1
+1 | 0 | 0 | 0
+1 | 0 | 1 | 1
+1 | 1 | 0 | 1
+1 | 1 | 1 | 1
+
+# 💡️ Function and Truth Table
+
+- *Truth table* to define a *Boolean function*
+- Resulting value for each configuration of input values
 
 >
 
-<https://www.beniculturali.it/mibac/multimedia/MiBAC/documents/1228312182183_F1_Logica.pdf>
-<br>
-Questions 20, 22, 24, 27
+Sometimes, *incomplete specification*: certain input configurations cannot occur, so no value is specified (useful in logic circuit synthesis)
+
+---
+
+Operator | Symbol | Alternative Symbol
+----------|---------|---
+Xor       | $⊕$     |
+Nand      | $\uparrow$     | $\bar\land$
+Nor       | $\downarrow$   | $\bar\lor$
+
+$A$ | $B$ | $A \oplus B$ | $A \uparrow B$ | $A \downarrow B$
+------|-------|----------------|------------------|-------------------
+0     | 0     | 0              | 1                | 1
+0     | 1     | 1              | 1                | 0
+1     | 0     | 1              | 1                | 0
+1     | 1     | 0              | 0                | 0
+
+# 💡️ Other Common Operators
+
+- Operators can be combined into *expressions*
+    - Another form of defining Boolean functions
+    - E.g. $F_2(A, B, C) = A \cdot B + C$
+
+---
+
+# ⭐ Canonical Form SP
+
+- **Sum of Products**: take rows with 1
+    - `$F(A, B, C) := ( \lnot A \cdot  \lnot B \cdot  \lnot C) + \\ ( \lnot A \cdot B \cdot C) + (A \cdot  \lnot B \cdot C) + \\ (A \cdot B \cdot  \lnot C) + (A \cdot B \cdot C)$`
+- *Principle*: which inputs make `F` true?
+
+***
+
+| $A$ | $B$ | $C$ | $F$ | |
+|---|---|---|---|-------------------|
+| 0 | 0 | 0 | 1 | → *SP* |
+| 0 | 0 | 1 | 0 |        |
+| 0 | 1 | 0 | 0 |        |
+| 0 | 1 | 1 | 1 | → *SP* |
+| 1 | 0 | 0 | 0 |        |
+| 1 | 0 | 1 | 1 | → *SP* |
+| 1 | 1 | 0 | 1 | → *SP* |
+| 1 | 1 | 1 | 1 | → *SP* |
+
+---
+
+# ⭐ Canonical Form PS
+
+- **Product of Sums**: take rows with 0, *negated*
+    - `$F(A, B, C) := (A+B+ \lnot C) \cdot \\ (A+ \lnot B+C) \cdot ( \lnot A+B+C)$`
+- *Principle*: which inputs make $\lnot F$ true?
+    - `$\lnot F(A, B, C) := ( \lnot A \cdot  \lnot B \cdot C) + \\ ( \lnot A \cdot B \cdot  \lnot C) + (A \cdot  \lnot B \cdot  \lnot C)$`
+    - `$F(A, B, C) := \lnot (( \lnot A \cdot  \lnot B \cdot C) + \\ ( \lnot A \cdot B \cdot  \lnot C) + (A \cdot  \lnot B \cdot  \lnot C))$`
+    - ... De Morgan twice and you get *PS*
+
+***
+| $A$ | $B$ | $C$ | $F$ | $\lnot F$ | |
+|---|---|---|---|----|---|
+| 0 | 0 | 0 | 1 | 0  | |
+| 0 | 0 | 1 | 0 | 1  | → *PS* |
+| 0 | 1 | 0 | 0 | 1  | → *PS* |
+| 0 | 1 | 1 | 1 | 0  | |
+| 1 | 0 | 0 | 0 | 1  | → *PS* |
+| 1 | 0 | 1 | 1 | 0  | |
+| 1 | 1 | 0 | 1 | 0  | |
+| 1 | 1 | 1 | 1 | 0  | |

@@ -259,6 +259,20 @@ Final state: `PC = 024`, `IR = 8001`, `AR = 022`, `DR = 8001`, `ACC = 000F`, `R1
 
 ---
 
+![](/images/hist/thompson-ritchie.jpg) Ken Thompson and Dennis Ritchie at the PDP-11
+# 💡️ Historical Processors (8–16 bit)
+
+- Compact architectures (accumulator, few registers), similar to *Pulce-16*
+- **DEC PDP-7** (1964, 18-bit) and **PDP-11** (1970, 16-bit)
+    - Minicomputers at Bell Labs (PDP-11: *byte addressing*, hardware `SP`)
+    - First version of **Unix** on PDP-7 (1969)
+    - **C** language (1972) and Unix rewrite on PDP-11
+- **Home computing** (8-bit microprocessors, 16-bit addresses)
+    - **MOS 6502** (1975): Apple II, Commodore 64, NES
+    - **Zilog Z80** (1976, Federico Faggin): ZX Spectrum, MSX, Game Boy
+
+---
+
 ![large](/images/sys/motherboard.svg)
 # ⭐ PC Architecture
 
