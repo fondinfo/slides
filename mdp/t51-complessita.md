@@ -68,8 +68,8 @@ def binary_search(v: list, value, beg, end) -> int:
     - Array in memoria centrale, accesso lento
     - Altre variabili nei registri del processore
 - Attenzione ai costi nascosti in Python
-    - Slicing `vals[1:]` copia la lista: $O(n)$
-    - `x in lista`: $O(n)$ vs `x in set` / `dict`: $O(1)$ in media
+    - Slicing `vals[1:]` copia la lista: costo lineare
+    - `x in lista`: lineare vs `x in set` / `dict`: costante in media
 
 ---
 
@@ -105,13 +105,64 @@ def binary_search(v: list, value, beg, end) -> int:
 # ⭐ Quando $n$ raddoppia?
 
 - Intuizione pratica della crescita del tempo di calcolo:
-    - **$O(1)$** (costante): tempo invariato
-    - **$O(\log_2 n)$**: +1 passo
-    - **$O(n)$** (lineare): tempo $\times 2$
-    - **$O(n \log_2 n)$**: poco più di $\times 2$
-    - **$O(n^2)$** (quadratico): tempo $\times 4$
-    - **$O(2^n)$** (esponenziale): $\times 2$ per *ogni singolo elemento* aggiunto!
+    - **Costante** ($1$): tempo invariato
+    - **Logaritmico** ($\log_2 n$): +1 passo
+    - **Lineare** ($n$): tempo $\times 2$
+    - **Sovra-lineare** ($n \log_2 n$): poco più di $\times 2$
+    - **Quadratico** ($n^2$): tempo $\times 4$
+    - **Esponenziale** ($2^n$): $\times 2$ per *ogni singolo elemento* aggiunto!
 - Es. $n = 1\,000\,000$: ricerca lineare $1\,000\,000$ passi vs binaria $20$ passi
+
+---
+
+# 🔬 Def. formale di complessità
+
+- Una funzione $f(n)$ ha *ordine* $O(g(n))$ sse:
+    - `$\exists c>0, m>0 : \forall n > m, |f(n)| \leq c|g(n)|$`
+- Un algoritmo ha una *complessità* $O(g(n))$ sse:
+    - $t(n)$ ha ordine $O(g(n))$
+    - $t(n)$: tempo di calcolo dell'algoritmo <br> con ogni istanza*✶* di dimensione $n$
+- La “complessità” è dunque determinata dal *caso peggiore*
+    - Si possono studiare anche la “complessità di *caso medio*” <br> e la “complessità di *caso migliore*”
+
+>
+
+✶ Istanza: insieme di dati su cui è definito il problema
+
+---
+
+![](/images/comp/orders.svg)
+# 🔬 Analisi asintotica
+
+- Per $n$ abbastanza grande, a meno di una costante moltiplicativa, $f(n)$ non supera in modulo $g(n)$
+- Comportamento dell'algoritmo al limite, per dimensione delle istanze tendente all'infinito
+- Es. $n$ = 1'000'000
+    - Ricerca lineare: 1'000'000 cicli
+    - Ricerca binaria: 20 cicli
+
+---
+
+# 🔬 Complessità intrinseca
+
+- Limite inferiore di complessità di un problema
+- Una funzione $f(n)$ è $\Omega(g(n))$ sse
+    - `$\exists c>0, m>0 : \forall n > m, |f(n)| ≥ c|g(n)|$`
+- Un problema ha una *delimitazione inferiore* alla complessità $\Omega(g(n))$ sse
+    - Per ogni algoritmo risolutore…
+    - $\exists$ una istanza (caso peggiore)…
+    - per cui il tempo di calcolo $t(n)$ è $\Omega(g(n))$
+
+---
+
+# 🔬 Algoritmo ottimale
+
+- Algoritmo che risolve un problema $P$, con le due seguenti condizioni:
+    - Costo di esecuzione $O(g(n))$
+    - $P$ ha una delimitazione inferiore $\Omega(g(n))$
+- Problema della *ricerca* in liste ordinate
+    - È dimostrato che la complessità intrinseca è **$\log_2(n)$**
+    - ⇒ L'algoritmo della ricerca binaria è ottimale
+- Ma ricerca lineare funziona anche per liste non ordinate!
 
 ---
 
@@ -368,61 +419,6 @@ def merge_sort(v: list, beg, end: int):
 - Accessi sequenziali, buon uso *cache*
 - **Stabile**: preserva l'ordine relativo di elementi con chiave uguale *(come Insertion/Bubble Sort; non Selection/Quick Sort)*
 - Integraz. con Insertion Sort (*Timsort*: Python, Java)
-
----
-
-# Analisi asintotica
-
----
-
-# 🔬 Def. formale di complessità
-
-- Una funzione $f(n)$ ha *ordine* $O(g(n))$ sse:
-    - `$\exists c>0, m>0 : \forall n > m, |f(n)| \leq c|g(n)|$`
-- Un algoritmo ha una *complessità* $O(g(n))$ sse:
-    - $t(n)$ ha ordine $O(g(n))$
-    - $t(n)$: tempo di calcolo dell'algoritmo <br> con ogni istanza*✶* di dimensione $n$
-- La “complessità” è dunque determinata dal *caso peggiore*
-    - Si possono studiare anche la “complessità di *caso medio*” <br> e la “complessità di *caso migliore*”
-
->
-
-✶ Istanza: insieme di dati su cui è definito il problema
-
----
-
-![](/images/comp/orders.svg)
-# 🔬 Analisi asintotica
-
-- Per $n$ abbastanza grande, a meno di una costante moltiplicativa, $f(n)$ non supera in modulo $g(n)$
-- Comportamento dell'algoritmo al limite, per dimensione delle istanze tendente all'infinito
-- Es. $n$ = 1'000'000
-    - Ricerca lineare: 1'000'000 cicli
-    - Ricerca binaria: 20 cicli
-
----
-
-# 🔬 Complessità intrinseca
-
-- Limite inferiore di complessità di un problema
-- Una funzione $f(n)$ è $\Omega(g(n))$ sse
-    - `$\exists c>0, m>0 : \forall n > m, |f(n)| ≥ c|g(n)|$`
-- Un problema ha una *delimitazione inferiore* alla complessità $\Omega(g(n))$ sse
-    - Per ogni algoritmo risolutore…
-    - $\exists$ una istanza (caso peggiore)…
-    - per cui il tempo di calcolo $t(n)$ è $\Omega(g(n))$
-
----
-
-# 🔬 Algoritmo ottimale
-
-- Algoritmo che risolve un problema $P$, con le due seguenti condizioni:
-    - Costo di esecuzione $O(g(n))$
-    - $P$ ha una delimitazione inferiore $\Omega(g(n))$
-- Problema della *ricerca* in liste ordinate
-    - È dimostrato che la complessità intrinseca è **$\log_2(n)$**
-    - ⇒ L'algoritmo della ricerca binaria è ottimale
-- Ma ricerca lineare funziona anche per liste non ordinate!
 
 ---
 
