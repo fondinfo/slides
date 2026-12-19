@@ -154,7 +154,7 @@ def binary_search(v: list, value, beg, end) -> int:
     - Confronto tra ciascun elemento e gli altri
 - Algoritmi di ordinamento *divide et impera*, ricorsivi
     - Complessità $n\log_2(n)$
-    - Complessità instrinseca del problema
+    - Complessità intrinseca del problema
 - Ricordarsi che $\log_a(n) = \frac{\log_b(n)}{\log_b(a)}$, con ${\log_b(a)}$ costante ([dim.](https://it.wikipedia.org/wiki/Logaritmo#Cambiamento_di_base))
     - ⇒ La base del logaritmo non cambia la complessità
 
@@ -445,7 +445,7 @@ def merge_sort(v: list, beg, end: int):
 
 - Sappiamo che *$P \subseteq NP$* <br> (DTM: caso particolare di NTM)
 - **Ma non è dimostrato che $P \neq NP$, né che $P=NP$**
-    - [Millenium Prize Problems](https://en.wikipedia.org/wiki/Millennium_Prize_Problems): 1M$
+    - [Millennium Prize Problems](https://en.wikipedia.org/wiki/Millennium_Prize_Problems): 1M$
     - Se *$P=NP$*, risolvere un rompicapo o verificarlo: stessa classe di complessità
 - *Problemi di classe EXP* : risolti in tempo esponenziale da una DTM
     - Sappiamo che *$NP \subseteq EXP$* <br> (NTM: simulata da DTM in tempo esponenziale)
