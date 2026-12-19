@@ -489,7 +489,8 @@ def merge_sort(v: list, beg, end: int):
 - Esempio: *SAT*
     - Data una formula booleana *PdS*, è soddisfacibile?
     - $\exists$ configurazione di input che dà risultato vero?
+    - *ETH* (*Exponential Time Hypothesis*): congettura che *3-SAT* richieda tempo esponenziale ($2^{\delta n}$, con $\delta > 0$)
 
 >
 
-*ETH* (*Exponential Time Hypothesis*, 1999): congettura che *3-SAT* richieda tempo strettamente esponenziale ($2^{\Omega(n)}$). Nell'ottobre 2026 modelli IA (Anthropic/Claude e OpenAI) hanno proposto algoritmi sub-esponenziali ($2^{o(n)}$) formalizzati in *Lean 4* (in revisione): **non** implica $P = NP$ e le costanti asintotiche restano astronomiche.
+Ott. 2026: modelli IA di Anthropic e OpenAI hanno proposto una possibile soluzione sub-esponenziale per *3-SAT* (in revisione); non implica comunque $P = NP$ (sub-esponenziale ≠ polinomiale).
