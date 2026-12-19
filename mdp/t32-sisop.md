@@ -177,9 +177,10 @@
 - `echo "$message$"` — Mostrare un messaggio
 - `cat $file$` — Mostrare il contenuto di uno o più file (anche per concatenarli)
 - `less $file$` — Mostrare il contenuto di un file, paginato
-    - (Digitare “`:q`” per uscire)
+    - (Digitare “`q`” per uscire)
 - `sort $file$` — Mostrare le righe di un file, ordinate
-- `xdd $file$` — Mostrare il *dump* esadecimale di un file binario
+- `diff $file1$ $file2$` — Confrontare riga per riga due file
+- `xxd $file$` — Mostrare il *dump* esadecimale di un file binario
 
 ---
 
@@ -208,14 +209,14 @@
 - `zip -r $folder$, unzip $file$` — Comprimere e decomprimere un archivio zip
 - `wget $url$` — Scaricare uno o più file da una $url$
 - `sudo …` — Eseguire un comando come amministratore
-- `apt install $package$, apt uninstall $package$` — Installare o disinstallare un pacchetto del sistema
+- `apt install $package$, apt remove $package$` — Installare o disinstallare un pacchetto del sistema
 - `man $command$` — Mostrare il manuale di un comando
 
 ---
 
 # Operatori e composizione di comandi
 
-- `>` — Redirigere stream di output verso un file
+- `>` — Redirigere stream di output verso un file (sovrascrive; `>>` aggiunge in coda)
 - `<` — Redirigere stream di input da un file
 - `|` — Connettere output di un comando con input di un altro
 - `*` — Jolly, qualsiasi sequenza di caratteri all'interno dei nomi di file
