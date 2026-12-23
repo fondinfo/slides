@@ -71,10 +71,10 @@ groceries                    # guess!
 ---
 
 ![](/images/fun/month-list.svg)
+
 # 🧪 Elementi e slice
 
-- Indici *negativi* contano dalla fine
-    - Da `-1` (ultimo) a `-len(s)` (primo)
+- Indici *negativi*: dall'ultimo elemento (`-1`) al primo (`-n`)
 
 ``` py
 months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
