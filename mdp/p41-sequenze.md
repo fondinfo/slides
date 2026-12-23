@@ -89,6 +89,8 @@ spring = months[2:5]       # ["Mar", "Apr", "May"]
 quart1 = months[:3]        # ["Jan", "Feb", "Mar"]
 quart4 = months[-3:]       # ["Oct", "Nov", "Dec"]
 whole_year = months[:]     # Copy of the whole list
+odd_months = months[::2]   # Step 2: ["Jan", "Mar", ...]
+months[0:3] = ["?"] * 3    # Replace a slice, in place
 ```
 
 ---
