@@ -98,7 +98,7 @@ $q_3$         | $q_2$ | $q_1$
 
 >
 
-<https://fondinfo.github.io/play/?c19_fsm.py>
+<https://fondinfo.github.io/play/?more/c19_fsm.py>
 
 ---
 
@@ -177,7 +177,7 @@ $\delta'$        | $a$        | $b$
 
 >
 
-<https://fondinfo.github.io/play/?c19_nfsm.py>
+<https://fondinfo.github.io/play/?more/c19_nfsm.py>
 
 ---
 
@@ -294,7 +294,7 @@ $q_2$ |         |          |          |       |                   |
 
 >
 
-<https://fondinfo.github.io/play/?c19_pda.py>
+<https://fondinfo.github.io/play/?more/c19_pda.py>
 
 ---
 
@@ -375,7 +375,7 @@ $q_2$ |         |          |          |       |                   |
 
 >
 
-<https://fondinfo.github.io/play/?c19_lba.py>
+<https://fondinfo.github.io/play/?more/c19_lba.py>
 
 ---
 

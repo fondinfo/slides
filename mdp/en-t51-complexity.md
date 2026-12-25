@@ -33,7 +33,7 @@ def linear_search(v: list, value, beg, end) -> int:
 
 >
 
-<https://fondinfo.github.io/play/?c20_complexity.py>
+<https://fondinfo.github.io/play/?more/c20_complexity.py>
 
 ---
 
@@ -56,7 +56,7 @@ def binary_search(v: list, value, beg, end) -> int:
 
 >
 
-<https://fondinfo.github.io/play/?c20_complexity.py>
+<https://fondinfo.github.io/play/?more/c20_complexity.py>
 
 ---
 
@@ -204,7 +204,7 @@ def bubble_sort(v: list, beg, end):
 
 >
 
-<https://fondinfo.github.io/play/?c20_complexity.py>
+<https://fondinfo.github.io/play/?more/c20_complexity.py>
 <br>
 <https://visualgo.net/en/sorting?slide=7>
 <br>
@@ -251,7 +251,7 @@ def selection_sort(v: list, beg, end):
 
 >
 
-<https://fondinfo.github.io/play/?c20_complexity.py>
+<https://fondinfo.github.io/play/?more/c20_complexity.py>
 <br>
 <https://visualgo.net/en/sorting?slide=8>
 
@@ -292,7 +292,7 @@ def insertion_sort(v: list, beg, end, mid=1):
 
 >
 
-<https://fondinfo.github.io/play/?c20_complexity.py>
+<https://fondinfo.github.io/play/?more/c20_complexity.py>
 <br>
 <https://visualgo.net/en/sorting?slide=9>
 

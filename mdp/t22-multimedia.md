@@ -139,7 +139,7 @@ with open("redbrick.bmp", "rb") as bmp:
 
 >
 
-<https://fondinfo.github.io/play/?c14_bmp.py>
+<https://fondinfo.github.io/play/?more/c14_bmp.py>
 
 ---
 
@@ -165,7 +165,7 @@ for y, row in enumerate(reversed(image)):
 
 >
 
-<https://fondinfo.github.io/play/?c14_bmp.py>
+<https://fondinfo.github.io/play/?more/c14_bmp.py>
 
 ---
 
