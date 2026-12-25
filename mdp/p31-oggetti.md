@@ -517,7 +517,7 @@ if __name__ == "__main__":
 
 >
 
-<https://fondinfo.github.io/play/?c21_simpletest.py>
+<https://fondinfo.github.io/play/?c06_simpletest.py>
 
 ---
 

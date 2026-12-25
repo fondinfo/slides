@@ -58,7 +58,7 @@ if __name__ == "__main__":
 
 >
 
-<https://fondinfo.github.io/play/?c21_simpletest.py>
+<https://fondinfo.github.io/play/?c06_simpletest.py>
 
 ---
 
@@ -144,7 +144,7 @@ class TurtleTest(TestCase):
 
 >
 
-<https://fondinfo.github.io/play/?c21_bouncetest.py>
+<https://fondinfo.github.io/play/?c07_bouncetest.py>
 
 ---
 
