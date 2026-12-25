@@ -251,7 +251,7 @@ Se ho studiato 180h, in proporzione mi aspetto circa 24
 
 - Usare la funzione `from_polar`
     - Conversione da coordinate polari a cartesiane
-    - <https://fondinfo.github.io/play/?c04_polar.py>
+    - <https://fondinfo.github.io/play/?polar.py>
 - Trovare la posizione di 12 punti attorno all'origine
     - Distanza dall'origine: 100 px
     - Separati di 30° tra loro
@@ -279,7 +279,7 @@ Se ho studiato 180h, in proporzione mi aspetto circa 24
 
 >
 
-<https://fondinfo.github.io/play/?c04_polar.py>
+<https://fondinfo.github.io/play/?polar.py>
 
 ---
 

@@ -370,7 +370,7 @@ g2d.main_loop(tick)
 
 >
 
-<https://fondinfo.github.io/play/?c06_balls.py>
+<https://fondinfo.github.io/play/?c06_ball.py>
 
 ---
 
@@ -394,7 +394,7 @@ balls.append(Ball(80, 40))
 balls.append(Ball(120, 120))
 ```
 
-<https://fondinfo.github.io/play/?c06_balls.py>
+<https://fondinfo.github.io/play/?c06_ball.py>
 
 ---
 
