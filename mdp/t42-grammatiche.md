@@ -193,7 +193,7 @@ verbo := "mangia" | "beve"
 ``` text
 expr := term {( "+" | "-" ) term}
 term := factor {( "*" | "/" ) factor}
-factor := number | "(" expr ")" | "-" term
+factor := "-" factor | "(" expr ")" | identifier | number
 ```
 
 - *Notazione prefissa, o polacca*
@@ -219,6 +219,65 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
     - No prefissi comuni, no ricorsione sinistra
 - **Recursive descent parser**: analisi sintattica molto semplice ed efficiente
     - Basta “spiare” il simbolo di input successivo, per capire con certezza quale produzione applicare
+
+---
+
+# 🥷 Recursive descent parser
+
+- `Tokenizer`: analisi lessicale con `peek()` (spia), `consume(x)` (avanza) ed `end()`
+- Traduzione meccanica da EBNF a funzioni Python (costruendo l'AST `Expr`)
+    - Ripetizioni `{...}` → `while`, alternative `|` → `if / elif`
+
+``` py
+# expr = term {( "+" | "-" ) term}
+def expr(tok: Tokenizer) -> Expr:
+    x = term(tok)
+    while tok.peek() in ("+", "-"):
+        op = tok.peek()
+        tok.consume(op)
+        y = term(tok)
+        x = BinaryOp(op, x, y)
+    return x
+
+# term = factor {( "*" | "/" ) factor}
+def term(tok: Tokenizer) -> Expr:
+    x = factor(tok)
+    while tok.peek() in ("*", "/"):
+        op = tok.peek()
+        tok.consume(op)
+        y = factor(tok)
+        x = BinaryOp(op, x, y)
+    return x
+```
+
+---
+
+# 🥷 Parsing di `factor`
+
+``` py
+# factor = "-" factor | "(" expr ")" | identifier | number
+def factor(tok: Tokenizer) -> Expr:
+    nxt = tok.peek()
+    if nxt == "-":
+        tok.consume("-")
+        x = factor(tok)
+        return UnaryOp("~", x)  # "~" in AST/prefissa per evitare ambiguità
+    elif nxt == "(":
+        tok.consume("(")
+        x = expr(tok)
+        tok.consume(")")
+        return x
+    elif nxt[0].isalpha():
+        tok.consume(nxt)
+        return Var(nxt)
+    else:
+        tok.consume(nxt)
+        return Num(float(nxt))
+```
+
+>
+
+<https://fondinfo.github.io/play/?more/c18_infix.py>
 
 ---
 

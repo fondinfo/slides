@@ -390,6 +390,26 @@ let world: &str = &s[6..11];
 
 ---
 
+# Strings and chars
+
+- Strings are UTF-8 encoded: indexing `s[i]` is **not** allowed
+- Iterate over Unicode scalar values with `.chars()`
+    - Collect into `Vec<char>` when index access is needed
+    - Build strings with `String::new()`, `.push(c)`, `.push_str(&s)`
+    - Useful `char` methods: `.is_ascii_lowercase()`, `.to_ascii_lowercase()`, `c as u8`
+
+``` rs
+let s = String::from("Hello!");
+let chars: Vec<char> = s.chars().collect();
+for c in s.chars() {
+    if c.is_ascii_lowercase() {
+        print!("{} ({}) ", c, c as u8);
+    }
+}
+```
+
+---
+
 # Pattern matching
 
 - Value destructuring, for tuples and structs
@@ -509,10 +529,55 @@ fn main() {
 
 ---
 
+# Vec and iterators
+
+- Three ways to iterate over a `Vec<T>`
+    - `.iter()` borrows `&T` (keeps `v` usable)
+    - `.iter_mut()` borrows `&mut T` (modify elements in place)
+    - `.into_iter()` moves `T` (consumes `v`)
+- Handy methods on slices and `Vec`
+    - `.enumerate()`, `.windows(2)`, `.contains(&x)`
+    - `.retain(|x| ...)` — filter a `Vec` in place
+    - `.sort()`, `.sort_by(|a, b| a.total_cmp(b))` *(for `f64`)*
+
+``` rs
+let mut v = vec![3.0_f64, 1.0, 4.0, 2.0];
+v.retain(|&x| x >= 2.0);                 // [3.0, 4.0, 2.0]
+v.sort_by(|a, b| a.total_cmp(b));        // [2.0, 3.0, 4.0]
+for w in v.windows(2) {                  // [2.0, 3.0], [3.0, 4.0]
+    println!("{} -> {}", w[0], w[1]);
+}
+```
+
+---
+
+# HashMap and HashSet
+
+- Associative collections in `std::collections`
+    - `HashMap<K, V>`: key-value map; `.entry(k).or_insert(v)` for counting/updating
+    - `HashSet<T>`: set of unique values; `.insert(x)`, `.contains(&x)`
+
+``` rs
+use std::collections::{HashMap, HashSet};
+
+let mut counts: HashMap<char, usize> = HashMap::new();
+for c in "banana".chars() {
+    *counts.entry(c).or_insert(0) += 1;
+}
+for (k, v) in &counts {
+    println!("{}: {}", k, v);
+}
+
+let unique: HashSet<char> = "banana".chars().collect();
+println!("unique chars: {}", unique.len());  // 3
+```
+
+---
+
 # Console input
 
 ``` rs
-use std::io::stdin;
+use std::io::{stdin, BufRead};
 
 fn input(msg: String) -> String {
     println!("{}", msg);
@@ -548,7 +613,7 @@ let turbo_parsed = "10".parse::<i32>().unwrap();
 - Splitting & joining
     - `split` method (given a separator char)
     - Otherwise, `split_whitespace` or `lines`
-    - `connect` or `join`, to concatenate a `Vec<String>`
+    - `join`, to concatenate a `Vec<String>` (or `&[&str]`)
 
 ---
 
@@ -1026,6 +1091,30 @@ fn main() {
 
 - *Exercise* : make the enum variants struct-like, with a named field
 - *Exercise* : change `String` to `&str`
+
+---
+
+# Derive and recursive types
+
+- `#[derive(...)]` auto-implements common traits (similar to Haskell `deriving`)
+    - `Debug` (for `{:?}`), `Clone`, `Copy`, `PartialEq`, `Eq`
+- Recursive `enum` types need indirection on the heap (`Vec<Self>` or `Box<Self>`)
+    - Otherwise the compiler cannot know the type's size at compile time
+
+``` rs
+#[derive(Debug, Clone, PartialEq)]
+enum Nested<T> {
+    Val(T),
+    Lst(Vec<Nested<T>>),
+}
+
+fn nested_sum(n: &Nested<i32>) -> i32 {
+    match n {
+        Nested::Val(v) => *v,
+        Nested::Lst(xs) => xs.iter().map(nested_sum).sum(),
+    }
+}
+```
 
 ---
 

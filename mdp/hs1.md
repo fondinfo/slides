@@ -53,10 +53,10 @@
 # Side effects
 
 - Modifications of objects passed as parameters or global variables, I/O operations…
-- Nullify **referential trasparency**
-    - Impossible to simplify, sustituting a call to f. with its return value (e.g., if I/O ops are present)
-- Make f. **non-idempotent**
-    - Called repeatedly, with the same params, returns different results
+- Nullify **referential transparency**
+    - Impossible to simplify, substituting a call to f. with its return value (e.g., if I/O ops are present)
+- Break **purity / CS idempotence**
+    - Called repeatedly with the same params, may alter state and return different results
 - → Mathematical proofs are difficult
     - `z = f(sqrt(2), sqrt(2))`
     - `s = sqrt(2)` <br> `z = f(s, s)`
@@ -1421,7 +1421,7 @@ while (v := float(input("val? "))) >= 0:  # sentinel
 
 ---
 
-# 🥷 Thrutiness value
+# 🥷 Truthiness value
 
 - Each object can be cast to `bool`
 - *Falsy* constants and numbers
@@ -1785,7 +1785,7 @@ ghci> read "(3, 'a')" :: (Int, Char)
     - They can be *enumerated* and used in list *ranges*
     - Its types define `succ` and `pred` f.s
     - Types include: <br> `Bool, Char, Ordering, Int, Integer, Float, Double…`
-    - `fromEnum`: value → index, `toEnum`: index → value (exp. Unicode)
+    - `fromEnum`: value → index, `toEnum`: index → value *(esp. Unicode code points)*
 
 ```haskell
 ghci> ['a'..'e']
@@ -1796,6 +1796,8 @@ ghci> succ 'B'
 'C'
 ghci> fromEnum 'a'
 97
+ghci> toEnum 97 :: Char
+'a'
 ```
 
 ---

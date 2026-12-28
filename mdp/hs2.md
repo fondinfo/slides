@@ -1259,7 +1259,7 @@ takeWhileInc p = foldr (\x acc -> if p x then x:acc else [x]) []
 
 ---
 
-# 🥷 Scans
+# Scans
 
 - `scanl` and `scanr` are like `foldl` and `foldr`
     - Only they report all the intermediate accumulator states in a list
@@ -1280,7 +1280,7 @@ ghci> scanl (flip (:)) [] [3,2,1]
 
 ---
 
-# 🥷 Example of scans
+# Example of scans
 
 - How many elements does it take for the sum of the roots of all natural numbers to exceed 1000?
     - Roots of all natural numbers: `map sqrt [1..]`

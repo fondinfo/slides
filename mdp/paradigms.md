@@ -37,6 +37,21 @@
 
 ---
 
+# Why these languages for data analysis?
+
+- **Haskell** *(pure functional)*
+    - Immutability, laziness, `map / filter / fold`
+    - ⇒ The computational model behind **MapReduce**, **Spark RDDs**, and parallel data pipelines
+- **Rust** *(modern systems, memory-safe)*
+    - Zero-cost abstractions, contiguous memory, no GC, fearless concurrency
+    - ⇒ Powers today's fast Python data stack (**Polars**, **Arrow/DataFusion**, **Pydantic v2**, **HF tokenizers**)
+- **Python & NumPy** *(vectorized / array-oriented)*
+    - Expressive high-level glue over compiled numerical engines
+- **Formal grammars & parsing**
+    - Rigorous handling of text, semi-structured data, query languages, and DSLs
+
+---
+
 # Texts and material
 
 - **Slides**
@@ -51,15 +66,17 @@
 
 # Exam
 
-- ① **Haskell test** : ~ 1h½, 15 pts
+- ① **1st programming test (Haskell)** : ~ 1h½–2h, 15 pts
+    - 5 exercises in Haskell
     - During the lessons period w/ bonus, or in exam sessions
-- ② **Rust test** : ~ 1h½, 15 pts
+- ② **2nd programming test (Rust & Python)** : ~ 1h½–2h, 15 pts
+    - 3 exercises in Rust + 2 exercises in Python (parsing & data analysis)
     - During the lessons period w/ bonus, or in exam sessions
 - ③ *Participation*, optional : ~ 2 pts
     - Active and continuous participation <br> into lab activities and classes <br> during the lessons period
-- ④ *Project*, optional : ~ 2pts
+- ④ *Project*, optional : ~ 2 pts
     - On data analysis and arguments related to the course
-    - Can be devoloped in tandem with another student
+    - Can be developed in tandem with another student
     - To be presented to the class, during the lessons period
 
 ---
@@ -368,8 +385,8 @@ Some examples… are C#, Go, Java, Ruby, and Swift.
 
 - Program: calculating the result of a *function*
     - Each value in domain → unique value in codomain
-    - No side effects, referential integrity
-    - Idempotence
+    - No side effects, referential transparency
+    - Purity / determinism *(CS idempotence: same input → same output, no state change)*
 - Variable: name for an *immutable* value
     - No re-assignment instructions
 - Techniques

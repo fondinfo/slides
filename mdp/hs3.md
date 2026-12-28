@@ -392,9 +392,9 @@ randint range gen = (constrain range gen, xorshift gen)
 - It returns a random value and a new random generator
     - `Rng`: acts as sources of randomness
     - `Int`: type of random values, in a range
-- Why does `random` also return a new generator?
-    - *Idempotence*: calling a function twice ...
-    - With the same params → Produces the same result
+- Why does `randint` also return a new generator?
+    - *Purity (CS idempotence)*: calling a pure function twice ...
+    - With the same params → Always produces the same result
 
 ``` hs
 ghci> randint (1,6) 4242
@@ -445,6 +445,25 @@ shuffle vals gen = (shuffled, nxt) where
 ghci> take 5 $ randints (1,10) 42
 [3,5,6,9,7]
 ```
+
+---
+
+# Xorshift utilities
+
+- Helper module `Xorshift.hs` provided for lab & exams
+    - `getRng :: IO Rng` — seed from current time (call once in `main`)
+    - `randint :: (Int, Int) -> Rng -> (Int, Rng)` — single random `Int`
+    - `randints :: (Int, Int) -> Rng -> [Int]` — infinite random stream
+    - `choice :: [a] -> Rng -> (a, Rng)` — random element from a list
+    - `shuffle :: [a] -> Rng -> ([a], Rng)` — random permutation
+    - `split :: Eq a => a -> [a] -> [[a]]` — split list/string on separator (e.g. `','`)
+    - `chunksOf :: Int -> [a] -> [[a]]` — group into fixed-size chunks
+    - `takeWhileInc :: (a -> Bool) -> [a] -> [a]` — inclusive `takeWhile`
+
+>
+
+<https://github.com/tomamic/paradigmi/blob/master/haskell/Xorshift.hs>
+
 ---
 
 # Exercise
@@ -666,7 +685,7 @@ main = print $ sumNested vals  -- i/o action…
     - Result based only on the params
 - But, I/O ops require side effects and changing some state
     - Executed twice with same params: different results
-    - No idempotence, no referential integrity
+    - No purity (CS idempotence), no referential transparency
 - The *impure* part of Haskell does all the dirty work
     - Like talking to the keyboard and the screen
 
@@ -948,6 +967,30 @@ main = do
     gen <- getRng
     interact $ process gen
 ```
+
+---
+
+# Stateful interaction with scanl
+
+- Many interactive tasks keep an evolving *state* across input lines
+- Model a pure transition `step :: State -> String -> State`
+- Use `scanl` on `lines` (and `takeWhile` to stop), inside `interact`
+
+``` hs
+-- Running sum of numbers, stopping on an empty line
+step :: Int -> String -> Int
+step total line = total + read line
+
+process :: String -> String
+process = unlines . map show . tail
+        . scanl step 0 . takeWhile (not . null) . lines
+
+main = interact process
+```
+
+>
+
+Same pattern for interactive walkers: `scanl move initialWalker . takeWhile (/= "x") . lines`
 
 ---
 
@@ -1446,133 +1489,5 @@ class Arena:  # ...
     def tick(self):
         for a in self._actors:
             a.move()
-```
-
----
-
-# System.Random
-
-- The `System.Random` module has all needed f.s, including `random`
-
-``` cmd
-sudo apt install cabal-install
-cabal update
-cabal install --lib random
-```
-
-``` hs
-ghci> import System.Random
-ghci> :t random
-random :: (Random a, RandomGen g) => g -> (a, g)
-```
-
-- It takes a random generator
-- It returns a random value and a new random generator
-    - `RandomGen`: types acting as sources of randomness
-    - `Random`: types representing random values
-
----
-
-# Rnd generators
-
-- `mkStdGen` f., to manually make a random generator
-    - `StdGen`: instance of `RandomGen`
-
-``` hs
-ghci> :t mkStdGen
-mkStdGen :: Int -> StdGen
-ghci> random (mkStdGen 100) :: (Int, StdGen)
-(-1352021624,651872571 1655838864)
-ghci> random (mkStdGen 100) :: (Int, StdGen)
-(-1352021624,651872571 1655838864)
-```
-
-- Why does `random` also return a new generator?
-    - *Idempotence*: calling a function twice ...
-    - With the same params → Produces the same result
-
----
-
-# Tossing a coin
-
-- Represent a coin with a simple `Bool`: `True` is tails, `False` is heads
-- Call `random` with a generator, get a coin and a new generator
-
-``` hs
-threeCoins :: StdGen -> (Bool, Bool, Bool)
-threeCoins gen =
-    let (firstCoin, newGen) = random gen
-        (secondCoin, newGen') = random newGen
-        (thirdCoin, newGen'') = random newGen'
-    in  (firstCoin, secondCoin, thirdCoin)
-```
-
-``` hs
-ghci> threeCoins (mkStdGen 21)
-(True,True,True)
-ghci> threeCoins (mkStdGen 943)
-(True,False,True)
-```
-
----
-
-# Multiple random values
-
-- `randoms` f. takes a generator and returns an infinite sequence of values
-- Doesn't give the new random generator back
-
-``` hs
-randoms' :: (RandomGen g, Random a) => g -> [a]
-randoms' gen = let (value, newGen) = random gen
-              in value:randoms' newGen
-```
-
-``` hs
-ghci> take 5 $ randoms (mkStdGen 11) :: [Int]
-[-1807975507,545074951,-1015194702,-1622477312,-502893664]
-ghci> take 5 $ randoms (mkStdGen 11) :: [Bool]
-[True,True,True,True,False]
-```
-
----
-
-![](/images/algo/dice.png)
-# Random in a range
-
-- `randomR`: single random value within a defined range
-
-``` hs
-ghci> randomR (1,6) (mkStdGen 123456)
-(4,645041272 40692)
-ghci> randomR (1,6) (mkStdGen 654321)
-(6,412237752 40692)
-```
-
-- `randomRs`: stream of random values within a defined range
-
-``` hs
-ghci> take 10 $ randomRs ('a','z') (mkStdGen 3) :: [Char]
-"ndkxbvmomg"
-```
-
----
-
-# Getting a rnd generator
-
-- `getStdGen`, get the global rnd generator (`:: IO StdGen`)
-    - Performed twice: get same generator
-- `newStdGen`, get a new generator, update the global one
-
-``` hs
-import System.Random (getStdGen, randomRs)
-
-main = do
-    gen <- getStdGen
-    putStr $ take 20 (randomRs ('a','z') gen)
-
-$ runhaskell random_string.hs
-pybphhzzhuepknbykxhe
-$ runhaskell random_string.hs
-eiqgcxykivpudlsvvjpg
 ```
 

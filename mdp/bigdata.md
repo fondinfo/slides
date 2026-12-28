@@ -640,3 +640,24 @@ print(document_length)
 
 - May cause the driver to run out of memory
 - To inspect large RDDs, use `take`
+
+---
+
+# Beyond Spark: modern data engines
+
+- Same core ideas — *immutability*, *lazy evaluation*, *vectorized & parallel execution* — now scale even on a single machine
+- **Polars** *(written in Rust)*
+    - Declarative DataFrame API with `LazyFrame` query optimization
+    - Multi-threaded execution outside Python's GIL, zero-copy Arrow memory
+- **DuckDB** *(written in C++)*
+    - In-process columnar analytical SQL engine (*"the SQLite of OLAP"*)
+    - Queries CSV, Parquet, NumPy, Pandas/Polars directly with no server
+
+``` py
+import polars as pl
+q = (pl.scan_csv("movies.csv")              # lazy!
+       .filter(pl.col("rating") >= 8.5)
+       .group_by("certificate")
+       .agg(pl.len(), pl.col("rating").mean()))
+print(q.collect())                          # optimized & parallel
+```
