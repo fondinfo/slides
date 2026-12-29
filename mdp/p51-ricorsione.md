@@ -16,8 +16,10 @@
 
 ---
 
-`$$\begin{cases}0! = 1 \\ n! = n · (n-1)!, n>0\end{cases}$$` ![](/images/fun/stack.svg)
+![](/images/fun/stack.svg)
 # ⭐ Fattoriale, ricorsione
+
+`$$\begin{cases}0! = 1 \\ n! = n · (n-1)!, n>0\end{cases}$$` 
 
 ``` py
 def factorial(n: int) -> int:
