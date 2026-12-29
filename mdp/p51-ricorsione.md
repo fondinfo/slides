@@ -4,10 +4,15 @@
 
 ---
 
+![](/images/fun/recursive-fun.svg)
 # 💡️ Programmazione ricorsiva
 
-- Molti linguaggi consentono a una funzione (o procedura) di chiamare se stessa: **ricorsione**
-- Come una *matrioska*: all'interno si ritrova un'istanza più semplice dello stesso problema
+- Molti linguaggi supportano la **ricorsione**
+	- Consentono a una funzione (o procedura) di chiamare se stessa
+- Come una *matrioska*
+	- All'interno si ritrova un'istanza più semplice dello stesso problema
+- A ogni invocazione di una funzione, viene creato nello **stack** un nuovo record
+	- **Contesto locale** alla particolare attivazione della funzione stessa
 
 ---
 
@@ -23,8 +28,6 @@ def factorial(n: int) -> int:
     return result
 ```
 
-- A ogni invocazione di una funzione, viene creato nello **stack** un nuovo record
-- **Contesto locale** alla particolare attivazione della funzione stessa
 - Eseguire passo-passo con il debugger di *Thonny*
 
 >
@@ -113,8 +116,6 @@ def fibonacci(n: int) -> int:
 ```
 
 ![](/images/fun/fib-calls.svg)
-
-- I rami si sovrappongono e ricalcolano più volte gli stessi sottoproblemi
 
 >
 
@@ -398,19 +399,26 @@ site = {
 }
 ```
 
----
-
-# 🧪 Esempio - Conteggio pagine
+***
 
 ``` py
+
+
+
 def count_pages(node: dict) -> int:
     count = 1  # the node itself
-    for child in node.get("children", []):  # leaf without the key
+    # leaf: without the `children` key
+    for child in node.get("children", []):
         count += count_pages(child)
     return count
 
 print(count_pages(site))                 # 5
 print(count_pages(site["children"][0]))  # 3
+
+
+
+
+
 ```
 
 ---
