@@ -6,10 +6,8 @@
 
 # 💡️ Programmazione ricorsiva
 
-- Molti linguaggi consentono a una funzione (o procedura) di chiamare se stessa
-- Chiamata ricorsiva, diretta o indiretta
-
-![](/images/fun/recursion.svg)
+- Molti linguaggi consentono a una funzione (o procedura) di chiamare se stessa: **ricorsione**
+- Come una *matrioska*: all'interno si ritrova un'istanza più semplice dello stesso problema
 
 ---
 
@@ -23,12 +21,11 @@ def factorial(n: int) -> int:
     else:
         result = n * factorial(n - 1)
     return result
-
 ```
 
 - A ogni invocazione di una funzione, viene creato nello **stack** un nuovo record
 - **Contesto locale** alla particolare attivazione della funzione stessa
-- Eseguire con il debugger di *Thonny*
+- Eseguire passo-passo con il debugger di *Thonny*
 
 >
 
@@ -46,6 +43,102 @@ def factorial(n: int) -> int:
 - Così, si risolvono problemi via via più piccoli
     - Ci si avvicina sempre più al caso base
     - Ricorsione termina
+
+---
+
+# 🧪 Sequenza ordinata (head/tail)
+
+- Schema classico *testa/coda* su liste e stringhe: logica chiara, senza indici
+
+``` py
+def is_sorted(vals: list[int]) -> bool:
+    if len(vals) <= 1:
+        return True
+    head, tail = vals[0], vals[1:]
+    return head <= tail[0] and is_sorted(tail)
+```
+
+- Lo *slicing* (`vals[1:]`) copia però gli elementi rimanenti a ogni chiamata
+- Su sequenze lunghe: passare un **indice** di partenza (senza copie)
+
+``` py
+def is_sorted_idx(vals: list[int], i: int = 0) -> bool:
+    if i >= len(vals) - 1:
+        return True
+    return vals[i] <= vals[i + 1] and is_sorted_idx(vals, i + 1)
+```
+
+>
+
+<https://fondinfo.github.io/play/?c11_sorted.py>
+
+---
+
+# 🧪 Area contigua
+
+- Ricorsione *ramificata*: esplora più direzioni senza gestire manualmente una pila
+- Trovare un'area contigua e omogenea in una matrice
+
+``` py
+def find_area(board, x, y, val, area=None):
+    if area is None:
+        area = set()
+    h, w = len(board), len(board[0])
+    if 0<=x<w and 0<=y<h and board[y][x] == val and (x, y) not in area:
+        area.add((x, y))  # area is a set of points
+        for dx, dy in ((1, 0), (0, 1), (-1, 0), (0, -1)):
+            find_area(board, x + dx, y + dy, val, area)
+    return area
+```
+
+>
+
+<https://fondinfo.github.io/play/?c11_findarea.py>
+
+---
+
+# 🧪 I conigli di Fibonacci
+
+![large](/images/fun/fib-rabbits.png)
+
+---
+
+# 🧪 Fibonacci, ricorsione
+
+``` py
+def fibonacci(n: int) -> int:
+    if n <= 1:
+        return n
+    return fibonacci(n-1) + fibonacci(n-2)
+```
+
+![](/images/fun/fib-calls.svg)
+
+- I rami si sovrappongono e ricalcolano più volte gli stessi sottoproblemi
+
+>
+
+<https://fondinfo.github.io/play/?c11_fibonacci.py>
+
+---
+
+# 🧪 Fibonacci, memoization
+
+- Memorizzare i risultati già calcolati (*memoization* → programmazione dinamica)
+
+``` py
+from functools import lru_cache
+
+@lru_cache()  # function decoration
+def fibonacci(n: int) -> int:
+    if n <= 1:
+        return n
+    return fibonacci(n-1) + fibonacci(n-2)
+```
+
+>
+
+<https://fondinfo.github.io/play/?c11_fibonacci.py>
 
 ---
 
@@ -77,121 +170,15 @@ Ai primordi (Fortran 66 ecc.) solo allocazione statica <br> Spazio fisso e unico
 
 ---
 
-# 🔬 Visibilità di una variabile
+# 🔬 Visibilità e ricorsione indiretta
 
-- Insieme di istruzioni da cui è accessibile
-    - *Ciclo di vita*: esistenza in memoria della var (etichetta)
-    - I valori (oggetti) in Python sono tutti gestiti dinamicamente
-- Visibilità **globale**
-    - Variabili fuori da ogni funzione - *Meglio evitare!*
-    - Allocazione *statica* in alcuni linguaggi
-- Visibilità **locale** alla funzione
-    - Variabili locali e parametri
-    - Allocazione *automatica* di spazio in *stack* a ogni attivazione della funzione (possibile la ricorsione)
-- Visibilità locale al blocco (es. `if`): non in Python!
+- Visibilità **globale**: variabili fuori da ogni funzione (*meglio evitare!*)
+- Visibilità **locale** alla funzione: parametri e variabili locali
+    - Allocazione *automatica* nello *stack* a ogni attivazione (rende possibile la ricorsione)
+    - Visibilità locale al blocco (es. `if`): non in Python!
+- Chiamata ricorsiva **diretta** (`f → f`) o **indiretta** (`f → g → f`)
 
----
-
-# 🧪 I conigli di Fibonacci
-
-![large](/images/fun/fib-rabbits.png)
-
----
-
-# 🧪 Fibonacci, ricorsione
-
-``` py
-def fibonacci(n: int) -> int:
-    if n <= 1:
-        return n
-    return fibonacci(n-1) + fibonacci(n-2)
-```
-
-![](/images/fun/fib-calls.svg)
-
->
-
-<https://fondinfo.github.io/play/?c11_fibonacci.py>
-
----
-
-# 🧪 Fibonacci, memoization
-
-``` py
-def fibonacci(n: int, _cache=[0, 1]) -> int:
-    if n < len(_cache):
-        return _cache[n]
-    result = fibonacci(n - 1) + fibonacci(n - 2)
-    _cache.append(result)
-    return result
-```
-
-``` py
-from functools import lru_cache
-@lru_cache()  # function decoration
-def fibonacci(n: int) -> int:
-    if n <= 1:
-        return n
-    return fibonacci(n-1) + fibonacci(n-2)
-```
----
-
-# 🧪 Fibonacci, iterazione
-
-``` py
-def fibonacci(n: int) -> int:
-    val, nxt = 0, 1
-
-    for i in range(n):
-        val, nxt = nxt, val + nxt
-
-    return val
-```
-
->
-
-<https://fondinfo.github.io/play/?c11_fibonacci.py>
-
----
-
-# 🧪 Ricorsione su sequenze
-
-- Ricorsione: scorrere una lista o stringa riducendo il problema a ogni passo
-    - Creare una *slice* (`vals[1:]`) copia tutti gli elementi rimanenti
-    - ⇒ Inefficiente per sequenze lunghe
-    - Alternativa: passare un **indice** di *inizio*, senza copiare dati
-
-``` py
-def total(vals: list[int], start: int = 0) -> int:
-    if start >= len(vals):
-        return 0
-    return vals[start] + total(vals, start + 1)
-```
-
-- Talvolta, servono due indici: *inizio* e *fine*
-    - P.es.: palindromo, ricerca binaria…
-
----
-
-# 🧪 Area contigua
-
-- Trovare un'area contigua e omogenea in una matrice
-
-``` py
-def find_area(board, x, y, val, area=None):
-    if area is None:
-        area = set()
-    h, w = len(board), len(board[0])
-    if 0<=x<w and 0<=y<h and board[y][x] == val and (x, y) not in area:
-        area.add((x, y))  # area is a set of points
-        for dx, dy in ((1, 0), (0, 1), (-1, 0), (0, -1)):
-            find_area(board, x + dx, y + dy, val, area)
-    return area
-```
-
->
-
-<https://fondinfo.github.io/play/?c11_findarea.py>
+![](/images/fun/recursion.svg)
 
 ---
 
@@ -257,7 +244,7 @@ def flatten(tree) -> list:
     return flatten(tree.left) + [tree.data] + flatten(tree.right)
 ```
 
-- Albero ordinato come `set`, *senza ripetizioni*
+- Albero ordinato come `set`, *senza ripetizioni* (`flatten` = visita *inorder*)
 
 ---
 
@@ -284,35 +271,75 @@ print(contains(t, 4))
 print(contains(t, 5))
 ```
 
+>
+
+<https://fondinfo.github.io/play/?c12_bintree.py>
+
 ---
 
 ![](/images/sys/file-system.svg)
 # Documenti e cartelle
 
-- Albero che rappresenti una gerarchia di documenti
-- Nodo dell'albero
-    - Un `Document` (*foglia*)
-    - Oppure un `Folder`, con vari nodi figlio
+- Albero con nodi polimorfi aderenti a un'interfaccia comune (`Node`)
+    - `Document` (*foglia* → caso base di `size`)
+    - `Folder` (*contenitore* → passo ricorsivo sui `_subnodes`)
 
 ``` py
 class Node:
-    pass
+    def size(self) -> int:
+        raise NotImplementedError("Abstract method")
 class Document(Node):
     def __init__(self, name: str, text: str):
-        self._name = name
-        self._text = text
+        self._name, self._text = name, text
+    def size(self) -> int:
+        return len(self._text)
 class Folder(Node):
     def __init__(self, name: str, subnodes: list[Node]):
-        self._name = name
-        self._subnodes = subnodes
+        self._name, self._subnodes = name, subnodes
+    def size(self) -> int:
+        return sum(n.size() for n in self._subnodes)
 ```
+
+>
+
+<https://fondinfo.github.io/play/?c12_folders.py>
+
+---
+
+![](/images/comp/expression.svg)
+# Espressioni come alberi
+
+- Gerarchia polimorfa `Expr` con metodo `eval(ctx)` (`Num`, `Var`, `UnaryOp`, `BinaryOp`)
+
+``` py
+from operator import add, sub, mul, truediv, neg
+ops = {"+": add, "-": sub, "*": mul, "/": truediv, "~": neg}
+
+class Expr:
+    def eval(self, ctx: dict[str, float] = {}) -> float:
+        raise NotImplementedError("Abstract method")
+
+class BinaryOp(Expr):
+    def __init__(self, op: str, x: Expr, y: Expr):
+        self._op, self._x, self._y = op, x, y
+    def eval(self, ctx={}):
+        return ops[self._op](self._x.eval(ctx), self._y.eval(ctx))
+
+class Num(Expr):
+    def __init__(self, val: float): self._val = val
+    def eval(self, ctx={}): return self._val
+```
+
+>
+
+<https://fondinfo.github.io/play/?expr.py>
 
 ---
 
 ![](/images/comp/list-tree.svg)
 # Liste annidate
 
-- Casi semplici di alberi : liste annidate
+- Casi semplici di alberi: liste annidate
 
 ``` py
 type T = int | list[T]
@@ -330,6 +357,10 @@ tree = [[1, 2, [3, 4], [5]], 6]
 print(count_tree(tree))
 ```
 
+>
+
+<https://fondinfo.github.io/play/?c12_nested.py>
+
 ---
 
 # 💡️ Alberi di dizionari
@@ -337,7 +368,7 @@ print(count_tree(tree))
 - Come `Folder`, ma i dati stanno in un `dict`
     - Struttura tipica dei dati *JSON* (web, configurazioni)
 - Nodo: dizionario con chiavi note
-    - P.es. `node["children"]` invece di `node._children`
+    - P.es. `node["children"]` invece di `node._subnodes`
     - Le chiavi sono sempre stringhe
     - Alcune possono mancare, metodo `get` con default
 - I figli sono in una *lista* di nodi dello stesso tipo
@@ -406,12 +437,12 @@ print(json.dumps(site, indent=2))   # dict → str, formatted
 
 ---
 
-# Ricorsione, palindromo
+# Stringhe palindrome
 
 - *Palindromo*: testo che rimane uguale se letto al contrario
 - Scrivere una funzione ricorsiva per riconoscere i palindromi
-    - Parametro: testo da controllare
-    - Risultato: `bool`
+    - Parametro: testo da controllare → Risultato: `bool`
+- Come secondo passo: variante con **due indici** (`i`, `j` con valori predefiniti) per evitare slice ripetute
 
 >
 
@@ -420,6 +451,16 @@ Stringa palindroma: se ha lunghezza 0 o 1, oppure...
 Prima lettera == ultima lettera e...
 <br>
 Stringa rimanente (senza prima e ultima lettera) palindroma
+
+---
+
+# Conversione in binario
+
+- Funzione ricorsiva `to_binary(n: int) -> str`
+    - Converte un intero $n \ge 0$ nella sua rappresentazione binaria (`'0'` e `'1'`)
+- Caso base: se $n < 2$, restituisce `str(n)`
+- Passo ricorsivo: converte `n // 2` e accoda `str(n % 2)`
+    - Le cifre risultano già nell'ordine corretto, al ritorno dalla ricorsione
 
 ---
 
@@ -434,7 +475,7 @@ Stringa rimanente (senza prima e ultima lettera) palindroma
 - Come miglioria, permettere all'utente di scegliere il *livello di dettaglio* (profondità della ricorsione), per colorare...
     - Liv. `0`: niente
     - Liv. `1`: solo `1` riquadro
-    - Liv. `2`: `1` riquadro grande e `3` più? piccoli
+    - Liv. `2`: `1` riquadro grande e `3` più piccoli
     - Liv. `3`: `1+3+9` riquadri, ecc.
 
 ---
@@ -469,6 +510,17 @@ Provare a usare sia l'iterazione che la ricorsione
 Euclide: MCD(a, b) = a, se b = 0;
 <br>
 MCD(a, b) = MCD(b, a mod b), se b > 0
+
+---
+
+# Fibonacci: cache, coppia e iterazione
+
+- **Con cache manuale**: lista `cache = [0, 1]` senza `@lru_cache`
+    - Se `n < len(cache)` restituisce `cache[n]`, altrimenti calcola, accoda e restituisce
+- **Con coppia di valori**: funzione ricorsiva che restituisce `(f(n), f(n + 1))`
+    - Caso base `n == 0` → `(0, 1)`; per `n > 0` basta una sola chiamata ricorsiva su `n - 1`
+- **Versione iterativa**: usare solo **due variabili** (senza liste) per aggiornare la coppia a ogni iterazione
+    - Confrontare chiarezza, uso di memoria (stack/cache) e riuso dei risultati
 
 ---
 
@@ -540,99 +592,32 @@ spostare ancora gli altri N-1 dischi.
 
 ---
 
-# Notazione polacca
-
-- Leggere una riga di testo in una stringa
-- Scrivere una funzione che valuti la stringa come una espressione, nella forma:
-    - `"+ 2 7"` (=9)
-- Gli operandi possono essere a loro volta espressioni:
-    - `"+ * 3 4 15"` (=27)
-- Scrivere una seconda funzione che trasformi l'espressione nell'abituale notazione infissa:
-    - `"((3 * 4) + 15)"`
-- Usare la ricorsione
-
->
-
-Supporre che i “token” siano tutti separati da spazio e che gli operatori abbiano tutti cardinalità fissa
-
----
-
 ![](/images/sys/file-system.svg)
-# Documenti e cartelle
+# Stampa delle cartelle
 
-- Un sistema gerarchico di gestione documenti è composto di due tipi di *nodi* (classe base)
-    - I *documenti*, caratterizzati da un nome e da un contenuto testuale (classe derivata)
-    - Le *cartelle*, caratterizzate da un nome e da una lista di nodi contenuti (classe derivata)
-- Creare una gerarchia delle tre classi: `Node`, `Document`, `Folder`
-- Nel corpo principale del programma, istanziare e organizzare vari nodi (senza input dell'utente)
-    - Ricreare con gli oggetti la struttura raffigurata a fianco
-
----
-
-![](/images/sys/file-system.svg)
-# Dimensione delle cartelle
-
-- Metodo `size` per tutti i nodi (es. precedente)
-    - Astratto nella classe base
-    - Per un documento, lunghezza del contenuto
-    - Per una cartella, somma delle dimensioni dei nodi contenuti
-- Calcolare dimensione, per l'esercizio precedente
-    - Inventare contenuti per i documenti presenti
-- Inoltre, metodo `print(indent: int)` per i nodi
-    - Per mostrare a terminale la struttura ad albero
-    - Metodo astratto nella classe base
-    - Mostra il nome di documenti e cartelle
-    - Indenta opportunamente i nodi, rispetto alla cartella che li contiene
+- Riprendere la gerarchia `Node`, `Document`, `Folder` vista a lezione (`c12_folders.py`)
+- Aggiungere a tutti i nodi un metodo `print(indent: int)`
+    - Astratto nella classe base `Node`
+    - Per un `Document`, mostra a console il nome indentato
+    - Per un `Folder`, mostra il nome e poi stampa i `_subnodes` con indentazione maggiore
+- Mostrare l'intera struttura invocando `desktop.print(0)`
 
 ---
 
 ![](/images/comp/expression.svg)
-# Espressioni
+# Da albero a notazione polacca
 
-- Definire una gerarchia di classi per rappresentare espressioni matematiche
-- *Classe base* **`Expression`** con metodo astratto `eval`
-    - Senza parametri, restituisce il valore `float` dell'espressione
-- Le *sottoclassi* concrete di una espressione sono:
-    - **`Literal`**, contenente un valore costante `float`
-    - **`Sum`**, contenente due operandi, entrambi espressioni
-    - **`Product`**, contenente due operandi, entrambi espr.
-- Istanziare (senza fare *parsing*!) oggetti per rappresentare questa espressione:
-    - `5 * (3 * 2 + 4)`
-- Calcolare il valore finale, chiamando `eval` sul nodo radice
-
----
-
-![](/images/comp/expression.svg)
-# Espressioni prefisse
-
-- Aggiungere un  metodo `prefix` a `Expression` (es. precedente)
-    - Genera una stringa in notazione prefissa (operatore seguito da operandi)
-- Risultato da espressione di esempio:
-    - `"* 5 + * 3 2 4"`
+- Nella *notazione polacca* (*prefissa*) ogni operatore precede i suoi operandi, senza parentesi
+- Aggiungere un metodo `prefix()` alla classe `Expr` e alle sue sottoclassi (`expr.py`)
+- Risultato sull'espressione d'esempio (`"* 5 + * x 2 4"`):
 
 ``` py
-prod1 = Product(Literal(3), Literal(2))
-sum1 = Sum(prod1, Literal(4))
-prod2 = Product(sum1, Literal(5))
-print(prod2.eval())
-print(prod2.prefix())
+prod1 = BinaryOp("*", Var("x"), Num(2))
+sum1 = BinaryOp("+", prod1, Num(4))
+prod2 = BinaryOp("*", Num(5), sum1)
+print(prod2.eval({"x": 3}))  # 50.0
+print(prod2.prefix())        # * 5 + * x 2 4
 ```
-
->
-
-<https://it.wikipedia.org/wiki/Notazione_polacca>
-
----
-
-![](/images/comp/expression.svg)
-# Albero da stringa
-
-- Analizzare una stringa, fornita dall'utente
-    - La stringa contiene una espressione in notazione polacca, prefissa
-    - Generare in memoria un albero di oggetti di tipo **Expression**
-- Mostrare il valore dell'espressione, usando `eval`
-- Mostrare la rappresentazione infissa, usando `infix`
-    - Aggiungere un metodo `infix` a **Expression**
 
 ---
 
@@ -657,11 +642,9 @@ tree = [["spam"], [["egg", "sausage"], [], "spam"]]
     - Ogni pagina ha un `"title"`
     - Può avere una lista `"children"`, che può mancare nelle foglie
 - Funzione ricorsiva `show(node, indent=0)`
-    - `indent` è il numero di spazi da scrivere prima del titolo
+    - `indent` è il livello di indentazione (4 spazi per livello)
     - Mostra il titolo di ogni pagina, una per riga
-    - Ogni livello ha 4 spazi in più rispetto alla pagina che lo contiene
 - Funzione ricorsiva `find_page(node, title)`
-    - Restituisce il *dizionario* della pagina con quel titolo
-    - Se non esiste, restituisce `None`
+    - Restituisce il *dizionario* della pagina con quel titolo, o `None` se non esiste
 - Infine, mostrare quante pagine contiene `"News"`, compresa se stessa
     - Usare `find_page` e poi `count_pages`

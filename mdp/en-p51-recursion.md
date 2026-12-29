@@ -6,10 +6,8 @@
 
 # 💡️ Recursive Programming
 
-- Many languages allow a function (or procedure) to call itself
-- Recursive call, direct or indirect
-
-![](/images/fun/recursion.svg)
+- Many languages allow a function (or procedure) to call itself: **recursion**
+- Like a *matryoshka* doll: inside we find a simpler instance of the same problem
 
 ---
 
@@ -23,12 +21,11 @@ def factorial(n: int) -> int:
     else:
         result = n * factorial(n - 1)
     return result
-
 ```
 
 - At each invocation of a function, a new record is created on the **stack**
 - **Local context** specific to that particular activation of the function
-- Execute using the *Thonny* debugger
+- Step through execution using the *Thonny* debugger
 
 >
 
@@ -46,6 +43,102 @@ def factorial(n: int) -> int:
 - Thus, progressively smaller problems are solved
     - Getting closer and closer to the base case
     - Recursion terminates
+
+---
+
+# 🧪 Sorted Sequence (head/tail)
+
+- Classic *head/tail* pattern on lists and strings: clean logic, no indices
+
+``` py
+def is_sorted(vals: list[int]) -> bool:
+    if len(vals) <= 1:
+        return True
+    head, tail = vals[0], vals[1:]
+    return head <= tail[0] and is_sorted(tail)
+```
+
+- *Slicing* (`vals[1:]`) copies remaining elements at each call
+- On long sequences: pass a start **index** (without copying data)
+
+``` py
+def is_sorted_idx(vals: list[int], i: int = 0) -> bool:
+    if i >= len(vals) - 1:
+        return True
+    return vals[i] <= vals[i + 1] and is_sorted_idx(vals, i + 1)
+```
+
+>
+
+<https://fondinfo.github.io/play/?c11_sorted.py>
+
+---
+
+# 🧪 Contiguous Area
+
+- *Branched* recursion: explores multiple directions without manually managing a stack
+- Find a contiguous and homogeneous area in a matrix
+
+``` py
+def find_area(board, x, y, val, area=None):
+    if area is None:
+        area = set()
+    h, w = len(board), len(board[0])
+    if 0<=x<w and 0<=y<h and board[y][x] == val and (x, y) not in area:
+        area.add((x, y))  # area is a set of points
+        for dx, dy in ((1, 0), (0, 1), (-1, 0), (0, -1)):
+            find_area(board, x + dx, y + dy, val, area)
+    return area
+```
+
+>
+
+<https://fondinfo.github.io/play/?c11_findarea.py>
+
+---
+
+# 🧪 Fibonacci's Rabbits
+
+![large](/images/fun/fib-rabbits.png)
+
+---
+
+# 🧪 Fibonacci, recursion
+
+``` py
+def fibonacci(n: int) -> int:
+    if n <= 1:
+        return n
+    return fibonacci(n-1) + fibonacci(n-2)
+```
+
+![](/images/fun/fib-calls.svg)
+
+- Branches overlap and recompute the same subproblems many times
+
+>
+
+<https://fondinfo.github.io/play/?c11_fibonacci.py>
+
+---
+
+# 🧪 Fibonacci, memoization
+
+- Cache already computed results (*memoization* → dynamic programming)
+
+``` py
+from functools import lru_cache
+
+@lru_cache()  # function decoration
+def fibonacci(n: int) -> int:
+    if n <= 1:
+        return n
+    return fibonacci(n-1) + fibonacci(n-2)
+```
+
+>
+
+<https://fondinfo.github.io/play/?c11_fibonacci.py>
 
 ---
 
@@ -77,121 +170,15 @@ In early days (Fortran 66, etc.) only static allocation <br> Fixed and unique sp
 
 ---
 
-# 🔬 Variable Scope
+# 🔬 Scope and Indirect Recursion
 
-- Set of instructions from which a variable is accessible
-    - *Lifetime*: existence in memory of the variable (label)
-    - Values (objects) in Python are all managed dynamically
-- **Global** scope
-    - Variables outside any function - *Best avoided!*
-    - *Static* allocation in some languages
-- **Local** scope to the function
-    - Local variables and parameters
-    - *Automatic* allocation of space on the *stack* at each function activation (enabling recursion)
-- Block scope (e.g., `if`): not in Python!
+- **Global** scope: variables outside any function (*best avoided!*)
+- **Local** scope to the function: parameters and local variables
+    - *Automatic* allocation on the *stack* at each activation (enabling recursion)
+    - Block scope (e.g., `if`): not in Python!
+- Recursive call: **direct** (`f → f`) or **indirect** (`f → g → f`)
 
----
-
-# 🧪 Fibonacci's Rabbits
-
-![large](/images/fun/fib-rabbits.png)
-
----
-
-# 🧪 Fibonacci, recursion
-
-``` py
-def fibonacci(n: int) -> int:
-    if n <= 1:
-        return n
-    return fibonacci(n-1) + fibonacci(n-2)
-```
-
-![](/images/fun/fib-calls.svg)
-
->
-
-<https://fondinfo.github.io/play/?c11_fibonacci.py>
-
----
-
-# 🧪 Fibonacci, memoization
-
-``` py
-def fibonacci(n: int, _cache=[0, 1]) -> int:
-    if n < len(_cache):
-        return _cache[n]
-    result = fibonacci(n - 1) + fibonacci(n - 2)
-    _cache.append(result)
-    return result
-```
-
-``` py
-from functools import lru_cache
-@lru_cache()  # function decoration
-def fibonacci(n: int) -> int:
-    if n <= 1:
-        return n
-    return fibonacci(n-1) + fibonacci(n-2)
-```
----
-
-# 🧪 Fibonacci, iteration
-
-``` py
-def fibonacci(n: int) -> int:
-    val, nxt = 0, 1
-
-    for i in range(n):
-        val, nxt = nxt, val + nxt
-
-    return val
-```
-
->
-
-<https://fondinfo.github.io/play/?c11_fibonacci.py>
-
----
-
-# 🧪 Recursion on sequences
-
-- Recursion: scan a list or string, shrinking the problem at each step
-    - Creating a *slice* (`vals[1:]`) copies all remaining elements
-    - ⇒ Inefficient for long sequences
-    - Alternative: pass a *start* **index**, without copying data
-
-``` py
-def total(vals: list[int], start: int = 0) -> int:
-    if start >= len(vals):
-        return 0
-    return vals[start] + total(vals, start + 1)
-```
-
-- Sometimes, two indices are needed: *start* and *end*
-    - E.g.: palindrome, binary search…
-
----
-
-# 🧪 Contiguous Area
-
-- Find a contiguous and homogeneous area in a matrix
-
-``` py
-def find_area(board, x, y, val, area=None):
-    if area is None:
-        area = set()
-    h, w = len(board), len(board[0])
-    if 0<=x<w and 0<=y<h and board[y][x] == val and (x, y) not in area:
-        area.add((x, y))  # area is a set of points
-        for dx, dy in ((1, 0), (0, 1), (-1, 0), (0, -1)):
-            find_area(board, x + dx, y + dy, val, area)
-    return area
-```
-
->
-
-<https://fondinfo.github.io/play/?c11_findarea.py>
+![](/images/fun/recursion.svg)
 
 ---
 
@@ -257,7 +244,7 @@ def flatten(tree) -> list:
     return flatten(tree.left) + [tree.data] + flatten(tree.right)
 ```
 
-- Sorted tree like a `set`, *without duplicates*
+- Sorted tree like a `set`, *without duplicates* (`flatten` = *inorder* traversal)
 
 ---
 
@@ -284,28 +271,68 @@ print(contains(t, 4))
 print(contains(t, 5))
 ```
 
+>
+
+<https://fondinfo.github.io/play/?c12_bintree.py>
+
 ---
 
 ![](/images/sys/file-system.svg)
 # Documents and Folders
 
-- A tree representing a hierarchy of documents
-- Tree node
-    - A `Document` (*leaf*)
-    - Or a `Folder`, with various child nodes
+- Tree of polymorphic nodes adhering to a common interface (`Node`)
+    - `Document` (*leaf* → base case of `size`)
+    - `Folder` (*container* → recursive step over `_subnodes`)
 
 ``` py
 class Node:
-    pass
+    def size(self) -> int:
+        raise NotImplementedError("Abstract method")
 class Document(Node):
-    def __init__(self, name: str, data: str):
-        self._name = name
-        self._data = data
+    def __init__(self, name: str, text: str):
+        self._name, self._text = name, text
+    def size(self) -> int:
+        return len(self._text)
 class Folder(Node):
-    def __init__(self, name: str, children: list[Node]):
-        self._name = name
-        self._children = children
+    def __init__(self, name: str, subnodes: list[Node]):
+        self._name, self._subnodes = name, subnodes
+    def size(self) -> int:
+        return sum(n.size() for n in self._subnodes)
 ```
+
+>
+
+<https://fondinfo.github.io/play/?c12_folders.py>
+
+---
+
+![](/images/comp/expression.svg)
+# Expressions as Trees
+
+- Polymorphic hierarchy `Expr` with `eval(ctx)` (`Num`, `Var`, `UnaryOp`, `BinaryOp`)
+
+``` py
+from operator import add, sub, mul, truediv, neg
+ops = {"+": add, "-": sub, "*": mul, "/": truediv, "~": neg}
+
+class Expr:
+    def eval(self, ctx: dict[str, float] = {}) -> float:
+        raise NotImplementedError("Abstract method")
+
+class BinaryOp(Expr):
+    def __init__(self, op: str, x: Expr, y: Expr):
+        self._op, self._x, self._y = op, x, y
+    def eval(self, ctx={}):
+        return ops[self._op](self._x.eval(ctx), self._y.eval(ctx))
+
+class Num(Expr):
+    def __init__(self, val: float): self._val = val
+    def eval(self, ctx={}): return self._val
+```
+
+>
+
+<https://fondinfo.github.io/play/?expr.py>
 
 ---
 
@@ -330,18 +357,91 @@ tree = [[1, 2, [3, 4], [5]], 6]
 print(count_tree(tree))
 ```
 
+>
+
+<https://fondinfo.github.io/play/?c12_nested.py>
+
+---
+
+# 💡️ Trees of Dictionaries
+
+- Like `Folder`, but data is stored in a `dict`
+    - Typical structure of *JSON* data (web, configurations)
+- Node: dictionary with known keys
+    - E.g. `node["children"]` instead of `node._subnodes`
+    - Keys are always strings
+    - Optional keys accessed via `get` with a default value
+- Children are stored in a *list* of nodes of the same type
+    - Leaf: children list *empty or omitted*
+
+---
+
+# 🧪 Example - Website Structure
+
+``` py
+site = {
+  "title": "Home",
+  "children": [
+    {
+      "title": "News",
+      "children": [
+        {"title": "2026"},
+        {"title": "Archive"}
+      ]
+    },
+    {
+      "title": "About",
+      "content": "Best news website"
+    }
+  ]
+}
+```
+
+---
+
+# 🧪 Example - Counting Pages
+
+``` py
+def count_pages(node: dict) -> int:
+    count = 1  # the node itself
+    for child in node.get("children", []):  # leaf without the key
+        count += count_pages(child)
+    return count
+
+print(count_pages(site))                 # 5
+print(count_pages(site["children"][0]))  # 3
+```
+
+---
+
+# 🧪 Dictionaries and JSON
+
+- *JSON*: text format for data exchange
+    - Objects → `dict`, arrays → `list`, text → `str`, numbers → `int`/`float`
+    - `true`/`false`/`null` → `True`/`False`/`None`
+- `json` module: convert between text and Python objects
+
+``` py
+import json
+
+text = """{"title": "Home", "children": [{"title": "About", "children": []}]}"""
+site = json.loads(text)             # str → dict
+print(count_pages(site))            # 2
+print(json.dumps(site, indent=2))   # dict → str, formatted
+```
+
 ---
 
 # 🏊 Exercises
 
 ---
 
-# Recursion, Palindrome
+# Palindrome Strings
 
 - *Palindrome*: text that remains the same when read backward
 - Write a recursive function to recognize palindromes
-    - Parameter: text to check
-    - Result: `bool`
+    - Parameter: text to check → Result: `bool`
+- Second step: write a variant with **two indices** (`i`, `j` with default values) to avoid repeated slicing
 
 >
 
@@ -350,6 +450,16 @@ Palindrome string: if it has length 0 or 1, or...
 First letter == last letter and...
 <br>
 Remaining string (without first and last letter) is a palindrome
+
+---
+
+# Binary Conversion
+
+- Recursive function `to_binary(n: int) -> str`
+    - Converts an integer $n \ge 0$ to its binary representation (`'0'` and `'1'`)
+- Base case: if $n < 2$, return `str(n)`
+- Recursive step: convert `n // 2` and append `str(n % 2)`
+    - Bits come out in the right order on return from recursion
 
 ---
 
@@ -399,6 +509,17 @@ Try using both iteration and recursion
 Euclid: GCD(a, b) = a, if b = 0;
 <br>
 GCD(a, b) = GCD(b, a mod b), if b > 0
+
+---
+
+# Fibonacci: Cache, Pair, and Iteration
+
+- **Manual cache**: list `cache = [0, 1]` without `@lru_cache`
+    - If `n < len(cache)` return `cache[n]`, otherwise compute, append, and return
+- **Pair of values**: recursive function returning `(f(n), f(n + 1))`
+    - Base case `n == 0` → `(0, 1)`; for `n > 0`, a single recursive call on `n - 1` suffices
+- **Iterative version**: use only **two variables** (no lists) updated at each loop iteration
+    - Compare clarity, memory usage (stack/cache), and result reuse
 
 ---
 
@@ -470,99 +591,32 @@ move the remaining N-1 disks again.
 
 ---
 
-# Polish Notation
-
-- Read a line of text into a string
-- Write a function that evaluates the string as an expression, in the form:
-    - `"+ 2 7"` (=9)
-- Operands can themselves be expressions:
-    - `"+ * 3 4 15"` (=27)
-- Write a second function that transforms the expression into standard infix notation:
-    - `"((3 * 4) + 15)"`
-- Use recursion
-
->
-
-Assume all "tokens" are separated by spaces and that all operators have fixed arity
-
----
-
 ![](/images/sys/file-system.svg)
-# Documents and Folders
+# Printing Folders
 
-- A hierarchical document management system consists of two types of *nodes* (base class)
-    - *Documents*, characterized by a name and textual content (derived class)
-    - *Folders*, characterized by a name and a list of contained nodes (derived class)
-- Create a hierarchy for the three classes: `Node`, `Document`, `Folder`
-- In the main program body, instantiate and structure various nodes (without user input)
-    - Recreate with objects the structure shown alongside
-
----
-
-![](/images/sys/file-system.svg)
-# Folder Size
-
-- `size` method for all nodes (previous exercise)
-    - Abstract in base class
-    - For a document, length of content
-    - For a folder, sum of sizes of contained nodes
-- Calculate size for the previous exercise
-    - Make up content for the documents present
-- Additionally, `print(indent: int)` method for nodes
-    - To display the tree structure in the terminal
-    - Abstract method in base class
-    - Displays the name of documents and folders
-    - Indents nodes appropriately relative to their containing folder
+- Reuse the `Node`, `Document`, `Folder` hierarchy from class (`c12_folders.py`)
+- Add a `print(indent: int)` method to all nodes
+    - Abstract in the base class `Node`
+    - For a `Document`, print its indented name
+    - For a `Folder`, print its name and then print all `_subnodes` with greater indentation
+- Display the whole tree by calling `desktop.print(0)`
 
 ---
 
 ![](/images/comp/expression.svg)
-# Expressions
+# From Tree to Polish Notation
 
-- Define a class hierarchy to represent mathematical expressions
-- *Base class* **`Expression`** with abstract method `eval`
-    - Takes no parameters, returns the `float` value of the expression
-- Concrete *subclasses* of an expression are:
-    - **`Literal`**, containing a constant `float` value
-    - **`Sum`**, containing two operands, both expressions
-    - **`Product`**, containing two operands, both expressions
-- Instantiate objects (without parsing!) to represent this expression:
-    - `5 * (3 * 2 + 4)`
-- Calculate final value by calling `eval` on the root node
-
----
-
-![](/images/comp/expression.svg)
-# Prefix Expressions
-
-- Add a `prefix` method to `Expression` (previous exercise)
-    - Generates a string in prefix notation (operator followed by operands)
-- Result from example expression:
-    - `"* 5 + * 3 2 4"`
+- In *Polish* (*prefix*) notation every operator precedes its operands, without parentheses
+- Add a `prefix()` method to `Expr` and its subclasses (`expr.py`)
+- Expected output on the example expression (`"* 5 + * x 2 4"`):
 
 ``` py
-prod1 = Product(Literal(3), Literal(2))
-sum1 = Sum(prod1, Literal(4))
-prod2 = Product(sum1, Literal(5))
-print(prod2.eval())
-print(prod2.prefix())
+prod1 = BinaryOp("*", Var("x"), Num(2))
+sum1 = BinaryOp("+", prod1, Num(4))
+prod2 = BinaryOp("*", Num(5), sum1)
+print(prod2.eval({"x": 3}))  # 50.0
+print(prod2.prefix())        # * 5 + * x 2 4
 ```
-
->
-
-<https://en.wikipedia.org/wiki/Polish_notation>
-
----
-
-![](/images/comp/expression.svg)
-# Tree from String
-
-- Parse a string provided by the user
-    - The string contains an expression in Polish prefix notation
-    - Construct an object tree in memory of type **Expression**
-- Show expression value using `eval`
-- Show infix representation using `infix`
-    - Add an `infix` method to **Expression**
 
 ---
 
@@ -578,3 +632,17 @@ tree = [["spam"], [["egg", "sausage"], [], "spam"]]
 - Write a function that finds the longest string
     - In tree, passed as parameter
     - In case of empty list, return `""`
+
+---
+
+# Website Map
+
+- Reuse the `site` dictionary tree from class
+    - Every page has a `"title"`
+    - May have a `"children"` list, omitted on leaves
+- Recursive function `show(node, indent=0)`
+    - `indent` is the nesting level (4 spaces per level)
+    - Print each page title on its own line
+- Recursive function `find_page(node, title)`
+    - Return the page *dictionary* with that title, or `None` if not found
+- Show how many pages `"News"` contains (including itself) using `find_page` and `count_pages`

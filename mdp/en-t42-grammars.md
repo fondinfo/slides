@@ -124,7 +124,7 @@ We will see that $P_3$ makes the grammar type 0, RE
 
 >
 
-<https://fondinfo.github.io/play/?c12_polish.py>
+<https://fondinfo.github.io/play/?more/c18_polish.py>
 
 ---
 
@@ -207,7 +207,7 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 
 >
 
-<https://fondinfo.github.io/play/?c12_polish.py>
+<https://fondinfo.github.io/play/?more/c18_polish.py>
 
 ---
 
@@ -218,6 +218,33 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
     - No common prefixes, no left recursion
 - **Recursive descent parser**: very simple and efficient syntactic analysis
     - Just "peek" at the next input symbol to know with certainty which production to apply
+
+---
+
+![](/images/comp/expression.svg)
+# 🥷 Parsing Polish Notation
+
+- Minimal LL(1) grammar (single non-terminal, no parentheses or precedence)
+- Space-separated tokens (`split`), consumed sequentially via `iter` / `next`
+
+``` py
+def evaluate(tokens: Iterator[str]) -> float:
+    token = next(tokens)
+    if token[0].isdigit():
+        return float(token)
+    return ops[token](evaluate(tokens), evaluate(tokens))
+
+def parse(tokens: Iterator[str]) -> Expr:
+    token = next(tokens)
+    if token[0].isdigit():
+        return Num(float(token))
+    return BinaryOp(token, parse(tokens), parse(tokens))
+```
+
+>
+
+Exercise: recursive `to_infix(tokens)` function from prefix to infix <br>
+<https://fondinfo.github.io/play/?more/c18_polish.py>
 
 ---
 
