@@ -223,6 +223,37 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 ---
 
 ![](/images/comp/expression.svg)
+# 🥷 Espressioni come alberi (AST)
+
+- Gerarchia polimorfa `Expr` con `eval(ctx)` (`Num`, `Var`, `UnaryOp`, `BinaryOp`)
+
+``` py
+from operator import add, sub, mul, truediv, neg
+ops = {"+": add, "-": sub, "*": mul, "/": truediv, "~": neg}
+
+class Expr:
+    def eval(self, ctx: dict[str, float] = {}) -> float:
+        raise NotImplementedError("Abstract method")
+
+class BinaryOp(Expr):
+    def __init__(self, op: str, x: Expr, y: Expr):
+        self._op, self._x, self._y = op, x, y
+    def eval(self, ctx={}):
+        return ops[self._op](self._x.eval(ctx), self._y.eval(ctx))
+
+class Num(Expr):
+    def __init__(self, val: float): self._val = val
+    def eval(self, ctx={}): return self._val
+```
+
+>
+
+Esercizio: metodo polimorfo `prefix()` per ottenere la notazione polacca dall'AST <br>
+<https://fondinfo.github.io/play/?more/expr.py>
+
+---
+
+![](/images/comp/expression.svg)
 # 🥷 Parsing notazione polacca
 
 - Grammatica LL(1) minimale (un solo non-terminale, nessuna parentesi né precedenza)

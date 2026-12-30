@@ -309,36 +309,6 @@ class Folder(Node):
 
 ---
 
-![](/images/comp/expression.svg)
-# Espressioni come alberi
-
-- Gerarchia polimorfa `Expr` con metodo `eval(ctx)` (`Num`, `Var`, `UnaryOp`, `BinaryOp`)
-
-``` py
-from operator import add, sub, mul, truediv, neg
-ops = {"+": add, "-": sub, "*": mul, "/": truediv, "~": neg}
-
-class Expr:
-    def eval(self, ctx: dict[str, float] = {}) -> float:
-        raise NotImplementedError("Abstract method")
-
-class BinaryOp(Expr):
-    def __init__(self, op: str, x: Expr, y: Expr):
-        self._op, self._x, self._y = op, x, y
-    def eval(self, ctx={}):
-        return ops[self._op](self._x.eval(ctx), self._y.eval(ctx))
-
-class Num(Expr):
-    def __init__(self, val: float): self._val = val
-    def eval(self, ctx={}): return self._val
-```
-
->
-
-<https://fondinfo.github.io/play/?expr.py>
-
----
-
 ![](/images/comp/list-tree.svg)
 # Liste annidate
 
@@ -602,6 +572,16 @@ spostare ancora gli altri N-1 dischi.
 
 ---
 
+![](/images/comp/sorted-tree.svg)
+# Esercizi su `TreeNode`
+
+- **Visite in profondità**: definire `preorder_traversal`, `inorder_traversal`, `postorder_traversal` e determinare le sequenze sull'albero a fianco (anche per `bfs_traversal`)
+- **Altezza e bilanciamento**: `height(tree) -> int` e `is_balanced(tree) -> bool` (differenza tra altezze dei sottoalberi $\le 1$ in ogni nodo)
+- **Albero bilanciato da lista ordinata**: `build_balanced(vals)` scegliendo a ogni passo l'elemento centrale come radice (con indici `beg`, `end`)
+- **Verifica di ordinamento**: `is_bst(tree) -> bool` propagando l'intervallo `(low, high)` dei valori ammessi
+
+---
+
 ![](/images/sys/file-system.svg)
 # Stampa delle cartelle
 
@@ -611,23 +591,6 @@ spostare ancora gli altri N-1 dischi.
     - Per un `Document`, mostra a console il nome indentato
     - Per un `Folder`, mostra il nome e poi stampa i `_subnodes` con indentazione maggiore
 - Mostrare l'intera struttura invocando `desktop.print(0)`
-
----
-
-![](/images/comp/expression.svg)
-# Da albero a notazione polacca
-
-- Nella *notazione polacca* (*prefissa*) ogni operatore precede i suoi operandi, senza parentesi
-- Aggiungere un metodo `prefix()` alla classe `Expr` e alle sue sottoclassi (`expr.py`)
-- Risultato sull'espressione d'esempio (`"* 5 + * x 2 4"`):
-
-``` py
-prod1 = BinaryOp("*", Var("x"), Num(2))
-sum1 = BinaryOp("+", prod1, Num(4))
-prod2 = BinaryOp("*", Num(5), sum1)
-print(prod2.eval({"x": 3}))  # 50.0
-print(prod2.prefix())        # * 5 + * x 2 4
-```
 
 ---
 

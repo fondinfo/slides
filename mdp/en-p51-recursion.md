@@ -306,36 +306,6 @@ class Folder(Node):
 
 ---
 
-![](/images/comp/expression.svg)
-# Expressions as Trees
-
-- Polymorphic hierarchy `Expr` with `eval(ctx)` (`Num`, `Var`, `UnaryOp`, `BinaryOp`)
-
-``` py
-from operator import add, sub, mul, truediv, neg
-ops = {"+": add, "-": sub, "*": mul, "/": truediv, "~": neg}
-
-class Expr:
-    def eval(self, ctx: dict[str, float] = {}) -> float:
-        raise NotImplementedError("Abstract method")
-
-class BinaryOp(Expr):
-    def __init__(self, op: str, x: Expr, y: Expr):
-        self._op, self._x, self._y = op, x, y
-    def eval(self, ctx={}):
-        return ops[self._op](self._x.eval(ctx), self._y.eval(ctx))
-
-class Num(Expr):
-    def __init__(self, val: float): self._val = val
-    def eval(self, ctx={}): return self._val
-```
-
->
-
-<https://fondinfo.github.io/play/?expr.py>
-
----
-
 ![](/images/comp/list-tree.svg)
 # Nested Lists
 
@@ -591,6 +561,16 @@ move the remaining N-1 disks again.
 
 ---
 
+![](/images/comp/sorted-tree.svg)
+# `TreeNode` Exercises
+
+- **Depth-first traversals**: define `preorder_traversal`, `inorder_traversal`, `postorder_traversal` and list the sequences on the example tree (plus `bfs_traversal`)
+- **Height and balance**: `height(tree) -> int` and `is_balanced(tree) -> bool` (subtree heights differ by at most 1 at every node)
+- **Balanced tree from sorted list**: `build_balanced(vals)` choosing the middle element as root at each step (using `beg`, `end` indices)
+- **BST ordering check**: `is_bst(tree) -> bool` propagating the open `(low, high)` allowed range
+
+---
+
 ![](/images/sys/file-system.svg)
 # Printing Folders
 
@@ -600,23 +580,6 @@ move the remaining N-1 disks again.
     - For a `Document`, print its indented name
     - For a `Folder`, print its name and then print all `_subnodes` with greater indentation
 - Display the whole tree by calling `desktop.print(0)`
-
----
-
-![](/images/comp/expression.svg)
-# From Tree to Polish Notation
-
-- In *Polish* (*prefix*) notation every operator precedes its operands, without parentheses
-- Add a `prefix()` method to `Expr` and its subclasses (`expr.py`)
-- Expected output on the example expression (`"* 5 + * x 2 4"`):
-
-``` py
-prod1 = BinaryOp("*", Var("x"), Num(2))
-sum1 = BinaryOp("+", prod1, Num(4))
-prod2 = BinaryOp("*", Num(5), sum1)
-print(prod2.eval({"x": 3}))  # 50.0
-print(prod2.prefix())        # * 5 + * x 2 4
-```
 
 ---
 

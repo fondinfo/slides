@@ -222,6 +222,37 @@ digit := "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9"
 ---
 
 ![](/images/comp/expression.svg)
+# 🥷 Expressions as Trees (AST)
+
+- Polymorphic hierarchy `Expr` with `eval(ctx)` (`Num`, `Var`, `UnaryOp`, `BinaryOp`)
+
+``` py
+from operator import add, sub, mul, truediv, neg
+ops = {"+": add, "-": sub, "*": mul, "/": truediv, "~": neg}
+
+class Expr:
+    def eval(self, ctx: dict[str, float] = {}) -> float:
+        raise NotImplementedError("Abstract method")
+
+class BinaryOp(Expr):
+    def __init__(self, op: str, x: Expr, y: Expr):
+        self._op, self._x, self._y = op, x, y
+    def eval(self, ctx={}):
+        return ops[self._op](self._x.eval(ctx), self._y.eval(ctx))
+
+class Num(Expr):
+    def __init__(self, val: float): self._val = val
+    def eval(self, ctx={}): return self._val
+```
+
+>
+
+Exercise: polymorphic `prefix()` method generating Polish notation from the AST <br>
+<https://fondinfo.github.io/play/?more/expr.py>
+
+---
+
+![](/images/comp/expression.svg)
 # 🥷 Parsing Polish Notation
 
 - Minimal LL(1) grammar (single non-terminal, no parentheses or precedence)
