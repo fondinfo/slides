@@ -159,6 +159,29 @@ data = [v for row in matrix for v in row]
 
 ---
 
+`$\begin{pmatrix}5 & 0 & 0 & 0 \\ 0 & 8 & 0 & 0 \\ 0 & 0 & 3 & 0 \\ 0 & 6 & 0 & 0\end{pmatrix}$`
+# 🧪 Sparse matrix
+
+- Matrix with many “empty” cells
+- Dictionary with *tuple* keys `(x, y)`
+- `dict.get` method with *default* value
+
+``` py
+values = {(0, 0): 5, (1, 1): 8,
+          (2, 2): 3, (1, 3): 6}  # dict[tuple[int, int], int]
+
+x = int(input("Col? "))
+y = int(input("Row? "))
+val = values.get((x, y), 0)  # key not found → default 0
+print(val)
+```
+
+>
+
+<https://fondinfo.github.io/play/?c09_sparse.py>
+
+---
+
 # Matrix games
 
 ---

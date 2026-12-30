@@ -385,27 +385,25 @@ Vedi: [get](https://docs.python.org/3/library/stdtypes.html#dict.get),
 
 ---
 
-`$\begin{pmatrix}5 & 0 & 0 & 0 \\ 0 & 8 & 0 & 0 \\ 0 & 0 & 3 & 0 \\ 0 & 6 & 0 & 0\end{pmatrix}$`
-# 🧪 Matrice sparsa
+# 🧪 Conteggio caratteri Unicode
 
-- Matrice con molte celle “vuote”
-- Oppure chiavi sparse, non numeriche
-- Dizionario con chiavi di tipo *tupla*
-- Metodo `dict.get` con valore di *default*
+- I codici Unicode sono oltre 150.000 (accenti, simboli, emoji…)
+- Una lista di contatori indicizzata da `ord(c)` sarebbe sconveniente
+- Metodo `dict.get` con valore di *default* `0`
 
 ``` py
-values = {(0, 0): 5, (1, 1): 8,
-          (2, 2): 3, (1, 3): 6}  # dict[tuple[int, int], int]
+counts: dict[str, int] = {}
+text = input("Text? ")
+for c in text:
+    counts[c] = counts.get(c, 0) + 1
 
-x = int(input("Col? "))
-y = int(input("Row? "))
-val = values.get((x, y), 0)  # key not found → default 0
-print(val)
+for c, n in counts.items():
+    print(f"{c!r} (U+{ord(c):04X}) -> {n}")
 ```
 
 >
 
-<https://fondinfo.github.io/play/?c08_sparse.py>
+<https://fondinfo.github.io/play/?c08_counts.py>
 
 ---
 
